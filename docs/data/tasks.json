@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-29T15:08:19+08:00",
+  "updated_at": "2026-11-29T16:18:34+08:00",
   "stats": {
-    "pending": 2,
+    "pending": 4,
     "overdue": 0,
     "today": 1,
-    "week": 0,
+    "week": 2,
     "later": 0,
     "unknown": 1,
     "upcoming": 0,
@@ -28,11 +28,51 @@
       "state": "pending",
       "deadline": "2026-11-29T23:59:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余8小时54分钟",
+      "remaining_text": "剩余7小时47分钟",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&workId=59023749",
       "start_time": "2026-11-27T18:54:00+08:00",
       "first_seen": "2026-11-28T00:50:10+08:00",
-      "last_seen": "2026-11-29T15:03:27+08:00"
+      "last_seen": "2026-11-29T16:10:12+08:00"
+    },
+    {
+      "id": "201780805-12a62876d0",
+      "kind": "work",
+      "course": "新世纪大学英语综合教程(一)",
+      "course_id": "201780805",
+      "class_id": "156290484",
+      "title": "Unit 2 作业",
+      "work_id": "59032660",
+      "label": "",
+      "status": "未交",
+      "state": "pending",
+      "deadline": "2026-12-04T15:44:00+08:00",
+      "deadline_exact": true,
+      "remaining_text": "剩余119小时33分钟",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&cpi=577967959&workId=59032660&answerId=55401735&enc=74ef04d02dccb182d0cc9098d5348f24",
+      "start_time": "2026-11-29T15:44:00+08:00",
+      "first_seen": "2026-11-29T16:10:12+08:00",
+      "last_seen": "2026-11-29T16:10:12+08:00",
+      "score": "100"
+    },
+    {
+      "id": "201780805-616d1433e7",
+      "kind": "work",
+      "course": "新世纪大学英语综合教程(一)",
+      "course_id": "201780805",
+      "class_id": "156290484",
+      "title": "Unit 3 作业",
+      "work_id": "59032669",
+      "label": "",
+      "status": "未交",
+      "state": "pending",
+      "deadline": "2026-12-04T15:46:00+08:00",
+      "deadline_exact": true,
+      "remaining_text": "剩余119小时35分钟",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&cpi=577967959&workId=59032669&answerId=55401736&enc=4066cdc93384f989098d0abd569c291f",
+      "start_time": "2026-11-29T15:45:00+08:00",
+      "first_seen": "2026-11-29T16:10:12+08:00",
+      "last_seen": "2026-11-29T16:10:12+08:00",
+      "score": "100"
     },
     {
       "id": "214014802-86cdd0a71a",
@@ -48,7 +88,7 @@
       "time_hint": "",
       "url": "",
       "first_seen": "2026-11-27T00:44:21+08:00",
-      "last_seen": "2026-11-29T11:43:49+08:00"
+      "last_seen": "2026-11-29T16:10:12+08:00"
     }
   ],
   "courses": [
@@ -145,8 +185,8 @@
       "class_id": "156290484",
       "ismooc2": "1",
       "name": "新世纪大学英语综合教程(一)",
-      "task_count": 3,
-      "pending_count": 0
+      "task_count": 5,
+      "pending_count": 2
     },
     {
       "course_id": "219232606",
