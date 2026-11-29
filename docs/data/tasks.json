@@ -1,39 +1,20 @@
 {
-  "updated_at": "2026-11-29T17:23:46+08:00",
+  "updated_at": "2026-11-29T18:33:42+08:00",
   "stats": {
-    "pending": 4,
+    "pending": 3,
     "overdue": 0,
-    "today": 1,
+    "today": 0,
     "week": 2,
     "later": 0,
     "unknown": 1,
     "upcoming": 0,
     "dropped": {
-      "not_pending": 59,
+      "not_pending": 60,
       "overdue": 2
     },
     "courses": 14
   },
   "items": [
-    {
-      "id": "219232606-e18c310e8c",
-      "kind": "work",
-      "course": "高等数学A",
-      "course_id": "219232606",
-      "class_id": "153566712",
-      "title": "5.1 定积分的概念与性质",
-      "work_id": "59023749",
-      "label": "互评",
-      "status": "未交",
-      "state": "pending",
-      "deadline": "2026-11-29T23:59:00+08:00",
-      "deadline_exact": true,
-      "remaining_text": "剩余6小时38分钟",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&cpi=577967959&workId=59023749&answerId=55881739&enc=ac13de9247fd5ad4b4e025bcd5d60697",
-      "start_time": "2026-11-27T18:54:00+08:00",
-      "first_seen": "2026-11-28T00:50:10+08:00",
-      "last_seen": "2026-11-29T17:19:23+08:00"
-    },
     {
       "id": "201780805-91a2fb0283",
       "kind": "work",
@@ -47,11 +28,11 @@
       "state": "pending",
       "deadline": "2026-12-04T15:44:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余118小时24分钟",
+      "remaining_text": "剩余117小时15分钟",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=59032660",
       "start_time": "2026-11-29T15:44:00+08:00",
       "first_seen": "2026-11-29T17:19:23+08:00",
-      "last_seen": "2026-11-29T17:19:23+08:00"
+      "last_seen": "2026-11-29T18:28:31+08:00"
     },
     {
       "id": "201780805-61bab97775",
@@ -66,11 +47,11 @@
       "state": "pending",
       "deadline": "2026-12-04T15:46:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余118小时26分钟",
+      "remaining_text": "剩余117小时16分钟",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=59032669",
       "start_time": "2026-11-29T15:45:00+08:00",
       "first_seen": "2026-11-29T17:19:23+08:00",
-      "last_seen": "2026-11-29T17:19:23+08:00"
+      "last_seen": "2026-11-29T18:28:31+08:00"
     },
     {
       "id": "214014802-86cdd0a71a",
@@ -192,7 +173,7 @@
       "ismooc2": "1",
       "name": "高等数学A",
       "task_count": 16,
-      "pending_count": 1
+      "pending_count": 0
     },
     {
       "course_id": "205372276",
