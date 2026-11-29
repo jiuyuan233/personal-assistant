@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T06:27:01+08:00",
+  "updated_at": "2026-11-30T07:30:35+08:00",
   "count": 65,
   "course_count": 14,
   "items": [
@@ -117,7 +117,7 @@
       "start_time": "2026-11-09T20:21:00+08:00",
       "first_seen": "2026-11-13T13:07:02+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "214014802-e05313f151",
@@ -181,10 +181,10 @@
       "deadline": "2026-11-15T23:59:00+08:00",
       "deadline_exact": true,
       "remaining_text": "",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&cpi=577967959&workId=58467962&answerId=55752412&enc=f4d70d033ef384444abee3d14c6b537e",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&workId=58467962",
       "first_seen": "2026-11-13T18:38:58+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "219232606-dc942471f7",
@@ -200,9 +200,9 @@
       "deadline": "2026-11-16T23:59:00+08:00",
       "deadline_exact": true,
       "remaining_text": "",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&cpi=577967959&workId=58558183&answerId=55767749&enc=b54b66a65913c491e78b85df7cb57f2e",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&workId=58558183",
       "first_seen": "2026-11-16T17:34:53+08:00",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "228141406-196238fb25",
@@ -221,7 +221,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=228141406&classId=157088208&workId=58491059",
       "first_seen": "2026-11-16T18:32:54+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "228141406-183effa9b4",
@@ -240,7 +240,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=228141406&classId=157088208&workId=58491026",
       "first_seen": "2026-11-16T18:32:54+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "228141406-12104c89e4",
@@ -259,7 +259,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=228141406&classId=157088208&workId=58491082",
       "first_seen": "2026-11-16T18:32:54+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "201780805-ba99d83e8f",
@@ -278,7 +278,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=58170556",
       "first_seen": "2026-11-13T13:07:02+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "219232606-1621c779be",
@@ -296,7 +296,7 @@
       "remaining_text": "",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/eval-list?courseId=219232606&classId=153566712&workId=58558183",
       "first_seen": "2026-11-18T07:26:26+08:00",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "201780805-8722437faf",
@@ -315,7 +315,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=58170689",
       "first_seen": "2026-11-13T14:28:50+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "268016715-fc0e283afd",
@@ -364,7 +364,7 @@
       "time_hint": "结束时间：11-25 18:18",
       "url": "",
       "first_seen": "2026-11-26T14:42:51+08:00",
-      "last_seen": "2026-11-30T03:03:57+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "214014802-ce4d3f2a40",
@@ -412,9 +412,9 @@
       "deadline": "2026-11-29T23:59:00+08:00",
       "deadline_exact": true,
       "remaining_text": "",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&cpi=577967959&workId=59023749&answerId=55881739&enc=ac13de9247fd5ad4b4e025bcd5d60697",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&workId=59023749",
       "first_seen": "2026-11-28T00:50:10+08:00",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "228141406-6acf5f8fe4",
@@ -427,13 +427,13 @@
       "label": "",
       "status": "待批阅",
       "state": "submitted",
-      "deadline": "2026-11-30T23:58:39+08:00",
+      "deadline": "2026-11-30T23:58:29+08:00",
       "deadline_exact": false,
-      "remaining_text": "剩余17小时36分钟",
+      "remaining_text": "剩余16小时31分钟",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=228141406&classId=157088208&workId=58771731",
       "first_seen": "2026-11-26T10:23:45+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "228141406-08ea8dd7e1",
@@ -446,13 +446,13 @@
       "label": "",
       "status": "待批阅",
       "state": "submitted",
-      "deadline": "2026-11-30T23:58:39+08:00",
+      "deadline": "2026-11-30T23:58:29+08:00",
       "deadline_exact": false,
-      "remaining_text": "剩余17小时36分钟",
+      "remaining_text": "剩余16小时31分钟",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=228141406&classId=157088208&workId=58771753",
       "first_seen": "2026-11-26T10:23:45+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "201780805-91a2fb0283",
@@ -467,12 +467,12 @@
       "state": "pending",
       "deadline": "2026-12-04T15:44:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余105小时21分钟",
+      "remaining_text": "剩余104小时17分钟",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=59032660",
       "start_time": "2026-11-29T15:44:00+08:00",
       "first_seen": "2026-11-29T17:19:23+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "201780805-61bab97775",
@@ -487,12 +487,12 @@
       "state": "pending",
       "deadline": "2026-12-04T15:46:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余105小时23分钟",
+      "remaining_text": "剩余104小时18分钟",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=59032669",
       "start_time": "2026-11-29T15:45:00+08:00",
       "first_seen": "2026-11-29T17:19:23+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "268008349-7bcd10c306",
@@ -505,12 +505,12 @@
       "label": "考试",
       "status": "已完成",
       "state": "done",
-      "deadline": "2026-12-13T23:59:41+08:00",
+      "deadline": "2026-12-13T23:59:32+08:00",
       "deadline_exact": false,
-      "remaining_text": "100 分 剩余329小时37分钟",
+      "remaining_text": "100 分 剩余328小时32分钟",
       "url": "https://mooc1.huuc.edu.cn/exam-ans/mooc2/exam/exam-list?courseid=268008349&clazzid=157042838&ut=s",
       "first_seen": "2026-11-13T13:07:02+08:00",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "214014802-99a973636b",
@@ -523,13 +523,13 @@
       "label": "互评",
       "status": "待批阅",
       "state": "submitted",
-      "deadline": "2026-12-31T09:51:44+08:00",
+      "deadline": "2026-12-31T09:51:35+08:00",
       "deadline_exact": false,
-      "remaining_text": "剩余747小时29分钟",
+      "remaining_text": "剩余746小时24分钟",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=214014802&classId=153270975&workId=58788782",
       "first_seen": "2026-11-26T10:23:45+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "214014802-86cdd0a71a",
@@ -563,7 +563,7 @@
       "remaining_text": "",
       "url": "https://mooc1.huuc.edu.cn/exam-ans/mooc2/exam/exam-list?courseid=268371439&clazzid=158553251&ut=s",
       "first_seen": "2026-11-13T13:07:02+08:00",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "228141406-497e31d3cf",
@@ -582,7 +582,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=228141406&classId=157088208&workId=57526332",
       "first_seen": "2026-11-13T13:07:02+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "228141406-0cc488bb65",
@@ -601,7 +601,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=228141406&classId=157088208&workId=58771802",
       "first_seen": "2026-11-26T10:23:45+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "228141406-ec9f34e1ca",
@@ -620,7 +620,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=228141406&classId=157088208&workId=58771787",
       "first_seen": "2026-11-26T10:23:45+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "228141406-6b7783323d",
@@ -639,7 +639,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=228141406&classId=157088208&workId=58771769",
       "first_seen": "2026-11-26T10:23:45+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "228141406-147d7af1f3",
@@ -658,7 +658,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=228141406&classId=157088208&workId=58204806",
       "first_seen": "2026-11-13T13:07:02+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "228141406-6713fb5201",
@@ -677,7 +677,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=228141406&classId=157088208&workId=58204711",
       "first_seen": "2026-11-13T13:07:02+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "260598171-231e2e59be",
@@ -696,7 +696,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=260598171&classId=156188851&workId=58802014",
       "first_seen": "2026-11-26T10:23:45+08:00",
       "score": "20",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "260598171-bc92f57b1c",
@@ -715,7 +715,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=260598171&classId=156188851&workId=58802004",
       "first_seen": "2026-11-26T10:23:45+08:00",
       "score": "20",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "260598171-def44f4b92",
@@ -734,7 +734,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=260598171&classId=156188851&workId=58530024",
       "first_seen": "2026-11-18T10:27:18+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "260598171-61a8809da6",
@@ -753,7 +753,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=260598171&classId=156188851&workId=58301119",
       "first_seen": "2026-11-13T13:07:02+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "260598171-1c99ab59f3",
@@ -772,7 +772,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=260598171&classId=156188851&workId=57984053",
       "first_seen": "2026-11-13T13:07:02+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "260598171-72b229d891",
@@ -791,7 +791,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=260598171&classId=156188851&workId=57648797",
       "first_seen": "2026-11-13T13:07:02+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "260598171-a6fef1114b",
@@ -810,7 +810,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=260598171&classId=156188851&workId=57576073",
       "first_seen": "2026-11-13T13:07:02+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "260598171-96bd1e26e2",
@@ -829,7 +829,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=260598171&classId=156188851&workId=57576023",
       "first_seen": "2026-11-13T13:07:02+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "260598171-8fecdc421f",
@@ -848,7 +848,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=260598171&classId=156188851&workId=57297581",
       "first_seen": "2026-11-13T13:07:02+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "260598171-b7fb842da0",
@@ -867,7 +867,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=260598171&classId=156188851&workId=56895598",
       "first_seen": "2026-11-13T13:07:02+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "260598171-4e8c5c943b",
@@ -886,7 +886,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=260598171&classId=156188851&workId=56430556",
       "first_seen": "2026-11-13T13:07:02+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "201780805-51f684486f",
@@ -905,7 +905,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=57584189",
       "first_seen": "2026-11-13T13:07:02+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "219232606-25210e679f",
@@ -923,7 +923,7 @@
       "remaining_text": "",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/eval-list?courseId=219232606&classId=153566712&workId=58841797",
       "first_seen": "2026-11-26T10:23:45+08:00",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "219232606-6651af1cfb",
@@ -939,9 +939,9 @@
       "deadline": null,
       "deadline_exact": false,
       "remaining_text": "",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&cpi=577967959&workId=58841797&answerId=55825769&enc=95a25f909506472a49af599738281101",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&workId=58841797",
       "first_seen": "2026-11-26T10:23:45+08:00",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "219232606-725c9fce61",
@@ -959,7 +959,7 @@
       "remaining_text": "",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/eval-list?courseId=219232606&classId=153566712&workId=58763973",
       "first_seen": "2026-11-26T10:23:45+08:00",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "219232606-9f8fde3d38",
@@ -977,7 +977,7 @@
       "remaining_text": "",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/eval-list?courseId=219232606&classId=153566712&workId=58673369",
       "first_seen": "2026-11-26T10:23:45+08:00",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "219232606-2928dd1aac",
@@ -993,9 +993,9 @@
       "deadline": null,
       "deadline_exact": false,
       "remaining_text": "",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&cpi=577967959&workId=58763973&answerId=55800273&enc=4c8018239aadc38f6ea300734e8202cb",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&workId=58763973",
       "first_seen": "2026-11-26T10:23:45+08:00",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "219232606-d7a743416f",
@@ -1011,9 +1011,9 @@
       "deadline": null,
       "deadline_exact": false,
       "remaining_text": "",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&cpi=577967959&workId=58673369&answerId=55784098&enc=b0602b4509b2ee6ea537a49be7956782",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&workId=58673369",
       "first_seen": "2026-11-26T10:23:45+08:00",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "219232606-7bfb3fd544",
@@ -1031,7 +1031,7 @@
       "remaining_text": "",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/eval-list?courseId=219232606&classId=153566712&workId=58370553",
       "first_seen": "2026-11-13T13:07:02+08:00",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "219232606-dc63b1d597",
@@ -1047,10 +1047,10 @@
       "deadline": null,
       "deadline_exact": false,
       "remaining_text": "",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&cpi=577967959&workId=58370553&answerId=55746672&enc=29e2bc55fc3869c6f491e58813580390",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&workId=58370553",
       "first_seen": "2026-11-13T13:07:02+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "219232606-5b357a06f1",
@@ -1068,7 +1068,7 @@
       "remaining_text": "",
       "url": "https://mooc1.huuc.edu.cn/exam-ans/mooc2/exam/exam-list?courseid=219232606&clazzid=153566712&ut=s",
       "first_seen": "2026-11-26T10:23:45+08:00",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "219232606-f1dafa4ec2",
@@ -1086,7 +1086,7 @@
       "remaining_text": "",
       "url": "https://mooc1.huuc.edu.cn/exam-ans/mooc2/exam/exam-list?courseid=219232606&clazzid=153566712&ut=s",
       "first_seen": "2026-11-15T15:26:24+08:00",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "219232606-fcedf41184",
@@ -1104,7 +1104,7 @@
       "remaining_text": "",
       "url": "https://mooc1.huuc.edu.cn/exam-ans/mooc2/exam/exam-list?courseid=219232606&clazzid=153566712&ut=s",
       "first_seen": "2026-11-13T13:07:02+08:00",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "219232606-9eea2c518b",
@@ -1122,7 +1122,7 @@
       "remaining_text": "",
       "url": "https://mooc1.huuc.edu.cn/exam-ans/mooc2/exam/exam-list?courseid=219232606&clazzid=153566712&ut=s",
       "first_seen": "2026-11-13T13:07:02+08:00",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "205372276-04e9b87b21",
@@ -1138,10 +1138,10 @@
       "deadline": null,
       "deadline_exact": false,
       "remaining_text": "",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=205372276&classId=154422672&cpi=577967959&workId=56132865&answerId=55615001&enc=662c83bccfb6e100ffe426f95a2fdf49",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=205372276&classId=154422672&workId=56132865",
       "first_seen": "2026-11-13T13:07:02+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "205372276-53a0490202",
@@ -1157,10 +1157,10 @@
       "deadline": null,
       "deadline_exact": false,
       "remaining_text": "",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=205372276&classId=154422672&cpi=577967959&workId=56132395&answerId=55615031&enc=d737a3c5cd1c471228f53b1932b6b6f6",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=205372276&classId=154422672&workId=56132395",
       "first_seen": "2026-11-13T13:07:02+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     },
     {
       "id": "205372276-b727ee1d09",
@@ -1178,7 +1178,7 @@
       "remaining_text": "",
       "url": "https://mooc1.huuc.edu.cn/exam-ans/mooc2/exam/exam-list?courseid=205372276&clazzid=154422672&ut=s",
       "first_seen": "2026-11-13T13:07:02+08:00",
-      "last_seen": "2026-11-30T06:22:26+08:00"
+      "last_seen": "2026-11-30T07:27:16+08:00"
     }
   ]
 }
