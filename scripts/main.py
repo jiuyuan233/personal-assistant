@@ -1725,6 +1725,18 @@ def do_selftest() -> bool:
           and "另有 1 条未开始" in _ov_some, _ov_some)
     check("AI 的 facts 注入了作业概览（run 源码守卫）",
           "task_overview(now)" in inspect.getsource(dp.run))
+    # v2.12（用户 2026-11-30「不要给我重复发」）：降级文案只拼概况行不带清单，
+    # 清单由 info_block 全量清单承载——AI 超时走降级时清单不再出现两遍
+    _ov_brief = dp.task_overview(now, [
+        {"state": "pending", "title": "周内", "course": "c", "kind": "work",
+         "deadline": (now + timedelta(days=2)).isoformat(timespec="seconds"), "url": ""},
+        {"state": "upcoming", "title": "未开", "course": "c2", "kind": "work",
+         "deadline": None, "url": ""}], with_list=False)
+    check("作业概览精简版只带概况行不带清单（降级防重复）",
+          "还需要动手的 1 条" in _ov_brief and "📋" not in _ov_brief
+          and "↳" not in _ov_brief and "待做清单" not in _ov_brief, _ov_brief)
+    check("降级文案用精简概览（run 源码守卫）",
+          "fallback_message(kind, facts_brief" in inspect.getsource(dp.run))
     import prompts as _pm
     check("dusk/night 文案指令含「全部做完时必须夸」",
           "这必须夸" in _pm.PUSH_KIND_BRIEF["dusk"]
