@@ -503,13 +503,19 @@ def diary_facts(kind: str, today: date) -> str:
     return "\n".join(lines)
 
 
-def task_overview(now: datetime, tasks: list[dict] | None = None) -> str:
+def task_overview(now: datetime, tasks: list[dict] | None = None,
+                  with_list: bool = True) -> str:
     """给 AI 的一行作业概览事实（v1.7.1，用户 2026-11-17 报）。
 
     之前四时段的 AI prose 只拿到日记事实，**根本不知道作业做没做完**——
     傍晚档作业清零时它无话可说、也不夸。现在把确定性概览注入 facts：
     「还剩 X 条要交，今天截止 Y 条（已全部完成）/未开始 W」，
     AI 才有依据表态/夸奖。纯函数，selftest 可注入 tasks 离线测。
+    v2.12（用户 2026-11-30「不要给我重复发，要发就发全部的」）：新增
+    with_list=False 精简模式，只返回概况行。清单节（📋 待做清单/⏳ 未开始）
+    只给 AI facts（AI 有依据但不复述清单）；**降级文案必须用精简版**——
+    降级消息里清单由 info_block 的全量清单承载，facts 再拼一遍 = 一条消息
+    清单出现两遍（当天 18 点档 AI 超时走降级，用户看到重复）。
     """
     import render_readme as rr
 
@@ -537,6 +543,8 @@ def task_overview(now: datetime, tasks: list[dict] | None = None) -> str:
     if upc:
         parts.append(f"另有 {upc} 条未开始（暂不可做）")
     head = "，".join(parts) + "。"
+    if not with_list:
+        return head
     # v2.4（用户 2026-11-27：通知里必须列出具体作业条目+链接，只有数字没法行动）
     lines = [head]
     if act:
@@ -691,7 +699,13 @@ def run(kind: str) -> dict:
     hit = hitokoto()
     # v1.7.1：作业概览注入 AI 事实——之前的 prose 只有日记事实，作业清零时 AI
     # 不知道也不夸（用户 2026-11-17 报）。失败只告警，不给旧 facts 开天窗。
+    # v2.12（用户 2026-11-30「不要给我重复发，要发就发全部的」）：AI 正常时拿
+    # 全量概览（清单只做依据、提示词禁止复述）；降级文案改拼 facts_brief
+    # （只概况行）——降级消息里清单由 info_block 全量清单承载，facts 再带
+    # 一遍清单 = 同一条消息清单出现两遍（当天 18 点档 AI 超时走降级露馅）。
+    facts_brief = facts
     try:
+        facts_brief = facts + "\n" + task_overview(now, with_list=False)
         facts = facts + "\n" + task_overview(now)
     except Exception as e:
         log(f"作业概览注入失败（AI 将拿不到作业事实）：{type(e).__name__}", level="WARN")
@@ -721,7 +735,9 @@ def run(kind: str) -> dict:
     if not ai_ok:
         # 一言不在这里给：info_block() 末尾已经拼了「💬 今日一言」，
         # 再传一次会让降级消息里出现两条一模一样的话。
-        prose = fallback_message(kind, facts, "")
+        # v2.12：facts_brief 只带作业概况行不带清单——清单由 info_block
+        # 全量清单承载，同一条消息里作业条目只出现一次。
+        prose = fallback_message(kind, facts_brief, "")
         log("AI 无输出，改用确定性降级文案", level="WARN")
 
     block = info_block(kind, now, hit)
