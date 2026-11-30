@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T03:28:41+08:00",
-  "count": 132,
+  "updated_at": "2026-11-30T21:52:54+08:00",
+  "count": 133,
   "sources": [
     "校网通知公告",
     "教务处",
@@ -194,6 +194,21 @@
       ],
       "score": 3,
       "first_seen": "2026-11-14",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "2026-d8b49029f8",
+      "title": "关于2026年度河南省本科高校智慧课程拟推荐名单的公示",
+      "url": "https://jwc.huuc.edu.cn/info/1019/5590.htm",
+      "source": "教务处",
+      "publish_date": "2026-11-30",
+      "description": "",
+      "deadline": null,
+      "category": "",
+      "reason": "",
+      "tags": [],
+      "score": 2,
+      "first_seen": "2026-11-30",
       "last_seen": "2026-11-30"
     },
     {
