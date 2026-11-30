@@ -1,40 +1,20 @@
 {
-  "updated_at": "2026-11-30T10:53:01+08:00",
+  "updated_at": "2026-11-30T11:48:32+08:00",
   "stats": {
-    "pending": 3,
+    "pending": 2,
     "overdue": 0,
     "today": 0,
-    "week": 3,
+    "week": 2,
     "later": 0,
     "unknown": 0,
     "upcoming": 0,
     "dropped": {
-      "not_pending": 60,
+      "not_pending": 61,
       "overdue": 2
     },
     "courses": 14
   },
   "items": [
-    {
-      "id": "201780805-91a2fb0283",
-      "kind": "work",
-      "course": "新世纪大学英语综合教程(一)",
-      "course_id": "201780805",
-      "class_id": "156290484",
-      "title": "Unit 2 作业",
-      "work_id": "59032660",
-      "label": "",
-      "status": "未交",
-      "state": "pending",
-      "deadline": "2026-12-04T15:44:00+08:00",
-      "deadline_exact": true,
-      "remaining_text": "剩余100小时57分钟",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=59032660",
-      "start_time": "2026-11-29T15:44:00+08:00",
-      "first_seen": "2026-11-29T17:19:23+08:00",
-      "score": "100",
-      "last_seen": "2026-11-30T10:46:08+08:00"
-    },
     {
       "id": "201780805-61bab97775",
       "kind": "work",
@@ -48,12 +28,12 @@
       "state": "pending",
       "deadline": "2026-12-04T15:46:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余100小时59分钟",
+      "remaining_text": "剩余100小时0分钟",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=59032669",
       "start_time": "2026-11-29T15:45:00+08:00",
       "first_seen": "2026-11-29T17:19:23+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T10:46:08+08:00"
+      "last_seen": "2026-11-30T11:45:01+08:00"
     },
     {
       "id": "219232606-a94a7be450",
@@ -72,7 +52,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/eval-list?courseId=219232606&classId=153566712&workId=59023749",
       "start_time": "2026-11-30T07:54:00+08:00",
       "first_seen": "2026-11-30T08:31:32+08:00",
-      "last_seen": "2026-11-30T10:46:08+08:00"
+      "last_seen": "2026-11-30T11:45:01+08:00"
     }
   ],
   "courses": [
@@ -170,7 +150,7 @@
       "ismooc2": "1",
       "name": "新世纪大学英语综合教程(一)",
       "task_count": 5,
-      "pending_count": 2
+      "pending_count": 1
     },
     {
       "course_id": "219232606",
