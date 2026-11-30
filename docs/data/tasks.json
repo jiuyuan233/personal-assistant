@@ -1,20 +1,39 @@
 {
-  "updated_at": "2026-11-30T14:08:42+08:00",
+  "updated_at": "2026-11-30T15:22:14+08:00",
   "stats": {
-    "pending": 3,
+    "pending": 4,
     "overdue": 0,
     "today": 0,
-    "week": 2,
+    "week": 3,
     "later": 0,
     "unknown": 1,
     "upcoming": 0,
     "dropped": {
-      "not_pending": 60,
-      "overdue": 2
+      "not_pending": 58,
+      "overdue": 3
     },
     "courses": 14
   },
   "items": [
+    {
+      "id": "219232606-dfe3c25951",
+      "kind": "work",
+      "course": "高等数学A",
+      "course_id": "219232606",
+      "class_id": "153566712",
+      "title": "5.2微积分基本公式",
+      "work_id": "59092194",
+      "label": "互评",
+      "status": "未交",
+      "state": "pending",
+      "deadline": "2026-12-01T23:59:00+08:00",
+      "deadline_exact": true,
+      "remaining_text": "剩余32小时48分钟",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&cpi=577967959&workId=59092194&answerId=55909358&enc=8b59eed1634d68afef96ab187c41da32",
+      "start_time": "2026-11-30T14:30:00+08:00",
+      "first_seen": "2026-11-30T15:09:44+08:00",
+      "last_seen": "2026-11-30T15:09:44+08:00"
+    },
     {
       "id": "201780805-61bab97775",
       "kind": "work",
@@ -28,12 +47,12 @@
       "state": "pending",
       "deadline": "2026-12-04T15:46:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余97小时43分钟",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&cpi=577967959&workId=59032669&answerId=55401736&enc=4066cdc93384f989098d0abd569c291f",
+      "remaining_text": "剩余96小时35分钟",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=59032669",
       "start_time": "2026-11-29T15:45:00+08:00",
       "first_seen": "2026-11-29T17:19:23+08:00",
       "score": "100",
-      "last_seen": "2026-11-30T14:01:08+08:00"
+      "last_seen": "2026-11-30T15:09:44+08:00"
     },
     {
       "id": "219232606-a94a7be450",
@@ -52,7 +71,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/eval-list?courseId=219232606&classId=153566712&workId=59023749",
       "start_time": "2026-11-30T07:54:00+08:00",
       "first_seen": "2026-11-30T08:31:32+08:00",
-      "last_seen": "2026-11-30T14:01:08+08:00"
+      "last_seen": "2026-11-30T15:09:44+08:00"
     },
     {
       "id": "214014802-86cdd0a71a",
@@ -174,7 +193,7 @@
       "ismooc2": "1",
       "name": "高等数学A",
       "task_count": 16,
-      "pending_count": 1
+      "pending_count": 2
     },
     {
       "course_id": "205372276",
