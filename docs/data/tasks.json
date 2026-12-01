@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-01T22:09:09+08:00",
+  "updated_at": "2026-12-01T23:20:13+08:00",
   "stats": {
-    "pending": 3,
+    "pending": 2,
     "overdue": 0,
     "today": 0,
     "week": 2,
     "later": 0,
-    "unknown": 1,
+    "unknown": 0,
     "upcoming": 0,
     "dropped": {
-      "not_pending": 61,
+      "not_pending": 62,
       "overdue": 2
     },
     "courses": 14
@@ -28,12 +28,12 @@
       "state": "pending",
       "deadline": "2026-12-04T15:46:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余65小时44分钟",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=59032669",
+      "remaining_text": "剩余64小时31分钟",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&cpi=577967959&workId=59032669&answerId=55401736&enc=4066cdc93384f989098d0abd569c291f",
       "start_time": "2026-11-29T15:45:00+08:00",
       "first_seen": "2026-11-29T17:19:23+08:00",
       "score": "100",
-      "last_seen": "2026-12-01T22:01:08+08:00"
+      "last_seen": "2026-12-01T23:13:38+08:00"
     },
     {
       "id": "219232606-a94a7be450",
@@ -52,23 +52,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/eval-list?courseId=219232606&classId=153566712&workId=59023749",
       "start_time": "2026-11-30T07:54:00+08:00",
       "first_seen": "2026-11-30T08:31:32+08:00",
-      "last_seen": "2026-12-01T22:01:08+08:00"
-    },
-    {
-      "id": "214014802-86cdd0a71a",
-      "kind": "quiz",
-      "category": "quiz",
-      "course": "思想道德与法治（校级网络课程）",
-      "course_id": "214014802",
-      "title": "小组视频作业。",
-      "status": "未提交（待作答）",
-      "state": "pending",
-      "deadline": null,
-      "deadline_exact": false,
-      "time_hint": "",
-      "url": "",
-      "first_seen": "2026-11-27T00:44:21+08:00",
-      "last_seen": "2026-12-01T18:47:37+08:00"
+      "last_seen": "2026-12-01T23:13:38+08:00"
     }
   ],
   "courses": [
