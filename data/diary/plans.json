@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T00:15:05+08:00",
-  "count": 58,
+  "updated_at": "2026-12-02T02:09:16+08:00",
+  "count": 61,
   "repo": "jiuyuan233/obsidion-gitee",
   "items": [
     {
@@ -619,6 +619,57 @@
       "source_file": "总仓库个人-Sync/个人信息/个人信息/Tasks/日/10月/2026-10-01.md",
       "source_date": "2026-10-01",
       "origin": "checkbox",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "written_once": true,
+      "last_written": "2026-12-02"
+    },
+    {
+      "id": "-ed9bf21853",
+      "text": "学习英语",
+      "due_date": null,
+      "confidence": 0.9,
+      "state": "open",
+      "tags": [
+        "学习"
+      ],
+      "source_file": "总仓库个人-Sync/个人信息/个人信息/Tasks/日/9月/2026-09-28.md",
+      "source_date": "2026-09-28",
+      "origin": "ai",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "written_once": true,
+      "last_written": "2026-12-02"
+    },
+    {
+      "id": "-dc77e4cecb",
+      "text": "练习盲打",
+      "due_date": null,
+      "confidence": 0.9,
+      "state": "open",
+      "tags": [
+        "技能"
+      ],
+      "source_file": "总仓库个人-Sync/个人信息/个人信息/Tasks/日/9月/2026-09-28.md",
+      "source_date": "2026-09-28",
+      "origin": "ai",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "written_once": true,
+      "last_written": "2026-12-02"
+    },
+    {
+      "id": "-c101308571",
+      "text": "准备学习高数",
+      "due_date": null,
+      "confidence": 0.9,
+      "state": "open",
+      "tags": [
+        "学习"
+      ],
+      "source_file": "总仓库个人-Sync/个人信息/个人信息/Tasks/日/9月/2026-09-28.md",
+      "source_date": "2026-09-28",
+      "origin": "ai",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "written_once": true,
