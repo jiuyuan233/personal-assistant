@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T23:44:17+08:00",
-  "count": 48,
+  "updated_at": "2026-12-02T00:15:05+08:00",
+  "count": 58,
   "repo": "jiuyuan233/obsidion-gitee",
   "items": [
     {
@@ -207,7 +207,9 @@
       "source_date": "2026-10-13",
       "origin": "ai",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13"
+      "last_seen": "2026-11-13",
+      "written_once": true,
+      "last_written": "2026-12-02"
     },
     {
       "id": "3-0b9dad151c",
@@ -240,7 +242,9 @@
       "source_date": "2026-10-09",
       "origin": "ai",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13"
+      "last_seen": "2026-11-13",
+      "written_once": true,
+      "last_written": "2026-12-02"
     },
     {
       "id": "free-f5587b47b1",
@@ -307,7 +311,9 @@
       "source_date": "2026-09-28",
       "origin": "ai",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13"
+      "last_seen": "2026-11-13",
+      "written_once": true,
+      "last_written": "2026-12-02"
     },
     {
       "id": "-f066a04900",
@@ -409,7 +415,9 @@
       "source_date": "",
       "origin": "ai",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-18"
+      "last_seen": "2026-11-18",
+      "written_once": true,
+      "last_written": "2026-12-02"
     },
     {
       "id": "-c4efbdbb58",
@@ -425,7 +433,9 @@
       "source_date": "",
       "origin": "ai",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-18"
+      "last_seen": "2026-11-18",
+      "written_once": true,
+      "last_written": "2026-12-02"
     },
     {
       "id": "cot-591cac7cfb",
@@ -440,7 +450,9 @@
       "source_date": "2026-10-15",
       "origin": "checkbox",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-01",
+      "written_once": true,
+      "last_written": "2026-12-02"
     },
     {
       "id": "-8832a441cd",
@@ -455,7 +467,9 @@
       "source_date": "2026-10-15",
       "origin": "checkbox",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-01",
+      "written_once": true,
+      "last_written": "2026-12-02"
     },
     {
       "id": "-e48ad9b292",
@@ -470,7 +484,9 @@
       "source_date": "2026-10-15",
       "origin": "ai",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-01",
+      "written_once": true,
+      "last_written": "2026-12-02"
     },
     {
       "id": "-9ac9c63e12",
@@ -485,7 +501,9 @@
       "source_date": "2026-10-15",
       "origin": "ai",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-01",
+      "written_once": true,
+      "last_written": "2026-12-02"
     },
     {
       "id": "-2e40a978f5",
@@ -500,7 +518,9 @@
       "source_date": "2026-10-14",
       "origin": "ai",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-01",
+      "written_once": true,
+      "last_written": "2026-12-02"
     },
     {
       "id": "-5552b23f3f",
@@ -515,7 +535,94 @@
       "source_date": "2026-10-14",
       "origin": "ai",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-01",
+      "written_once": true,
+      "last_written": "2026-12-02"
+    },
+    {
+      "id": "-eafa97afe5",
+      "text": "是否周清",
+      "due_date": null,
+      "confidence": 1.0,
+      "state": "open",
+      "tags": [
+        "待办"
+      ],
+      "source_file": "总仓库个人-Sync/个人信息/个人信息/Tasks/日/10月/2026-10-11.md",
+      "source_date": "2026-10-11",
+      "origin": "checkbox",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "written_once": true,
+      "last_written": "2026-12-02"
+    },
+    {
+      "id": "3-fa288f6872",
+      "text": "大概就是3天一篇文章吧今天继续阅读，今天就全部阅读完",
+      "due_date": null,
+      "confidence": 1.0,
+      "state": "open",
+      "tags": [
+        "待办"
+      ],
+      "source_file": "总仓库个人-Sync/个人信息/个人信息/Tasks/日/10月/2026-10-09.md",
+      "source_date": "2026-10-09",
+      "origin": "checkbox",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "written_once": true,
+      "last_written": "2026-12-02"
+    },
+    {
+      "id": "-dbfa2e33be",
+      "text": "还有就是高数老师讲的太烂了还是听宋浩老师吧，第一章映射",
+      "due_date": null,
+      "confidence": 1.0,
+      "state": "open",
+      "tags": [
+        "待办"
+      ],
+      "source_file": "总仓库个人-Sync/个人信息/个人信息/Tasks/日/10月/2026-10-09.md",
+      "source_date": "2026-10-09",
+      "origin": "checkbox",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "written_once": true,
+      "last_written": "2026-12-02"
+    },
+    {
+      "id": "free-df1c5577be",
+      "text": "阅读free第一章",
+      "due_date": null,
+      "confidence": 1.0,
+      "state": "open",
+      "tags": [
+        "待办"
+      ],
+      "source_file": "总仓库个人-Sync/个人信息/个人信息/Tasks/日/10月/2026-10-04.md",
+      "source_date": "2026-10-04",
+      "origin": "checkbox",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "written_once": true,
+      "last_written": "2026-12-02"
+    },
+    {
+      "id": "free-355d2058a7",
+      "text": "学习free第一章",
+      "due_date": null,
+      "confidence": 1.0,
+      "state": "open",
+      "tags": [
+        "待办"
+      ],
+      "source_file": "总仓库个人-Sync/个人信息/个人信息/Tasks/日/10月/2026-10-01.md",
+      "source_date": "2026-10-01",
+      "origin": "checkbox",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "written_once": true,
+      "last_written": "2026-12-02"
     },
     {
       "id": "-c4671332f9",
@@ -800,6 +907,81 @@
       "origin": "checkbox",
       "first_seen": "2026-11-13",
       "last_seen": "2026-11-13"
+    },
+    {
+      "id": "jb-8667e4a694",
+      "text": "这jb弱智高数老师高数已经是一坨了",
+      "due_date": null,
+      "confidence": 1.0,
+      "state": "done",
+      "tags": [
+        "待办"
+      ],
+      "source_file": "总仓库个人-Sync/个人信息/个人信息/Tasks/日/10月/2026-10-10.md",
+      "source_date": "2026-10-10",
+      "origin": "checkbox",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "-b1a9cb78eb",
+      "text": "办建行银行卡",
+      "due_date": null,
+      "confidence": 1.0,
+      "state": "done",
+      "tags": [
+        "待办"
+      ],
+      "source_file": "总仓库个人-Sync/个人信息/个人信息/Tasks/日/10月/2026-10-02.md",
+      "source_date": "2026-10-02",
+      "origin": "checkbox",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "-8a68b4e899",
+      "text": "买衣服",
+      "due_date": null,
+      "confidence": 1.0,
+      "state": "done",
+      "tags": [
+        "待办"
+      ],
+      "source_file": "总仓库个人-Sync/个人信息/个人信息/Tasks/日/10月/2026-10-02.md",
+      "source_date": "2026-10-02",
+      "origin": "checkbox",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "-a38c8ae355",
+      "text": "高数映射",
+      "due_date": null,
+      "confidence": 1.0,
+      "state": "done",
+      "tags": [
+        "待办"
+      ],
+      "source_file": "总仓库个人-Sync/个人信息/个人信息/Tasks/日/10月/2026-10-01.md",
+      "source_date": "2026-10-01",
+      "origin": "checkbox",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "-cb92355fb0",
+      "text": "好好陪父母",
+      "due_date": null,
+      "confidence": 1.0,
+      "state": "done",
+      "tags": [
+        "待办"
+      ],
+      "source_file": "总仓库个人-Sync/个人信息/个人信息/Tasks/日/10月/2026-10-01.md",
+      "source_date": "2026-10-01",
+      "origin": "checkbox",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
     }
   ]
 }
