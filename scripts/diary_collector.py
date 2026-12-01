@@ -344,7 +344,8 @@ def ensure_day_memory(g: Gitee, dcfg: dict, prefixes: list[str] | None = None,
     day = (now.date() - timedelta(days=1)).isoformat()
     root = dcfg.get("path") or ""
     daily_dir = dcfg.get("daily_dir") or "日"
-    rel = f"{root}/{daily_dir}/{day}.md".lstrip("/")
+    # v2.14：日记按月归档「日/{m}月/」，路径统一走 day_file_path（按 day 月份算）
+    rel = diary_writeback.day_file_path(dcfg, day)
     if prefixes and is_excluded(rel, prefixes):
         log("[memory] 昨天的日记在私人黑名单里，不生成记忆")
         return None
@@ -598,9 +599,9 @@ def run() -> dict:
         import diary_writeback
         if diary_writeback.in_window(now_bj(), dcfg.get("writeback_window")
                                      or diary_writeback.DEFAULT_WINDOW):
-            yesterday_rel = (f"{dcfg.get('path') or ''}/"
-                             f"{dcfg.get('daily_dir') or '日'}/"
-                             f"{(today_bj() - timedelta(days=1)).isoformat()}.md").lstrip("/")
+            # v2.14：昨天日记按月份子目录读（用户 2026-12-01 新结构）
+            yesterday_rel = diary_writeback.day_file_path(
+                dcfg, (today_bj() - timedelta(days=1)).isoformat())
             y_text, _sha = g.read_file(yesterday_rel)
             english_text = ensure_daily_english(yesterday_text=strip_assistant_block(y_text or ""))
     except Exception as e:
