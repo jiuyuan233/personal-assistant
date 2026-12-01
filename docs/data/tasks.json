@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-01T23:20:13+08:00",
+  "updated_at": "2026-12-02T00:41:25+08:00",
   "stats": {
-    "pending": 2,
+    "pending": 1,
     "overdue": 0,
     "today": 0,
-    "week": 2,
+    "week": 1,
     "later": 0,
     "unknown": 0,
     "upcoming": 0,
     "dropped": {
       "not_pending": 62,
-      "overdue": 2
+      "overdue": 3
     },
     "courses": 14
   },
@@ -28,31 +28,12 @@
       "state": "pending",
       "deadline": "2026-12-04T15:46:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余64小时31分钟",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&cpi=577967959&workId=59032669&answerId=55401736&enc=4066cdc93384f989098d0abd569c291f",
+      "remaining_text": "剩余63小时10分钟",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=59032669",
       "start_time": "2026-11-29T15:45:00+08:00",
       "first_seen": "2026-11-29T17:19:23+08:00",
       "score": "100",
-      "last_seen": "2026-12-01T23:13:38+08:00"
-    },
-    {
-      "id": "219232606-a94a7be450",
-      "kind": "eval",
-      "course": "高等数学A",
-      "course_id": "219232606",
-      "class_id": "153566712",
-      "title": "5.1 定积分的概念与性质",
-      "work_id": "59023749",
-      "label": "互评",
-      "status": "待互评",
-      "state": "pending",
-      "deadline": "2026-12-05T23:54:00+08:00",
-      "deadline_exact": true,
-      "remaining_text": "",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/eval-list?courseId=219232606&classId=153566712&workId=59023749",
-      "start_time": "2026-11-30T07:54:00+08:00",
-      "first_seen": "2026-11-30T08:31:32+08:00",
-      "last_seen": "2026-12-01T23:13:38+08:00"
+      "last_seen": "2026-12-02T00:35:31+08:00"
     }
   ],
   "courses": [
@@ -158,7 +139,7 @@
       "ismooc2": "1",
       "name": "高等数学A",
       "task_count": 16,
-      "pending_count": 1
+      "pending_count": 0
     },
     {
       "course_id": "205372276",
