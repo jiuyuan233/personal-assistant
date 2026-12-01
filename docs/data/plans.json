@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T00:10:45+08:00",
-  "count": 42,
+  "updated_at": "2026-12-01T23:44:17+08:00",
+  "count": 48,
   "repo": "jiuyuan233/obsidion-gitee",
   "items": [
     {
@@ -401,6 +401,90 @@
       "origin": "ai",
       "first_seen": "2026-11-18",
       "last_seen": "2026-11-18"
+    },
+    {
+      "id": "cot-591cac7cfb",
+      "text": "宋浩数学cot章节",
+      "due_date": null,
+      "confidence": 1.0,
+      "state": "open",
+      "tags": [
+        "待办"
+      ],
+      "source_date": "2026-10-15",
+      "origin": "checkbox",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "id": "-8832a441cd",
+      "text": "英语为也想学",
+      "due_date": null,
+      "confidence": 1.0,
+      "state": "open",
+      "tags": [
+        "待办"
+      ],
+      "source_date": "2026-10-15",
+      "origin": "checkbox",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "id": "-e48ad9b292",
+      "text": "后续时间学习数学",
+      "due_date": null,
+      "confidence": 0.7,
+      "state": "open",
+      "tags": [
+        "学习"
+      ],
+      "source_date": "2026-10-15",
+      "origin": "ai",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "id": "-9ac9c63e12",
+      "text": "继续坚持戒烟",
+      "due_date": null,
+      "confidence": 0.7,
+      "state": "open",
+      "tags": [
+        "健康"
+      ],
+      "source_date": "2026-10-15",
+      "origin": "ai",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "id": "-2e40a978f5",
+      "text": "继续坚持戒烟",
+      "due_date": null,
+      "confidence": 0.7,
+      "state": "open",
+      "tags": [
+        "健康"
+      ],
+      "source_date": "2026-10-14",
+      "origin": "ai",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "id": "-5552b23f3f",
+      "text": "拯救快死的植物",
+      "due_date": null,
+      "confidence": 0.4,
+      "state": "open",
+      "tags": [
+        "生活"
+      ],
+      "source_date": "2026-10-14",
+      "origin": "ai",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01"
     },
     {
       "id": "-c4671332f9",
