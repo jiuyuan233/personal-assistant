@@ -180,6 +180,20 @@ def pick_plans(plans: list[dict], rolling: set[str], limit: int) -> list[dict]:
     return sorted(chosen, key=rank)[:limit]
 
 
+def day_file_path(cfg: dict, day: str) -> str:
+    """一天日记文件的完整路径（写回写今天、记忆/英语角读昨天，共用此函数）。
+
+    v2.14（用户 2026-12-01 调整文件结构并要求「按照我的来」）：日记按月归档
+    「日/9月/2026-09-28.md」，不再平铺「日/2026-12-01.md」。月份子目录按
+    day 自己的月份算——跨月写回/复查自然落对目录（12-01 凌晨写 12月/，
+    复查的昨天 11-30 在 11月/）。
+    """
+    root = cfg.get("path") or ""
+    daily_dir = cfg.get("daily_dir") or "日"
+    month_dir = f"{int(day[5:7])}月"
+    return f"{root}/{daily_dir}/{month_dir}/{day}.md"
+
+
 def run(today: date | None = None, g: Gitee | None = None,
         plans: list[dict] | None = None, cfg: dict | None = None,
         now: datetime | None = None,
@@ -194,11 +208,10 @@ def run(today: date | None = None, g: Gitee | None = None,
         return {"ok": False, "skipped": "no_client"}
     plans = plans if plans is not None else load_list(PLANS_PATH)
 
-    root = cfg.get("path") or ""
-    daily_dir = cfg.get("daily_dir") or "日"
+
     limit = int(cfg.get("max_writeback") or DEFAULT_MAX)
     iso = today.isoformat()
-    path = f"{root}/{daily_dir}/{iso}.md"
+    path = day_file_path(cfg, iso)
 
     state = load_json(WB_PATH) or {}
     prev_date = state.get("last_date")
