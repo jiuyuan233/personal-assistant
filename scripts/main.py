@@ -844,9 +844,18 @@ def do_selftest() -> bool:
     blk = dp.info_block("morning", now, "测试一言（来源）")
     check("早报清单含待完成作业", "待完成作业" in blk)
     check("早报清单含值得关注的公告", "值得关注的公告" in blk)
-    # 用户 2026-11-15：发布时间直接当开始时间；缺日期的也要明说「未知」
-    check("早报公告行带开始时间（即发布日期）",
-          bool(_re.search(r"开始 \d{4}-\d{2}-\d{2}", blk)) or "开始时间未知" in blk, blk[:200])
+    # 用户 2026-11-15：发布时间直接当开始时间；缺日期的也要明说「未知」。
+    # v2.13：断言改用合成数据注入——「本月起」闸随月份漂移，月初（12-01 实证）
+    # 真实公告可能被滤成 0 条，旧断言在真实 blk 里搜日期必然翻车、
+    # selftest 挂 → 每轮 run 报红卡轰炸。离线确定性铁律：数据敏感断言必须注入。
+    _nf_txt, _ = dp.notice_facts([
+        {"title": "竞赛报名", "source": "教务处", "score": 5, "publish_date": "2026-12-01",
+         "deadline": "2026-12-20", "url": "https://example.com/a", "reason": "报名"},
+        {"title": "讲座通知", "source": "学院", "score": 4, "publish_date": "",
+         "deadline": "", "url": "", "reason": ""},
+    ])
+    check("早报公告行带开始时间（即发布日期，缺日期明说未知）",
+          "开始 2026-12-01" in _nf_txt and "开始时间未知" in _nf_txt, _nf_txt[:200])
     check("早报清单含一言", "今日一言" in blk and "测试一言" in blk)
     # v1.7.2（用户 2026-11-17）：清单里每条作业带状态标注（待互评/待做/未开始…）
     _st_tasks = [
