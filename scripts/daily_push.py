@@ -126,7 +126,7 @@ def study_facts(now: datetime, tasks: list[dict] | None = None) -> tuple[str, li
     return "\n".join(lines), kept
 
 
-def notice_facts() -> tuple[str, list[dict]]:
+def notice_facts(items: list[dict] | None = None) -> tuple[str, list[dict]]:
     """值得关注的公告：相关度 >= 3，按分降序。与 README 公告节同一门槛。
 
     时效过滤（用户 2026-11-14：「时间都截至了还给我发」）：已过截止或无截止但
@@ -137,9 +137,13 @@ def notice_facts() -> tuple[str, list[dict]]:
     开始时间（用户 2026-11-15：「就把发布时间当作开始时间」）：每条直接以发布日期
     作为开始时间标注 —— 公告正文里几乎从不写「活动从哪天开始」，发布日就是
     学生能拿到的最早时间锚点，README 公告表的「日期」列同源（publish_date）。
+    v2.13：items 可注入（selftest 离线确定性）——「本月起」闸随月份漂移，
+    月初真实公告可能被滤成 0 条，条目行断言不能踩真实数据的雷
+    （2026-12-01 实证：公告 0 条 → selftest 挂 → 每轮 run 报红卡轰炸一上午）。
     """
     from utils import notice_stale
-    items = load_list(DATA_DIR / "notice" / "notices.json")
+    if items is None:
+        items = load_list(DATA_DIR / "notice" / "notices.json")
     month_start = now_bj().date().replace(day=1).isoformat()  # v1.7.0：飞书只推本月起的
     hot = [n for n in items
            if (n.get("score") or 0) >= NOTICE_MIN_SCORE
