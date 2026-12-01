@@ -1126,8 +1126,8 @@ def do_selftest() -> bool:
     from pathlib import Path
 
     prev_blk = dw.render_block("2026-11-13", [("a", "昨天的", True), ("b", "滚动的", False)])
-    fake_files = {"Tasks/日/2026-11-13.md": ("# 昨天我自己写的\n" + prev_blk, "s0"),
-                  "Tasks/日/2026-11-14.md": ("# 今天我自己写的\n", "s1")}
+    fake_files = {"Tasks/日/11月/2026-11-13.md": ("# 昨天我自己写的\n" + prev_blk, "s0"),
+                  "Tasks/日/11月/2026-11-14.md": ("# 今天我自己写的\n", "s1")}
     wb_plans = [{"id": "a", "text": "昨天的", "state": "open", "first_seen": "2026-11-12"},
                 {"id": "b", "text": "滚动的", "state": "open", "first_seen": "2026-11-01"},
                 {"id": "c", "text": "新挖到的", "state": "open", "first_seen": "2026-11-13"}]
@@ -1137,7 +1137,7 @@ def do_selftest() -> bool:
         with tempfile.TemporaryDirectory() as td:
             dw.WB_PATH = Path(td) / "writeback.json"
             dw.save_json(dw.WB_PATH, {"last_date": "2026-11-13",
-                                      "last_path": "Tasks/日/2026-11-13.md"})
+                                      "last_path": "Tasks/日/11月/2026-11-13.md"})
 
             fg = FakeGitee(fake_files)
             r = dw.run(g=fg, plans=wb_plans, cfg=wb_cfg,
@@ -1151,7 +1151,7 @@ def do_selftest() -> bool:
             r2 = dw.run(g=fg2, plans=wb_plans, cfg=wb_cfg,
                         now=datetime(2026, 11, 14, 0, 7, tzinfo=BJ_TZ))
             check("凌晨窗口内正常写入", len(fg2.attempts) == 1 and r2.get("written") == 2, str(r2))
-            body = fg2.files["Tasks/日/2026-11-14.md"][0]
+            body = fg2.files["Tasks/日/11月/2026-11-14.md"][0]
             check("写入保留用户正文", body.startswith("# 今天我自己写的"))
             check("已完成计划不再滚进新一天", "pid:a" not in body and "pid:b" in body and "pid:c" in body)
 
@@ -1160,7 +1160,7 @@ def do_selftest() -> bool:
                         now=datetime(2026, 11, 14, 2, 7, tzinfo=BJ_TZ))
             check("sha 冲突重读后重试", len(fg3.attempts) == 2 and r3.get("ok"), str(r3))
             check("重试保住用户并发编辑",
-                  "用户凌晨补的一句话" in fg3.files["Tasks/日/2026-11-14.md"][0])
+                  "用户凌晨补的一句话" in fg3.files["Tasks/日/11月/2026-11-14.md"][0])
     finally:
         dw.WB_PATH = saved_wb
 
@@ -1196,13 +1196,13 @@ def do_selftest() -> bool:
     try:
         with tempfile.TemporaryDirectory() as td:
             dc.MEMORY_PATH = Path(td) / "memory.json"
-            fg_m = FakeGitee({"Tasks/日/2026-11-13.md": ("充实的一天，写了好多字 " * 5, "m0")})
+            fg_m = FakeGitee({"Tasks/日/11月/2026-11-13.md": ("充实的一天，写了好多字 " * 5, "m0")})
             out_m = dc.ensure_day_memory(fg_m, mem_cfg, [],
                                          now=datetime(2026, 11, 14, 12, 7, tzinfo=BJ_TZ))
             check("记忆：窗口外不生成", out_m is None
                   and not (dc.load_json(dc.MEMORY_PATH) or {}).get("items"))
 
-            fg_m2 = FakeGitee({"Tasks/日/2026-11-13.md":
+            fg_m2 = FakeGitee({"Tasks/日/11月/2026-11-13.md":
                                ("# 充实的一天\n\n- [x] 搞定三章总结\n- [ ] 背单词\n晚上刷了两小时题。", "m1")})
             ai_m = FakeAI("昨天你把三章总结拿下了，还顺手把单词挂在明天。哼，别飘。")
             out_m2 = dc.ensure_day_memory(fg_m2, mem_cfg, [], now=_mem_dt, client=ai_m)
@@ -1218,17 +1218,17 @@ def do_selftest() -> bool:
             # 换一批场景前清空账本，避免上一步的 2026-11-13 ai 条目串场
             dc.save_json(dc.MEMORY_PATH, {"items": []})
 
-            fg_m3 = FakeGitee({"Tasks/日/2026-11-13.md": ("短", "m2")})
+            fg_m3 = FakeGitee({"Tasks/日/11月/2026-11-13.md": ("短", "m2")})
             out_m4 = dc.ensure_day_memory(fg_m3, mem_cfg, [], now=_mem_dt, client=FakeAI("x"))
             out_m5 = dc.ensure_day_memory(FakeGitee({}), mem_cfg, [], now=_mem_dt, client=FakeAI("x"))
-            fg_m5 = FakeGitee({"Tasks/日/2026-11-13.md": ("足够长的日记内容 " * 8, "m3")})
+            fg_m5 = FakeGitee({"Tasks/日/11月/2026-11-13.md": ("足够长的日记内容 " * 8, "m3")})
             out_m6 = dc.ensure_day_memory(fg_m5, mem_cfg, ["Tasks/日"], now=_mem_dt,
                                            client=FakeAI("x"))
             check("记忆：太短/不存在/私人路径都不生成",
                   out_m4 is None and out_m5 is None and out_m6 is None)
 
             dc.save_json(dc.MEMORY_PATH, {"items": []})
-            fg_m6 = FakeGitee({"Tasks/日/2026-11-13.md": ("足够长的日记内容 " * 8, "m4")})
+            fg_m6 = FakeGitee({"Tasks/日/11月/2026-11-13.md": ("足够长的日记内容 " * 8, "m4")})
             out_m7 = dc.ensure_day_memory(fg_m6, mem_cfg, [], now=_mem_dt,
                                            client=FakeAI("", fail=True))
             check("记忆：AI 失败用离线摘要占位", out_m7 and "离线摘要" in out_m7, str(out_m7))
@@ -1247,10 +1247,10 @@ def do_selftest() -> bool:
             saved_wb2 = dw.WB_PATH
             dw.WB_PATH = Path(td) / "writeback_test.json"
             try:
-                fg_w = FakeGitee({"Tasks/日/2026-11-14.md": ("# 今天\n", "w1")})
+                fg_w = FakeGitee({"Tasks/日/11月/2026-11-14.md": ("# 今天\n", "w1")})
                 r_w = dw.run(g=fg_w, plans=[], cfg=wb_cfg, memory="记得你昨天熬夜了。哼。",
                              now=datetime(2026, 11, 14, 3, 7, tzinfo=BJ_TZ))
-                body_w = fg_w.files["Tasks/日/2026-11-14.md"][0]
+                body_w = fg_w.files["Tasks/日/11月/2026-11-14.md"][0]
                 check("写回：记忆段落随计划一起写入（标昨天的日期）",
                       dw.MEM_BLOCK_START in body_w and "记得你昨天熬夜了" in body_w
                       and "助手记得 · 2026-11-13" in body_w and r_w.get("ok"), body_w[:120])
@@ -1258,12 +1258,22 @@ def do_selftest() -> bool:
                 r_w2 = dw.run(g=fg_w2, plans=[], cfg=wb_cfg, memory="只有记忆也要写。",
                               now=datetime(2026, 11, 14, 4, 7, tzinfo=BJ_TZ))
                 check("写回：无计划无正文但有记忆也写入（新建骨架）",
-                      "只有记忆也要写" in (fg_w2.files.get("Tasks/日/2026-11-14.md") or ("",))[0]
+                      "只有记忆也要写" in (fg_w2.files.get("Tasks/日/11月/2026-11-14.md") or ("",))[0]
                       and r_w2.get("ok"))
             finally:
                 dw.WB_PATH = saved_wb2
     finally:
         dc.MEMORY_PATH = saved_mem
+
+    # v2.14：日记按月份子目录归档（用户 2026-12-01 调整文件结构「按照我的来」），
+    # 写回/记忆/英语角统一走 day_file_path，跨月自动落对目录
+    check("日记路径按月份子目录跟随（跨月不串）",
+          dw.day_file_path({"path": "Tasks", "daily_dir": "日"}, "2026-12-01")
+          == "Tasks/日/12月/2026-12-01.md"
+          and dw.day_file_path({"path": "Tasks", "daily_dir": "日"}, "2026-09-28")
+          == "Tasks/日/9月/2026-09-28.md"
+          and dw.day_file_path({"path": "Tasks", "daily_dir": "日"}, "2026-11-30")
+          == "Tasks/日/11月/2026-11-30.md")
 
     yml = (rr.REPO_ROOT / ".github" / "workflows" / "assistant.yml").read_text(encoding="utf-8")
     check("只有一条 cron（多条会被 GitHub 节流丢掉）",
