@@ -1,38 +1,38 @@
 {
-  "updated_at": "2026-12-01T18:53:11+08:00",
+  "updated_at": "2026-12-01T20:01:50+08:00",
   "week": "第 13 周 / 共 18 周",
   "stats": {
-    "pending": 5,
+    "pending": 4,
     "overdue": 0,
     "today": 1,
     "week": 2,
     "later": 0,
     "unknown": 1,
-    "upcoming": 1,
+    "upcoming": 0,
     "dropped": {
-      "not_pending": 58,
-      "overdue": 3
+      "not_pending": 60,
+      "overdue": 2
     },
     "courses": 14,
-    "suffix": "，其中 **1 项今天截止**，**1 项截止未知（可能已逾期，请点进去确认）**，1 项未开始（老师开放后自动进入待办）"
+    "suffix": "，其中 **1 项今天截止**，**1 项截止未知（可能已逾期，请点进去确认）**"
   },
   "sources": {
     "study": {
-      "last_success": "2026-12-01T18:47:37+08:00",
+      "last_success": "2026-12-01T19:54:27+08:00",
       "ok": true,
       "status": "ok",
       "courses": 14,
       "courses_ok": 14,
       "courses_failed": 0,
       "tasks": 66,
-      "pending": 7,
+      "pending": 6,
       "unknown_deadline": 0,
       "anomalies": [],
       "urgent_sig": "219232606-c1fefcdbad",
       "urgent_count": 1,
-      "quiz_cursor": 12,
-      "stat_cursor": 0,
-      "last_attempt": "2026-12-01T18:47:37+08:00"
+      "quiz_cursor": 0,
+      "stat_cursor": 2,
+      "last_attempt": "2026-12-01T19:54:27+08:00"
     }
   }
 }
