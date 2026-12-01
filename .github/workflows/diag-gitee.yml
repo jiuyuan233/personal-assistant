@@ -1,0 +1,68 @@
+name: gitee-诊断
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pa-diag
+  cancel-in-progress: false
+
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: 列 Gitee 仓库 md 路径（过滤私人黑名单）
+        env:
+          GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
+          DIARY_EXCLUDE: ${{ secrets.DIARY_EXCLUDE }}
+        run: |
+          python - <<'EOF'
+          import json
+          import os
+          import urllib.parse
+          import urllib.request
+
+          token = os.environ["GITEE_TOKEN"]
+          excl = [p.strip() for p in (os.environ.get("DIARY_EXCLUDE") or "")
+                  .replace(";", ",").replace("\n", ",").split(",") if p.strip()]
+
+          def excluded(rel):
+              return any(rel == p or rel.startswith(p + "/") for p in excl)
+
+          base = ("https://gitee.com/api/v5/repos/jiuyuan233/obsidion-gitee"
+                  "/contents/")
+          md, dirs = [], []
+
+          def walk(path, depth=0):
+              if depth > 8:
+                  return
+              url = base + (urllib.parse.quote(path) + "?" if path else "?")
+              url += "ref=master&access_token=" + token
+              try:
+                  with urllib.request.urlopen(url, timeout=30) as r:
+                      items = json.load(r)
+              except Exception as e:
+                  print("ERR", path or "/", e)
+                  return
+              for it in items:
+                  p = it.get("path") or ""
+                  if it.get("type") == "dir":
+                      if not excluded(p):
+                          dirs.append(p)
+                          walk(p, depth + 1)
+                  elif p.endswith(".md") and not excluded(p):
+                      md.append(p)
+
+          walk("")
+          print(f"非黑名单 md 共 {len(md)} 个；目录共 {len(dirs)} 个")
+          print("--- 目录列表 ---")
+          for p in sorted(dirs):
+              print("DIR", p)
+          print("--- md 列表 ---")
+          for p in sorted(md):
+              print("MD", p)
+          EOF
