@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T21:31:12+08:00",
+  "updated_at": "2026-12-02T22:36:51+08:00",
   "stats": {
     "pending": 1,
     "overdue": 0,
@@ -9,8 +9,8 @@
     "unknown": 0,
     "upcoming": 0,
     "dropped": {
-      "not_pending": 63,
-      "overdue": 2
+      "not_pending": 62,
+      "overdue": 3
     },
     "courses": 14
   },
@@ -32,7 +32,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/eval-list?courseId=219232606&classId=153566712&workId=59092194",
       "start_time": "2026-12-02T07:30:00+08:00",
       "first_seen": "2026-12-02T08:04:13+08:00",
-      "last_seen": "2026-12-02T21:24:57+08:00"
+      "last_seen": "2026-12-02T22:26:34+08:00"
     }
   ],
   "courses": [
