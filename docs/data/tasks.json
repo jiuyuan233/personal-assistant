@@ -1,40 +1,20 @@
 {
-  "updated_at": "2026-12-02T13:44:42+08:00",
+  "updated_at": "2026-12-02T14:50:16+08:00",
   "stats": {
-    "pending": 2,
+    "pending": 1,
     "overdue": 0,
     "today": 0,
-    "week": 2,
+    "week": 1,
     "later": 0,
     "unknown": 0,
     "upcoming": 0,
     "dropped": {
-      "not_pending": 62,
+      "not_pending": 63,
       "overdue": 2
     },
     "courses": 14
   },
   "items": [
-    {
-      "id": "201780805-61bab97775",
-      "kind": "work",
-      "course": "新世纪大学英语综合教程(一)",
-      "course_id": "201780805",
-      "class_id": "156290484",
-      "title": "Unit 3 作业",
-      "work_id": "59032669",
-      "label": "",
-      "status": "未交",
-      "state": "pending",
-      "deadline": "2026-12-04T15:46:00+08:00",
-      "deadline_exact": true,
-      "remaining_text": "剩余50小时9分钟",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=59032669",
-      "start_time": "2026-11-29T15:45:00+08:00",
-      "first_seen": "2026-11-29T17:19:23+08:00",
-      "score": "100",
-      "last_seen": "2026-12-02T13:36:19+08:00"
-    },
     {
       "id": "219232606-6484c6b4ab",
       "kind": "eval",
@@ -52,7 +32,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/eval-list?courseId=219232606&classId=153566712&workId=59092194",
       "start_time": "2026-12-02T07:30:00+08:00",
       "first_seen": "2026-12-02T08:04:13+08:00",
-      "last_seen": "2026-12-02T13:36:19+08:00"
+      "last_seen": "2026-12-02T14:45:48+08:00"
     }
   ],
   "courses": [
@@ -150,7 +130,7 @@
       "ismooc2": "1",
       "name": "新世纪大学英语综合教程(一)",
       "task_count": 5,
-      "pending_count": 1
+      "pending_count": 0
     },
     {
       "course_id": "219232606",
