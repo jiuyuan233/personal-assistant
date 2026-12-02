@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T05:29:39+08:00",
-  "count": 133,
+  "updated_at": "2026-12-02T11:53:29+08:00",
+  "count": 134,
   "sources": [
     "校网通知公告",
     "教务处",
@@ -101,6 +101,21 @@
       ],
       "score": 3,
       "first_seen": "2026-11-13",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "2026-2014d6181e",
+      "title": "关于举办2026年第十六期校友创新大讲堂的通知",
+      "url": "https://www.huuc.edu.cn/info/1061/27278.htm",
+      "source": "校网通知公告",
+      "publish_date": "2026-12-02",
+      "description": "",
+      "deadline": null,
+      "category": "",
+      "reason": "",
+      "tags": [],
+      "score": 2,
+      "first_seen": "2026-12-02",
       "last_seen": "2026-12-02"
     },
     {
