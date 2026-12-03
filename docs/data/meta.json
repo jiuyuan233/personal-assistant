@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-03T23:43:20+08:00",
+  "updated_at": "2026-12-04T00:07:58+08:00",
   "week": "第 13 周 / 共 18 周",
   "stats": {
     "pending": 2,
     "overdue": 0,
-    "today": 0,
-    "week": 2,
+    "today": 1,
+    "week": 1,
     "later": 0,
     "unknown": 0,
     "upcoming": 0,
@@ -14,7 +14,7 @@
       "overdue": 2
     },
     "courses": 14,
-    "suffix": ""
+    "suffix": "，其中 **1 项今天截止**"
   },
   "sources": {
     "study": {
