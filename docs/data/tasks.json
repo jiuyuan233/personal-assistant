@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T21:47:58+08:00",
+  "updated_at": "2026-12-05T00:04:14+08:00",
   "stats": {
     "pending": 1,
     "overdue": 0,
@@ -16,7 +16,7 @@
   },
   "items": [
     {
-      "id": "219232606-2e2df0990a",
+      "id": "219232606-4657f0e085",
       "kind": "work",
       "course": "高等数学A",
       "course_id": "219232606",
@@ -28,11 +28,11 @@
       "state": "pending",
       "deadline": "2026-12-06T23:59:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余50小时21分钟",
+      "remaining_text": "剩余48小时5分钟",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&workId=59275338",
       "start_time": "2026-12-04T20:54:00+08:00",
-      "first_seen": "2026-12-04T21:36:55+08:00",
-      "last_seen": "2026-12-04T21:36:55+08:00"
+      "first_seen": "2026-12-04T23:53:11+08:00",
+      "last_seen": "2026-12-04T23:53:11+08:00"
     }
   ],
   "courses": [
