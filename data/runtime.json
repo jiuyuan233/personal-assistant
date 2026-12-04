@@ -11,14 +11,15 @@
   },
   "pushed": {
     "morning": "2026-12-04",
-    "noon": "2026-12-03",
+    "noon": "2026-12-04",
     "night": "2026-12-03",
     "dusk": "2026-12-03"
   },
   "errors": {},
   "writeback_date": "2026-12-04",
-  "last_tick": "2026-12-04T11:59:31+08:00",
+  "last_tick": "2026-12-04T12:05:39+08:00",
   "last_results": {
+    "noon": true,
     "finalize": true
   },
   "notified_new": {
