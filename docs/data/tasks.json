@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T11:17:28+08:00",
+  "updated_at": "2026-12-04T19:29:39+08:00",
   "stats": {
     "pending": 0,
     "overdue": 0,
@@ -9,8 +9,8 @@
     "unknown": 0,
     "upcoming": 0,
     "dropped": {
-      "not_pending": 63,
-      "overdue": 3
+      "not_pending": 62,
+      "overdue": 4
     },
     "courses": 14
   },
