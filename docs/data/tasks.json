@@ -1,20 +1,40 @@
 {
-  "updated_at": "2026-12-04T19:29:39+08:00",
+  "updated_at": "2026-12-04T21:47:58+08:00",
   "stats": {
-    "pending": 0,
+    "pending": 1,
     "overdue": 0,
     "today": 0,
-    "week": 0,
+    "week": 1,
     "later": 0,
     "unknown": 0,
     "upcoming": 0,
     "dropped": {
-      "not_pending": 62,
+      "not_pending": 61,
       "overdue": 4
     },
     "courses": 14
   },
-  "items": [],
+  "items": [
+    {
+      "id": "219232606-2e2df0990a",
+      "kind": "work",
+      "course": "高等数学A",
+      "course_id": "219232606",
+      "class_id": "153566712",
+      "title": "5.3分部积分法5.4反常积分",
+      "work_id": "59275338",
+      "label": "互评",
+      "status": "未交",
+      "state": "pending",
+      "deadline": "2026-12-06T23:59:00+08:00",
+      "deadline_exact": true,
+      "remaining_text": "剩余50小时21分钟",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&workId=59275338",
+      "start_time": "2026-12-04T20:54:00+08:00",
+      "first_seen": "2026-12-04T21:36:55+08:00",
+      "last_seen": "2026-12-04T21:36:55+08:00"
+    }
+  ],
   "courses": [
     {
       "course_id": "269154829",
@@ -118,7 +138,7 @@
       "ismooc2": "1",
       "name": "高等数学A",
       "task_count": 16,
-      "pending_count": 0
+      "pending_count": 1
     },
     {
       "course_id": "205372276",
