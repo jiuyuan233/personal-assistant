@@ -1,20 +1,36 @@
 {
-  "updated_at": "2026-12-05T12:08:03+08:00",
+  "updated_at": "2026-12-05T13:25:25+08:00",
   "stats": {
-    "pending": 2,
+    "pending": 3,
     "overdue": 0,
     "today": 0,
-    "week": 2,
+    "week": 3,
     "later": 0,
     "unknown": 0,
     "upcoming": 0,
     "dropped": {
-      "not_pending": 61,
-      "overdue": 4
+      "not_pending": 58,
+      "overdue": 6
     },
     "courses": 14
   },
   "items": [
+    {
+      "id": "219232606-928ad4b2aa",
+      "kind": "quiz",
+      "category": "quiz",
+      "course": "高等数学A",
+      "course_id": "219232606",
+      "title": "第五章知识点总结（每页写上：姓名学号）",
+      "status": "未提交（已作答）",
+      "state": "pending",
+      "deadline": "2026-12-06T23:56:43+08:00",
+      "deadline_exact": true,
+      "time_hint": "",
+      "url": "",
+      "first_seen": "2026-12-05T00:49:38+08:00",
+      "last_seen": "2026-12-05T13:09:38+08:00"
+    },
     {
       "id": "219232606-4657f0e085",
       "kind": "work",
@@ -28,11 +44,11 @@
       "state": "pending",
       "deadline": "2026-12-06T23:59:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余35小时57分钟",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&workId=59275338",
+      "remaining_text": "剩余34小时48分钟",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&cpi=577967959&workId=59275338&answerId=55955578&enc=0234743d487eb5b36066638f7dcbb89b",
       "start_time": "2026-12-04T20:54:00+08:00",
       "first_seen": "2026-12-04T23:53:11+08:00",
-      "last_seen": "2026-12-05T12:01:10+08:00"
+      "last_seen": "2026-12-05T13:09:38+08:00"
     },
     {
       "id": "219232606-8287ebf413",
@@ -51,7 +67,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/eval-list?courseId=219232606&classId=153566712&workId=59209425",
       "start_time": "2026-12-05T08:05:00+08:00",
       "first_seen": "2026-12-05T08:52:12+08:00",
-      "last_seen": "2026-12-05T12:01:10+08:00"
+      "last_seen": "2026-12-05T13:09:38+08:00"
     }
   ],
   "courses": [

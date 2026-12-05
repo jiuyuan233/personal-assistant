@@ -1,38 +1,38 @@
 {
-  "updated_at": "2026-12-05T12:08:03+08:00",
+  "updated_at": "2026-12-05T13:25:25+08:00",
   "week": "第 13 周 / 共 18 周",
   "stats": {
-    "pending": 2,
+    "pending": 3,
     "overdue": 0,
     "today": 0,
-    "week": 2,
+    "week": 3,
     "later": 0,
     "unknown": 0,
     "upcoming": 0,
     "dropped": {
-      "not_pending": 61,
-      "overdue": 4
+      "not_pending": 58,
+      "overdue": 6
     },
     "courses": 14,
     "suffix": ""
   },
   "sources": {
     "study": {
-      "last_success": "2026-12-05T12:01:10+08:00",
+      "last_success": "2026-12-05T13:09:38+08:00",
       "ok": true,
       "status": "ok",
       "courses": 14,
       "courses_ok": 14,
       "courses_failed": 0,
       "tasks": 67,
-      "pending": 6,
+      "pending": 9,
       "unknown_deadline": 0,
       "anomalies": [],
       "urgent_sig": "",
       "urgent_count": 0,
-      "quiz_cursor": 12,
-      "stat_cursor": 6,
-      "last_attempt": "2026-12-05T12:01:10+08:00"
+      "quiz_cursor": 0,
+      "stat_cursor": 8,
+      "last_attempt": "2026-12-05T13:09:38+08:00"
     }
   }
 }
