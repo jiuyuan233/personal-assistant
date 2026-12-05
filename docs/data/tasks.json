@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T14:11:01+08:00",
+  "updated_at": "2026-12-05T15:18:42+08:00",
   "stats": {
     "pending": 3,
     "overdue": 0,
@@ -44,11 +44,11 @@
       "state": "pending",
       "deadline": "2026-12-06T23:59:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余33小时51分钟",
+      "remaining_text": "剩余32小时46分钟",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&workId=59275338",
       "start_time": "2026-12-04T20:54:00+08:00",
       "first_seen": "2026-12-04T23:53:11+08:00",
-      "last_seen": "2026-12-05T14:06:16+08:00"
+      "last_seen": "2026-12-05T15:12:13+08:00"
     },
     {
       "id": "219232606-8287ebf413",
@@ -67,7 +67,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/eval-list?courseId=219232606&classId=153566712&workId=59209425",
       "start_time": "2026-12-05T08:05:00+08:00",
       "first_seen": "2026-12-05T08:52:12+08:00",
-      "last_seen": "2026-12-05T14:06:16+08:00"
+      "last_seen": "2026-12-05T15:12:13+08:00"
     }
   ],
   "courses": [
