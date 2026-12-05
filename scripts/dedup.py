@@ -248,13 +248,30 @@ def merge_quiz(old_list: list[dict], new_list: list[dict],
             if old.get("deadline_exact") and not new.get("deadline_exact"):
                 new["deadline"] = old["deadline"]
                 new["deadline_exact"] = True
+            # v2.15（用户 2026-12-05 报「高等数学A 状态错误」）：本轮补抓失败
+            # （status 空 → unknown）时**沿用旧状态**——补抓失败是环境波动
+            # （Actions 跨洋页面挂载慢，实测 5 条全部抓空），不该让已有状态
+            # 退化成 unknown；下轮补抓成功自然刷新。url 同理（空导致无法复核）。
+            if not new.get("status") and old.get("status"):
+                new["status"] = old["status"]
+                new["state"] = old["state"]
+            if not new.get("url") and old.get("url"):
+                new["url"] = old["url"]
         else:
             new["first_seen"] = stamp
             fresh += 1
         new["last_seen"] = stamp
         out.append(new)
+    # v2.15：id 已被新条目替换的旧条目**不再保留**——旧 quiz 条目可能没有
+    # class_id 字段（首轮 parse_active_blocks 产物），(course_id, None) 永远
+    # 不在 covered 里，同 id 旧条目会与新条目共存成对堆积，再被
+    # dedupe_by_identity 按「unknown 版本丢弃」清掉——结果就是**新状态永远
+    # 进不了库**（高数「未提交」卡 9 天的根因）。按 id 排除后才轮到
+    # covered 排除（同课改名的旧活动仍随覆盖语义清掉）。
+    new_ids = {t["id"] for t in new_list}
     kept_old = [dict(t) for t in old_list
-                if (t.get("course_id"), t.get("class_id")) not in covered]
+                if t["id"] not in new_ids
+                and (t.get("course_id"), t.get("class_id")) not in covered]
     out.extend(kept_old)
     log(f"随堂合并：本轮覆盖 {len(covered)} 门课，新增 {fresh} 条，"
         f"未覆盖保留 {len(kept_old)} 条")
