@@ -642,9 +642,11 @@ def _quiz42_status(ctx, mid_url: str, aid: str) -> str:
                f"&activeId={aid}&fid={vals['fid']}&timetable={vals['timetable']}")
         page.goto(url, wait_until="domcontentloaded", timeout=60000)
         best = ""
+        answered = ""
         # 实测该域页面挂载极慢（situationalDialogue 51s 才出 innerText）——
-        # 轮询 60s，出现即返回
-        for _ in range(60):
+        # v2.15：Actions 跨洋实测 60s 全灭（2026-12-05 高数 5 条补状态全失败，
+        # 状态卡在首轮 9 天），轮询 60s → 120s，出现即返回。
+        for _ in range(120):
             page.wait_for_timeout(1000)
             for f in page.frames:
                 try:
@@ -653,6 +655,13 @@ def _quiz42_status(ctx, mid_url: str, aid: str) -> str:
                     continue
                 if "个人最终得分" in txt:
                     continue  # 误入分组任务详情，跳过
+                # v2.15：答题界面形态检测（高数第五章实证：已作答未提交的
+                # 详情页**没有状态词**，只有题号面板「当前题目 已答 未答」+
+                # 「提交」按钮）——有作答痕迹就给明确「未提交」而不是 unknown。
+                if not answered and "当前题目" in txt \
+                        and ("已答" in txt or "未答" in txt):
+                    answered = ("未提交（已作答）" if "已答" in txt
+                                else "未提交（待作答）")
                 for ln in txt.splitlines():
                     ln2 = ln.strip()
                     if ln2 and len(ln2) < 60 and not GROUP_TAG.fullmatch(ln2)                             and "未答" not in ln2 and "当前题目" not in ln2                             and classify_quiz(ln2) != "unknown":
@@ -661,7 +670,7 @@ def _quiz42_status(ctx, mid_url: str, aid: str) -> str:
                             return ln2
                         if not best:
                             best = ln2
-        return best
+        return best or answered
     except Exception:
         return ""
     finally:
@@ -1046,10 +1055,19 @@ def _rowclick_status(ctx, mid_url: str, title: str) -> tuple[str, str]:
             if frame is None:
                 hint = "无frame"
                 continue
-            try:
-                li = frame.query_selector(f'li[activeId]:has-text("{title[:20]}")')
-            except Exception:
-                li = None
+            # v2.15：列表渲染随机波动（Actions 慢网下 6s 后 li 可能还没出）——
+            # 单次 query 改轮询 15s，出现即用（实测「无li」是 42 类补状态
+            # 在 Actions 上的主要失败原因）
+            li = None
+            for _ in range(15):
+                try:
+                    li = frame.query_selector(
+                        f'li[activeId]:has-text("{title[:20]}")')
+                except Exception:
+                    li = None
+                if li is not None:
+                    break
+                page.wait_for_timeout(1000)
             if li is None:
                 hint = "无li"
                 continue
