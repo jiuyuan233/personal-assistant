@@ -1444,6 +1444,26 @@ def do_selftest() -> bool:
                    "deadline": "2026-10-27T14:59:00+08:00"}], {("1", "1")}, now)
     check("随堂合并：批内同 id 重复行只留一条",
           sum(1 for t in m5 if t["id"] == "x") == 1, str(m5))
+    # v2.15（用户 2026-12-05 报「高等数学A 状态错误」）：
+    # a) 补抓失败（status 空）时沿用旧状态——环境波动不退化
+    m7 = _mq([{"id": "a", "kind": "quiz", "course_id": "1", "title": "A",
+               "state": "pending", "status": "未提交"}],
+             [{"id": "a", "kind": "quiz", "course_id": "1", "title": "A",
+               "state": "unknown", "status": ""}], {("1", "1")}, now)
+    check("随堂合并：补抓失败沿用旧状态（不退化成 unknown）",
+          m7[0]["state"] == "pending" and m7[0]["status"] == "未提交", str(m7))
+    # b) 同 id 旧条目不残留（旧条目无 class_id 时 covered 排除失效的修复）
+    m8 = _mq([{"id": "a", "kind": "quiz", "course_id": "1", "title": "A",
+               "state": "pending", "status": "未提交"}],
+             [{"id": "a", "kind": "quiz", "course_id": "1", "title": "A",
+               "state": "done", "status": "已提交，待教师公布正确答案"}],
+             {("1", "1")}, now)
+    check("随堂合并：同 id 新状态替换旧值且不残留（无 class_id 旧条目）",
+          len(m8) == 1 and m8[0]["state"] == "done"
+          and "已提交" in m8[0]["status"], str(m8))
+    check("随堂状态词：答题界面未提交也是 pending",
+          qb.classify_quiz("未提交（已作答）") == "pending"
+          and qb.classify_quiz("未提交（待作答）") == "pending")
     m6 = merge_tasks([], [{"id": "y", "kind": "work", "state": "pending", "title": "A"},
                           {"id": "y", "kind": "work", "state": "pending", "title": "A"}], now)
     check("作业合并：批内同 id 重复行只留一条",
