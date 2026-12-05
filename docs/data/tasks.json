@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-05T23:59:06+08:00",
+  "updated_at": "2026-12-06T00:20:37+08:00",
   "stats": {
     "pending": 3,
     "overdue": 0,
-    "today": 0,
-    "week": 3,
+    "today": 2,
+    "week": 1,
     "later": 0,
     "unknown": 0,
     "upcoming": 0,
