@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-06T00:20:37+08:00",
+  "updated_at": "2026-12-07T00:14:12+08:00",
   "semester_start": "2026-09-07",
   "total_weeks": 18,
-  "current_week": 13,
-  "today": "2026-12-06",
+  "current_week": 14,
+  "today": "2026-12-07",
   "event_count": 186,
   "course_count": 24,
-  "this_week_count": 10,
+  "this_week_count": 8,
   "date_range": [
     "2026-09-14",
     "2027-01-08"
   ],
   "items": [
     {
-      "uid": "d778a6f5-a9dd-4d9b-8a8d-58deaaaa58c5-13-20261130@nexio-schedule",
-      "date": "2026-11-30",
+      "uid": "d778a6f5-a9dd-4d9b-8a8d-58deaaaa58c5-14-20261207@nexio-schedule",
+      "date": "2026-12-07",
       "weekday": 0,
       "weekday_cn": "周一",
       "start": "10:05",
@@ -26,11 +26,11 @@
       "topic": "",
       "room": "建德楼6#C216",
       "teacher": "",
-      "week": 13
+      "week": 14
     },
     {
-      "uid": "787c3ea8-a1a9-4b28-bf97-c2b0650564f2-13-20261130@nexio-schedule",
-      "date": "2026-11-30",
+      "uid": "787c3ea8-a1a9-4b28-bf97-c2b0650564f2-14-20261207@nexio-schedule",
+      "date": "2026-12-07",
       "weekday": 0,
       "weekday_cn": "周一",
       "start": "16:05",
@@ -42,11 +42,11 @@
       "topic": "",
       "room": "",
       "teacher": "",
-      "week": 13
+      "week": 14
     },
     {
-      "uid": "0a1edaae-bfb8-4f35-b523-eb2d68cb9786-13-20261201@nexio-schedule",
-      "date": "2026-12-01",
+      "uid": "0a1edaae-bfb8-4f35-b523-eb2d68cb9786-14-20261208@nexio-schedule",
+      "date": "2026-12-08",
       "weekday": 1,
       "weekday_cn": "周二",
       "start": "08:00",
@@ -58,11 +58,11 @@
       "topic": "",
       "room": "美荟楼1#228",
       "teacher": "",
-      "week": 13
+      "week": 14
     },
     {
-      "uid": "a09cd4a7-ac66-44fe-be5b-c2f425813892-13-20261201@nexio-schedule",
-      "date": "2026-12-01",
+      "uid": "059c8e53-5e27-4f8b-8161-5e35489613d6-14-20261208@nexio-schedule",
+      "date": "2026-12-08",
       "weekday": 1,
       "weekday_cn": "周二",
       "start": "14:00",
@@ -71,30 +71,14 @@
       "slot_end": 6,
       "slots": "5-6",
       "course": "计算思维与人工智能",
-      "topic": "强化学习-路径规划",
-      "room": "公共计算机教学中心基础实验室6",
-      "teacher": "",
-      "week": 13
-    },
-    {
-      "uid": "26326959-c427-45b1-add5-3690e85fff9f-13-20261201@nexio-schedule",
-      "date": "2026-12-01",
-      "weekday": 1,
-      "weekday_cn": "周二",
-      "start": "19:00",
-      "end": "21:25",
-      "slot_start": 9,
-      "slot_end": 11,
-      "slots": "9-11",
-      "course": "国家安全教育",
       "topic": "",
-      "room": "美荟楼1#426",
+      "room": "建业楼7#B115",
       "teacher": "",
-      "week": 13
+      "week": 14
     },
     {
-      "uid": "92649bc2-1044-4e21-a265-8c1e813c0af7-13-20261202@nexio-schedule",
-      "date": "2026-12-02",
+      "uid": "92649bc2-1044-4e21-a265-8c1e813c0af7-14-20261209@nexio-schedule",
+      "date": "2026-12-09",
       "weekday": 2,
       "weekday_cn": "周三",
       "start": "08:00",
@@ -106,27 +90,11 @@
       "topic": "",
       "room": "建德楼6#C216",
       "teacher": "",
-      "week": 13
+      "week": 14
     },
     {
-      "uid": "8ca4adff-6f80-4b02-9d02-8012f5500f3f-13-20261202@nexio-schedule",
-      "date": "2026-12-02",
-      "weekday": 2,
-      "weekday_cn": "周三",
-      "start": "14:00",
-      "end": "15:35",
-      "slot_start": 5,
-      "slot_end": 6,
-      "slots": "5-6",
-      "course": "大学生职业生涯与发展规划",
-      "topic": "",
-      "room": "美荟楼1#226",
-      "teacher": "",
-      "week": 13
-    },
-    {
-      "uid": "c1eb4478-e7a7-4edc-b680-967a17d0b930-13-20261203@nexio-schedule",
-      "date": "2026-12-03",
+      "uid": "c1eb4478-e7a7-4edc-b680-967a17d0b930-14-20261210@nexio-schedule",
+      "date": "2026-12-10",
       "weekday": 3,
       "weekday_cn": "周四",
       "start": "08:50",
@@ -138,11 +106,11 @@
       "topic": "",
       "room": "美荟楼1#224",
       "teacher": "",
-      "week": 13
+      "week": 14
     },
     {
-      "uid": "517f1838-4e2b-433e-ab5c-01742824a54d-13-20261204@nexio-schedule",
-      "date": "2026-12-04",
+      "uid": "517f1838-4e2b-433e-ab5c-01742824a54d-14-20261211@nexio-schedule",
+      "date": "2026-12-11",
       "weekday": 4,
       "weekday_cn": "周五",
       "start": "10:05",
@@ -154,11 +122,11 @@
       "topic": "",
       "room": "建德楼6#C216",
       "teacher": "",
-      "week": 13
+      "week": 14
     },
     {
-      "uid": "1c7a31fa-8d65-49e8-83be-28115e6bec69-13-20261204@nexio-schedule",
-      "date": "2026-12-04",
+      "uid": "1c7a31fa-8d65-49e8-83be-28115e6bec69-14-20261211@nexio-schedule",
+      "date": "2026-12-11",
       "weekday": 4,
       "weekday_cn": "周五",
       "start": "16:05",
@@ -170,7 +138,7 @@
       "topic": "",
       "room": "美荟楼1#328",
       "teacher": "",
-      "week": 13
+      "week": 14
     }
   ]
 }
