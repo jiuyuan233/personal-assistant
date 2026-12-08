@@ -1,59 +1,20 @@
 {
-  "updated_at": "2026-12-08T07:10:20+08:00",
+  "updated_at": "2026-12-08T08:16:38+08:00",
   "stats": {
-    "pending": 2,
+    "pending": 0,
     "overdue": 0,
     "today": 0,
-    "week": 2,
+    "week": 0,
     "later": 0,
     "unknown": 0,
     "upcoming": 0,
     "dropped": {
-      "not_pending": 60,
+      "not_pending": 62,
       "overdue": 5
     },
     "courses": 14
   },
-  "items": [
-    {
-      "id": "219232606-8287ebf413",
-      "kind": "eval",
-      "course": "高等数学A",
-      "course_id": "219232606",
-      "class_id": "153566712",
-      "title": "5.3定积分的换元法",
-      "work_id": "59209425",
-      "label": "互评",
-      "status": "待互评",
-      "state": "pending",
-      "deadline": "2026-12-10T23:05:00+08:00",
-      "deadline_exact": true,
-      "remaining_text": "",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/eval-list?courseId=219232606&classId=153566712&workId=59209425",
-      "start_time": "2026-12-05T08:05:00+08:00",
-      "first_seen": "2026-12-05T08:52:12+08:00",
-      "last_seen": "2026-12-08T07:05:49+08:00"
-    },
-    {
-      "id": "219232606-021702be8f",
-      "kind": "eval",
-      "course": "高等数学A",
-      "course_id": "219232606",
-      "class_id": "153566712",
-      "title": "5.3分部积分法5.4反常积分",
-      "work_id": "59275338",
-      "label": "互评",
-      "status": "待互评",
-      "state": "pending",
-      "deadline": "2026-12-14T23:54:00+08:00",
-      "deadline_exact": true,
-      "remaining_text": "",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/eval-list?courseId=219232606&classId=153566712&workId=59275338",
-      "start_time": "2026-12-07T07:54:00+08:00",
-      "first_seen": "2026-12-07T08:45:48+08:00",
-      "last_seen": "2026-12-08T07:05:49+08:00"
-    }
-  ],
+  "items": [],
   "courses": [
     {
       "course_id": "269154829",
@@ -157,7 +118,7 @@
       "ismooc2": "1",
       "name": "高等数学A",
       "task_count": 16,
-      "pending_count": 2
+      "pending_count": 0
     },
     {
       "course_id": "205372276",
