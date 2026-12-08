@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T14:57:41+08:00",
-  "count": 135,
+  "updated_at": "2026-12-08T20:48:37+08:00",
+  "count": 136,
   "sources": [
     "校网通知公告",
     "教务处",
@@ -45,6 +45,25 @@
       ],
       "score": 4,
       "first_seen": "2026-11-13",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "id": "2027-5cb1213d93",
+      "title": "关于举办2027年“母校情·城建缘”寒假回访高中母校活动的通知",
+      "url": "https://www.huuc.edu.cn/info/1061/27315.htm",
+      "source": "校网通知公告",
+      "publish_date": "2026-12-08",
+      "description": "",
+      "deadline": null,
+      "category": "其他",
+      "reason": "面向学生的社会实践，可丰富简历",
+      "tags": [
+        "社会实践",
+        "回访母校",
+        "招生宣传"
+      ],
+      "score": 3,
+      "first_seen": "2026-12-08",
       "last_seen": "2026-12-08"
     },
     {
