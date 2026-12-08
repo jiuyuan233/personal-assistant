@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T02:39:17+08:00",
-  "count": 134,
+  "updated_at": "2026-12-08T14:57:41+08:00",
+  "count": 135,
   "sources": [
     "校网通知公告",
     "教务处",
@@ -580,6 +580,24 @@
       "score": 1,
       "first_seen": "2026-11-13",
       "last_seen": "2026-11-26"
+    },
+    {
+      "id": "-32b226f860",
+      "title": "我校节能环保装备专业集群获批第二批河南省优势特色本科专业集群立项培育建设",
+      "url": "https://jwc.huuc.edu.cn/info/1018/5591.htm",
+      "source": "教务处",
+      "publish_date": "2026-12-08",
+      "description": "",
+      "deadline": null,
+      "category": "其他",
+      "reason": "学校专业建设新闻，无参与机会",
+      "tags": [
+        "专业建设",
+        "新闻"
+      ],
+      "score": 0,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08"
     },
     {
       "id": "-49795382cf",
