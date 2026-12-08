@@ -1,20 +1,40 @@
 {
-  "updated_at": "2026-12-08T09:22:14+08:00",
+  "updated_at": "2026-12-08T10:40:58+08:00",
   "stats": {
-    "pending": 0,
+    "pending": 1,
     "overdue": 0,
     "today": 0,
     "week": 0,
-    "later": 0,
+    "later": 1,
     "unknown": 0,
     "upcoming": 0,
     "dropped": {
-      "not_pending": 63,
-      "overdue": 5
+      "not_pending": 61,
+      "overdue": 7
     },
     "courses": 14
   },
-  "items": [],
+  "items": [
+    {
+      "id": "214014802-5c4486ce08",
+      "kind": "work",
+      "course": "思想道德与法治（校级网络课程）",
+      "course_id": "214014802",
+      "class_id": "153270975",
+      "title": "张永霞班级第二次作业",
+      "work_id": "59284535",
+      "label": "互评",
+      "status": "未交",
+      "state": "pending",
+      "deadline": "2026-12-30T09:54:00+08:00",
+      "deadline_exact": true,
+      "remaining_text": "剩余527小时29分钟",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=214014802&classId=153270975&workId=59284535",
+      "start_time": "2026-12-08T09:54:00+08:00",
+      "first_seen": "2026-12-08T10:23:46+08:00",
+      "last_seen": "2026-12-08T10:23:46+08:00"
+    }
+  ],
   "courses": [
     {
       "course_id": "269154829",
@@ -85,8 +105,8 @@
       "class_id": "153270975",
       "ismooc2": "1",
       "name": "思想道德与法治（校级网络课程）",
-      "task_count": 1,
-      "pending_count": 0
+      "task_count": 2,
+      "pending_count": 1
     },
     {
       "course_id": "260598171",

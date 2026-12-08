@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T08:16:38+08:00",
+  "updated_at": "2026-12-08T10:38:12+08:00",
   "count": 14,
   "items": [
     {
@@ -71,8 +71,8 @@
       "class_id": "153270975",
       "ismooc2": "1",
       "name": "思想道德与法治（校级网络课程）",
-      "task_count": 1,
-      "pending_count": 0
+      "task_count": 2,
+      "pending_count": 1
     },
     {
       "course_id": "260598171",
