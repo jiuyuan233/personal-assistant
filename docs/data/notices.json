@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T15:04:54+08:00",
-  "count": 137,
+  "updated_at": "2026-12-09T21:05:37+08:00",
+  "count": 138,
   "sources": [
     "校网通知公告",
     "教务处",
@@ -603,6 +603,21 @@
     {
       "id": "2026-2027-b5bac1bfd5",
       "title": "2026-2027学年第七次教学调度会新闻稿",
+      "url": "https://jwc.huuc.edu.cn/info/1018/5592.htm",
+      "source": "教务处",
+      "publish_date": "2026-12-09",
+      "description": "",
+      "deadline": null,
+      "category": "",
+      "reason": "",
+      "tags": [],
+      "score": 0,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09"
+    },
+    {
+      "id": "2026-2027-3ec638e6fd",
+      "title": "我校召开2026-2027学年第七次教学调度会",
       "url": "https://jwc.huuc.edu.cn/info/1018/5592.htm",
       "source": "教务处",
       "publish_date": "2026-12-09",
