@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T03:03:34+08:00",
-  "count": 138,
+  "updated_at": "2026-12-10T15:24:46+08:00",
+  "count": 139,
   "sources": [
     "校网通知公告",
     "教务处",
@@ -312,6 +312,24 @@
       ],
       "score": 2,
       "first_seen": "2026-11-13",
+      "last_seen": "2026-12-10"
+    },
+    {
+      "id": "-165dbf75a2",
+      "title": "我校获批河南省第二批特色学科拔尖学生培养计划试点项目",
+      "url": "https://jwc.huuc.edu.cn/info/1018/5593.htm",
+      "source": "教务处",
+      "publish_date": "2026-12-10",
+      "description": "",
+      "deadline": null,
+      "category": "其他",
+      "reason": "学校获批项目通报，无报名入口",
+      "tags": [
+        "学科建设",
+        "培养计划"
+      ],
+      "score": 1,
+      "first_seen": "2026-12-10",
       "last_seen": "2026-12-10"
     },
     {
