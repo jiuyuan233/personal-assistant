@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T10:59:04+08:00",
+  "updated_at": "2026-12-11T17:48:43+08:00",
   "count": 14,
   "items": [
     {
@@ -15,8 +15,8 @@
       "class_id": "158948930",
       "ismooc2": "1",
       "name": "国家安全教育",
-      "task_count": 1,
-      "pending_count": 0
+      "task_count": 4,
+      "pending_count": 3
     },
     {
       "course_id": "268371439",
