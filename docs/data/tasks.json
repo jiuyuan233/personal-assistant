@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T17:48:54+08:00",
+  "updated_at": "2026-12-11T18:51:24+08:00",
   "stats": {
     "pending": 5,
     "overdue": 0,
@@ -28,11 +28,11 @@
       "state": "pending",
       "deadline": "2026-12-13T23:59:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余54小时16分钟",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&workId=59505419",
+      "remaining_text": "剩余53小时11分钟",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&cpi=577967959&workId=59505419&answerId=56013420&enc=c7789fb4c0735fb9896b79dd8274bd7d",
       "start_time": "2026-12-11T09:32:00+08:00",
       "first_seen": "2026-12-11T10:55:06+08:00",
-      "last_seen": "2026-12-11T17:42:03+08:00"
+      "last_seen": "2026-12-11T18:47:10+08:00"
     },
     {
       "id": "201780805-424af45dd8",
@@ -47,12 +47,12 @@
       "state": "pending",
       "deadline": "2026-12-18T08:20:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余158小时38分钟",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&cpi=577967959&workId=59479468&answerId=55477402&enc=8967c111ff7b774fff8147ce7aa99abc",
+      "remaining_text": "剩余157小时33分钟",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=59479468",
       "start_time": "2026-12-11T08:20:00+08:00",
       "first_seen": "2026-12-11T09:39:52+08:00",
       "score": "100",
-      "last_seen": "2026-12-11T17:42:03+08:00"
+      "last_seen": "2026-12-11T18:47:10+08:00"
     },
     {
       "id": "246136739-7402ecb3b1",
@@ -67,14 +67,14 @@
       "state": "pending",
       "deadline": "2026-12-24T18:00:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余312小时17分钟",
+      "remaining_text": "剩余311小时12分钟",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=246136739&classId=158948930&workId=59498785",
       "start_time": "2026-12-11T17:37:00+08:00",
       "first_seen": "2026-12-11T17:42:03+08:00",
-      "last_seen": "2026-12-11T17:42:03+08:00"
+      "last_seen": "2026-12-11T18:47:10+08:00"
     },
     {
-      "id": "246136739-ef5953ce27",
+      "id": "246136739-2fe6ba0892",
       "kind": "work",
       "course": "国家安全教育",
       "course_id": "246136739",
@@ -86,14 +86,14 @@
       "state": "pending",
       "deadline": "2026-12-24T18:00:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余312小时17分钟",
+      "remaining_text": "剩余311小时12分钟",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=246136739&classId=158948930&workId=59498771",
       "start_time": "2026-12-11T17:36:00+08:00",
-      "first_seen": "2026-12-11T17:42:03+08:00",
-      "last_seen": "2026-12-11T17:42:03+08:00"
+      "first_seen": "2026-12-11T18:47:10+08:00",
+      "last_seen": "2026-12-11T18:47:10+08:00"
     },
     {
-      "id": "246136739-54c6270c4a",
+      "id": "246136739-366c6debc9",
       "kind": "work",
       "course": "国家安全教育",
       "course_id": "246136739",
@@ -105,11 +105,11 @@
       "state": "pending",
       "deadline": "2026-12-24T18:00:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余312小时17分钟",
+      "remaining_text": "剩余311小时12分钟",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=246136739&classId=158948930&workId=59498750",
       "start_time": "2026-12-11T17:35:00+08:00",
-      "first_seen": "2026-12-11T17:42:03+08:00",
-      "last_seen": "2026-12-11T17:42:03+08:00"
+      "first_seen": "2026-12-11T18:47:10+08:00",
+      "last_seen": "2026-12-11T18:47:10+08:00"
     }
   ],
   "courses": [
