@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T03:39:39+08:00",
-  "count": 140,
+  "updated_at": "2026-12-11T15:52:45+08:00",
+  "count": 141,
   "sources": [
     "校网通知公告",
     "教务处",
@@ -618,6 +618,21 @@
       "score": 1,
       "first_seen": "2026-11-13",
       "last_seen": "2026-11-26"
+    },
+    {
+      "id": "-d0c5903061",
+      "title": "我校再度获批河南省本科高校课程思政品牌专业",
+      "url": "https://jwc.huuc.edu.cn/info/1018/5594.htm",
+      "source": "教务处",
+      "publish_date": "2026-12-11",
+      "description": "",
+      "deadline": null,
+      "category": "",
+      "reason": "",
+      "tags": [],
+      "score": 0,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11"
     },
     {
       "id": "2026-2027-b5bac1bfd5",
