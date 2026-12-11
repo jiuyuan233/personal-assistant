@@ -13,14 +13,13 @@
     "morning": "2026-12-11",
     "noon": "2026-12-11",
     "night": "2026-12-10",
-    "dusk": "2026-12-10"
+    "dusk": "2026-12-11"
   },
   "errors": {},
   "writeback_date": "2026-12-11",
-  "last_tick": "2026-12-11T17:42:03+08:00",
+  "last_tick": "2026-12-11T18:05:47+08:00",
   "last_results": {
-    "study": true,
-    "newtask": true,
+    "dusk": true,
     "finalize": true
   },
   "notified_new": {
