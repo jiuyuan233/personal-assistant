@@ -56,7 +56,7 @@ cron 只有一条 `7-59/20 * * * *` → 模式 `tick`，每轮由 `due_collector
    - `docs/公告.md`、`docs/潜在计划.md`（**全量版**；README 里另有精简版，两边都是生成物，模板在 `scripts/*_template.md`）、`docs/已剔除任务.md`
    - `data/study/*`、`data/notice/*`、`data/diary/*`、`data/schedule/*`
    - **`data/runtime.json`**（tick 的调度状态：`last_ok` / `last_try` / `pushed` / `errors`）
-   - **`data/diary/plans_archive.json`**（归档的已完成/已取消计划）
+   - **`data/diary/plans_archive.json`**（归档的已完成/已取消计划；尚无归档时该文件不存在，首条归档时自动创建）
    - `docs/data/*`、`docs/week.svg`
 
    想改这几份文档的**措辞/结构**，改对应的模板（`readme_template.md` /
@@ -155,7 +155,7 @@ scripts/
   schedule_parser.py  课表 .ics
   render_readme.py    README + docs/公告.md + docs/潜在计划.md + docs/已剔除任务.md + docs/data
   week_svg.py         本周课表 SVG + 当前时间线 + 几何导出
-  daily_push.py       早/中/晚三时段飞书文案（作业 + 公告 + 日记 + 一言 + AI 人格）
+  daily_push.py       早/中/傍晚/晚四时段飞书文案（作业 + 公告 + 日记 + 一言 + AI 人格）
   anime_image.py      二次元图：nekos.best 取图，优先 Pixiv 来源，产出图片 JSON
   notify_feishu.js    飞书推送（有文案发卡片，无文案发运行状态卡片；常规成功不发）
   readme_template.md  README 模板（{{占位符}}）
@@ -186,8 +186,9 @@ python scripts/main.py notice     # 采集公告
 python scripts/main.py schedule   # 只重算课表
 python scripts/main.py backfill   # 给历史名言补 AI 点评 + 价值打分（每批 10 条）
 python scripts/main.py studydiag  # dump 学习通页面形状（数字全打码，可进公开日志）
-python scripts/main.py morning    # 早 7 点飞书文案（不提交任何文件）
+python scripts/main.py morning    # 早 7 点飞书文案
 python scripts/main.py noon       # 中午问好
+python scripts/main.py dusk       # 傍晚 18 点冲刺档
 python scripts/main.py night      # 晚间总结
 python scripts/main.py all        # 全部采集 + 渲染
 ```
@@ -195,6 +196,8 @@ python scripts/main.py all        # 全部采集 + 渲染
 **不带参数 = `tick`。** 上面两条（ruff + selftest）就是 workflow 里的「质量门禁」步骤，
 在**执行步骤之前**跑，任何一条失败整个 job 就红，不会带着坏代码去动数据。
 本地改完先跑这两条，能省掉一整轮 Actions 往返。
+四个推送模式**会提交 `data/runtime.json` 记账**（防同日重复发；selftest 有断言锁住），
+其余数据不提交——手动派发推送，当天正式推送若未发会被补上、已发则跳过，属预期。
 
 Actions 上：`Actions → 个人助手 → Run workflow → 选 mode`（默认 `tick`）。
 
@@ -349,29 +352,35 @@ README 顶部出 🔴 告警，网页看板单列一桶 —— **绝不混进「
 
 ## 5. 本轮新增的四块功能
 
-### 5.1 三时段飞书推送（`daily_push.py`）
+### 5.1 四时段飞书推送（`daily_push.py`）
 
-用户要的**不是**运行状态卡片，是有人格的每日陪伴消息。三个时段：
+用户要的**不是**运行状态卡片，是有人格的每日陪伴消息。四个时段：
 
 | 模式 | 触发时刻（北京） | 内容 |
 | --- | --- | --- |
-| `morning` | 07:00 起 | 中文问好 + **待完成作业** + **值得关注的公告** + 一言 + 二次元图 |
-| `noon` | 12:00 起 | 问好 + 鼓励 + **今日新发作业** + **7 天内截止清单** + **每日英语**（金山词霸）+ **名言回顾** + 一言 + 二次元图 |
-| `night` | 22:00 起 | 日记小结（名言）+ **48h 截止未交** + **本周作业盘点** + **明日截止预告** + **明早天气**（open-meteo）+ 一言 + 二次元图 |
+| `morning` | 07:00 起 | 中文问好 + **全部可做的作业** + **值得关注的公告** + 一言 + 二次元图（作业全清空时改推 Obsidian 潜在任务） |
+| `noon` | 12:00 起 | 问好 + 鼓励 + **全部可做的作业** + **每日英语**（金山词霸）+ **名言回顾** + 一言 + 二次元图 |
+| `dusk` | 18:00 起 | **全部可做的作业**（清零时改「全部搞定」夸奖）+ **今日科技热点**（IT之家）+ 一言 + 二次元图 |
+| `night` | 22:00 起 | 日记小结（名言）+ **全部可做的作业** + **本周作业盘点** + **明早天气**（open-meteo）+ 一言 + 二次元图 |
 
-**三时段统一卡片格式 + 都带图**（用户 2026-11-14：「发送格式全部都按照早上的格式发，图片改成早中晚都发」）。
-取图在三时段共用 `anime_image.run()`；JS 侧有图 JSON 就发卡片（标题按 ☀️/🌙 区分），无图才退纯文本。
+**v2.11 定稿（用户 2026-11-28）**：作业条目**只列一遍**——每时段只有一份
+「📚 全部可做的作业」全量清单（每条带截止时间，无截止标「⚠️截止未知」），
+不再有「今日新发 / 7 天内 / 48h / 明天截止」子节；清单不截断（MORNING_TASK_LIMIT
+已于 v2.10 删除）。AI 降级文案也只拼概况行不拼清单（v2.12，防同消息两份清单）。
+
+**四时段统一卡片格式 + 都带图**（用户 2026-11-14：「发送格式全部都按照早上的格式发，图片改成早中晚都发」）。
+取图在四时段共用 `anime_image.run()`；JS 侧有图 JSON 就发卡片（标题按 ☀️/🌙 区分），无图才退纯文本。
 **图要直接显示在聊天框（内嵌）**——`FS_APP_ID` / `FS_APP_SECRET` 已于 2026-11-14 配置并真机验证
 （日志 `[image] 已换取 image_key`）。卡片 img 属性名必须是飞书 schema 的 **`img_key`**
 （值来自上传接口的 `image_key`，两个名字不同——写错会被拒卡 11246，selftest 有断言锁住）。
 
 **6 小时紧急截止提醒（用户 2026-11-14 授权的独立通道）**：`daily_push.urgent6_pick()` 在每轮
 tick 里检查「待完成且未逾期、剩余 <6h」的作业，命中就写 `/tmp/push-urgent.txt` 并发飞书
-（纯文本、红色标题、独立于三时段「每天一次」与降噪闸门）。**同一截止时间只提醒一次**，
+（纯文本、红色标题、独立于四时段「每天一次」与降噪闸门）。**同一截止时间只提醒一次**，
 记账在 `runtime.json` 的 `urgent6`，键是 `{task_id}@{deadline}`——**老师延期（改截止时间）
 后会重新提醒一次**（v1.5.12 修：旧键只记 id 会吞掉延期后的新窗口）；超过 30 天的旧账
 自动清理。删 runtime.json 即全部重置。
-workflow 里紧急提醒与三时段是**两个独立 if**（写成 elif 会吞掉 urgent 且记账已写=永久丢失，
+workflow 里紧急提醒与四时段是**两个独立 if**（写成 elif 会吞掉 urgent 且记账已写=永久丢失，
 selftest 有断言锁住）。
 
 **人话与清单分离**：AI 只写人格化的人话（`prose`），作业/公告/一言由
@@ -379,7 +388,7 @@ selftest 有断言锁住）。
 **这样用户点名要的内容永远不会被 AI 漏掉或改写。** 早报作业与 README 任务清单
 共用 `render_readme.actionable()` + `dedup.sort_by_deadline()`，口径不会漂。
 
-**没有推送专用 cron。** 三个时刻写在 `main.PUSH_HOURS`，由 `due_pushes()` 在每轮 tick 里判断：
+**没有推送专用 cron。** 四个时刻写在 `main.PUSH_HOURS`，由 `due_pushes()` 在每轮 tick 里判断：
 `now` 落在 `[目标时刻, 目标时刻 + PUSH_CATCHUP_HOURS[kind]]` 且 `runtime.pushed[kind] != 今天` 才发。
 
 - **按日期记账，不是按小时**：`pushed[kind]` 存 `YYYY-MM-DD`，所以**一天最多一条**，
@@ -434,7 +443,8 @@ workflow 的飞书步骤 `if [ -s ... ]` 就发**卡片**（人话 + 清单 + �
 **降噪闸门**：状态卡片只在 `status != success` 或日志里有 `[urgent]` 时才发，
 常规运行成功**一条都不发**（用户原话「正常运行的不用给我汇报」）。
 `[urgent]` 只算 **24h 内截止且可做**的作业，并按任务 ID 签名跨轮去重（`[urgent-same]` 表示不重复告警）。
-**推送模式不提交任何文件**（`steps.mode.outputs.push == 'true'` 时跳过提交步骤）。
+**推送模式只提交 `data/runtime.json` 记账**（`morning|noon|dusk|night` 模式下执行步 git add data，
+防重复推送；probe/selftest/studydiag 不提交任何文件）。
 
 ### 5.2 潜在计划写回日记（`diary_writeback.py`）
 
@@ -442,7 +452,7 @@ workflow 的飞书步骤 `if [ -s ... ]` 就发**卡片**（人话 + 清单 + �
 
 - **只在凌晨写（用户硬要求）**：他白天在 Obsidian 里编辑，白天提交会撞车。
   守卫在 `in_window()`，窗口取 `data/sources.json` → `diary.writeback_window`
-  （当前 `00:00-06:00`，代码默认 `00:00-05:00`，北京时间，含头不含尾，支持跨零点）。
+  （当前 `00:00-06:00`，代码默认同为 `00:00-06:00`，北京时间，含头不含尾，支持跨零点）。
   **窗口外只复查勾选、一次都不提交**，返回 `skipped=outside_window`，且**不推进 `last_date`**，
   所以滚动链条不会断，下一个凌晨窗口接着写。格式写错时**失败关闭**（当天不写），不会退化成随时写。
   **守卫在代码里而不是 cron 里**，手动派发 `diary` 或 Actions 延迟到白天也写不进去。
@@ -450,7 +460,8 @@ workflow 的飞书步骤 `if [ -s ... ]` 就发**卡片**（人话 + 清单 + �
   就把 `diary` 加进本轮待跑列表，**不管它 120 分钟的间隔到没到**。
   写回成功后才记 `writeback_date`。这是修「错过凌晨窗口 → 计划永久不再进入待办」（审计 §1.5）的关键：
   窗口有 6 小时宽、每 20 分钟一次机会，只要 Actions 在这 6 小时里跑成过一轮就写得上。
-- 落点：`{root}/{daily_dir}/{YYYY-MM-DD}.md`，`daily_dir` 在 `data/sources.json` 里配（当前是 `日`）。
+- 落点（v2.14 起按月归档）：`{root}/{daily_dir}/{m}月/{YYYY-MM-DD}.md`，月份子目录按日期
+  自动算（`diary_writeback.day_file_path()`），`daily_dir` 在 `data/sources.json` 里配（当前是 `日`）。
 - **只动助手区块**，边界是 `<!-- assistant:plans:start -->` / `<!-- assistant:plans:end -->`
   和 `<!-- assistant:memory:start -->` / `<!-- assistant:memory:end -->` 两个。
   区块外是用户正文，**一个字节都不许碰**。`upsert_block()` 有 markers 就替换区间，没有就追加。
