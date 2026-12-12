@@ -42,7 +42,7 @@ scripts/main.py  ── 质量门禁：ruff + selftest（不过就红，不采�
    │ diary（120分钟） Gitee API → 名言/计划   │  ← 联网、花 token
    │ notice（360分钟）公开公告页 → 比赛信息    │
    │ schedule（每轮） WakeUp .ics → 课表      │  ← 离线
-   │ morning/noon/night（每天各一次）→ 飞书文案│
+   │ morning/noon/dusk/night（每天各一次）→ 飞书文案│
    └────┬─────────────────────────────────┘
         ↓ dedup.py 合并（公告旧值优先 / 作业新值优先）
      data/*.json
@@ -119,7 +119,7 @@ python scripts/main.py selftest
 cd <仓库根>
 "C:/Users/XOS/AppData/Local/Temp/py311/python.exe" -m ruff check scripts --select E9,F63,F7,F82,F821,F401
 DIARY_EXCLUDE='<Secret 里的值>' "C:/Users/XOS/AppData/Local/Temp/py311/python.exe" scripts/main.py selftest
-# v1.5.8 起 222 条断言（不设 DIARY_EXCLUDE 是 221 条）；认「失败 0 项」，数字随版本增长
+# v1.5.8 起 selftest 断言数随版本持续增长（勿在任何文档写死具体数字）；认「失败 0 项」，数字随版本增长
 ```
 
 **这些路径在仓库外，不属于版本控制**；换机器就按上表三个坑重新解锁。
@@ -132,7 +132,7 @@ DIARY_EXCLUDE='<Secret 里的值>' "C:/Users/XOS/AppData/Local/Temp/py311/python
 tick → all → morning → noon → night」顺序**逐个 dispatch + 轮询到 completed 再派下一个**
 ——并发组 `pa-run` 只留一个 pending，**循环里必须用 run id 递增判断新 run**（dispatch 响应
 204 不带 run id，且要按 `event == "workflow_dispatch"` 过滤，别把 schedule 轮算进来）。
-**GitHub token 走环境变量传给脚本，用完删脚本**。三时段推送会真的发给用户，连发 3 条属预期。
+**GitHub token 走环境变量传给脚本，用完删脚本**。四时段推送会真的发给用户，连发 4 条属预期。
 
 **② 推送时与定时轮的渲染撞车（rebase 冲突）**：本地跑过 `finalize` 再 push 时，
 若远端恰好有 tick 落了新的渲染提交，README/docs 会 UU 冲突。**都是生成物**：
@@ -206,7 +206,7 @@ git push origin main       # ★ 绝不 --force
 
 ---
 
-## 4. 十四个模式速查表
+## 4. 十五个模式速查表
 
 | 模式 | 干什么 | 联网 | 花 token | 提交文件 | 怎么验 |
 | --- | --- | --- | --- | --- | --- |
@@ -220,12 +220,16 @@ git push origin main       # ★ 绝不 --force
 | `backfill` | 给存量名言补 AI 点评（每批 8 条）**+ 价值打分（每批 10 条）** | ✅ | ✅ | 只 `data` | `名言点评回填：补上 N 条，仍空 M 条` + `名言价值打分：补上 N 条` |
 | `probe` | 15 个目标连通性 + 解析冒烟 | ✅ | ❌ | **不提交** | `可达：N`、`解析冒烟：{...}` |
 | `studydiag` | dump 学习通页面形状（**数字全打码**） | ✅ | ❌ | **不提交** | 输出里数字应是 `D`、标题应是 `TITLE` |
-| `selftest` | 离线断言（带 `DIARY_EXCLUDE` **213** 条 / 不带 212 条） | ❌ | ❌ | **不提交** | `失败 0 项` |
-| `morning` | 早 7 点飞书：作业 + 公告 + 一言 + 二次元图 + 中文问好 | ✅ | ✅ | **不提交** | `文案来源：AI`（或 `降级`）、`[image] 选中 …` |
-| `noon` | 中午问好 | ✅ | ✅ | **不提交** | 同上（无图） |
-| `night` | 晚间日记总结 | ✅ | ✅ | **不提交** | 同上（无图） |
+| `selftest` | 离线断言 | ❌ | ❌ | **不提交** | `失败 0 项` |
+| `morning` | 早 7 点飞书：全部可做作业 + 公告 + 一言 + 二次元图 + 中文问好 | ✅ | ✅ | 只 `data`（runtime 记账） | `文案来源：AI`（或 `降级`）、`[image] 选中 …` |
+| `noon` | 中午：全部可做作业 + 每日英语 + 名言回顾 + 图 | ✅ | ✅ | 只 `data`（runtime 记账） | 同上 |
+| `dusk` | 傍晚 18 点：全部可做作业（清零时夸奖）+ 科技热点 + 图 | ✅ | ✅ | 只 `data`（runtime 记账） | 同上 |
+| `night` | 晚间：全部可做作业 + 本周盘点 + 明早天气 + 日记摘要 + 图 | ✅ | ✅ | 只 `data`（runtime 记账） | 同上 |
 
 **不带参数 = `tick`。**
+
+> v1.6 起四个推送模式都会提交 `data/runtime.json`（推送记账，防同日重复发）；
+> 手动派发推送**也会记账**——当天正式推送若未发会被补上、已发则被跳过，属预期。
 
 **「日志就是接口」**：飞书卡片的指标是用正则从日志里抠的。
 改了 `scripts/*.py` 的日志文案，**必须同步改 `notify_feishu.js` 的 `TASK_TEMPLATES`**，
@@ -303,7 +307,8 @@ git push origin main       # ★ 绝不 --force
 1. 确认 `GITEE_TOKEN` 有 **写权限**（只读会 403）
 2. 确认 `data/sources.json` 的 `diary.daily_dir` 和真实目录一致（当前是 `日`）
 3. 在凌晨窗口内（北京 00:00–06:00）派发 `diary`
-4. 搜日志 `写回：` → 应看到 `YYYY-MM-DD 写入 N 条 → Tasks/日/YYYY-MM-DD.md（新建/更新）`
+4. 搜日志 `写回：` → 应看到 `YYYY-MM-DD 写入 N 条 → Tasks/日/{m}月/YYYY-MM-DD.md（新建/更新）`
+   （v2.14 起日记按月归档，月份子目录按日期自动算——Gitee 网页里核对也去 `日/12月/` 这种子目录找）
 5. **去 Gitee 网页打开那个文件**，确认区块在、复选框在、正文没被动
 6. 第二天在 Obsidian 里勾掉一条，再跑 `diary`，确认 `state` 变 `done` 且不再滚
 
@@ -357,20 +362,21 @@ git push origin main       # ★ 绝不 --force
 **`backfill` 是一次性模式**，补完就没事做了；再跑会打 `全部已有评论，无需回填`。
 **别把它加进 cron**，那会每 20 分钟烧一次 token。
 
-### 5.6 飞书三时段推送
+### 5.6 飞书四时段推送
 
 | 要验的点 | 怎么验 | 合格证据 |
 | --- | --- | --- |
-| 早 7 点收到 | 派发 `morning`，看飞书 | **卡片**：人话 + `📚 待完成作业` + `📢 值得关注的公告` + `今日一言` + 图（或「点开今天的图」按钮） |
-| 中午/晚上同上 | 派发 `noon` / `night` | 问好鼓励 / 当天日记总结 |
+| 早 7 点收到 | 派发 `morning`，看飞书 | **卡片**：人话 + `📚 全部可做的作业` + `📢 值得关注的公告` + `今日一言` + 图（或「点开今天的图」按钮） |
+| 中午/傍晚/晚上同上 | 派发 `noon` / `dusk` / `night` | 英语+名言回顾 / 科技热点+空清单夸奖 / 本周盘点+明早天气+日记摘要 |
 | 人格对 | 读消息 | 傲娇雌小鬼：先损一句再落到实事；**不是客服腔** |
 | **不含课表** | 读消息 | 没有任何上课时间/教室（用户原话「课表的提醒我不用你」） |
 | 不编造 | 对照 `data/study/tasks.json` + `data/notice/notices.json` + `data/diary/plans.json` | 消息里的任务/公告都能找到出处 |
 | **清单与 README 同口径** | 对比早报作业与 README 任务清单 | 同一批 ID、同一排序（共用 `actionable()` + `sort_by_deadline()`） |
+| **作业条目只列一遍**（v2.11） | 读消息 | 四时段各只有一份全量「全部可做的作业」清单，没有 7天内/48h/今日新发子节 |
 | **一言只出现一次** | 读消息 | 恰好一条「今日一言」（降级路径传 `hit=""`，重复是 bug） |
-| AI 挂了会降级 | 临时清空 `AI_API_KEY` 跑一次 | 日志 `文案来源：降级`，仍收到含清单和一言的消息 |
+| AI 挂了会降级 | 临时清空 `AI_API_KEY` 跑一次 | 日志 `文案来源：降级`，仍收到含清单和一言的消息；降级文案不含第二份清单（v2.12） |
 | 一天最多一条 | 看 `data/runtime.json` 的 `pushed` | 值是 `YYYY-MM-DD`，同一天重复 tick 不再发 |
-| **错过整点仍补发** | 看 `PUSH_CATCHUP_HOURS` + selftest | morning/noon 各 5 小时、night 2 小时；11 条断言守着边界 |
+| **错过整点仍补发** | 看 `PUSH_CATCHUP_HOURS` + selftest | morning/noon 各 5 小时、dusk/night 2 小时；断言守着边界 |
 | 失败报红 | 看采集失败时的卡片 | 红色 ❌（用的是 `job.status`，不是 `steps.execute.outcome`） |
 | **常规成功不打扰** | 派发一次成功的 `tick`，看飞书 | **一条消息都没有**，日志 `[feishu] 常规成功且无紧急任务，按用户要求静默（不发卡）` |
 | **紧急才发橙卡** | 造一条 24h 内截止的作业再跑 `study` | 日志 `[urgent] …`，飞书橙色 ⏰ 卡且该行置顶 |
@@ -379,7 +385,7 @@ git push origin main       # ★ 绝不 --force
 
 **补发窗口为什么按时段给而不是全局一个数**：实测 GitHub 两次 schedule 触发最大间隔 **280 分钟**，
 全局 3 小时（180 分钟）会让整个时段落在间隔里被静默丢掉。
-morning 5h 正好补到 noon 时段、noon 5h 到 17:00 仍是下午、night 2h 不吵醒用户。
+morning 5h 正好补到 noon 时段、noon 5h 到 17:00 仍是下午、dusk/night 2h 不吵醒用户。
 **`target` 取「今天的整点」，所以 night 实际只覆盖 22:00–24:00，跨零点不补** —— 这是有意的，
 凌晨给用户发昨晚的总结比不发更糟。改这几个数前先读 §9 的投递率实测。
 
@@ -459,7 +465,7 @@ morning/noon 的 300 分钟 > 280 分钟所以兜得住。**不要为了让 nigh
 
 ### 6.2 改人格 / 说话风格
 
-**只改 `prompts.py` 的 `PERSONA`。** 名言点评和三时段推送共用它。
+**只改 `prompts.py` 的 `PERSONA`。** 名言点评和四时段推送共用它。
 
 硬边界必须还在：不许人格羞辱、不许拿外貌/家庭/智力/成绩开刀、不许色情、不许鼓励自伤。
 **调侃对象是「拖延这件事」，不是用户这个人。** 改完先想清楚边界还在不在。
@@ -469,8 +475,8 @@ morning/noon 的 300 分钟 > 280 分钟所以兜得住。**不要为了让 nigh
 ```python
 # scripts/main.py
 TICK_INTERVALS = {"study": 60, "diary": 120, "notice": 360}   # 分钟
-PUSH_HOURS = {"morning": 7, "noon": 12, "night": 22}          # 北京时间
-PUSH_CATCHUP_HOURS = {"morning": 5, "noon": 5, "night": 2}    # 错过后补发窗口（小时，按时段）
+PUSH_HOURS = {"morning": 7, "noon": 12, "dusk": 18, "night": 22}   # 北京时间
+PUSH_CATCHUP_HOURS = {"morning": 5, "noon": 5, "dusk": 2, "night": 2}   # 错过后补发窗口（小时，按时段）
 TICK_SLACK_MIN = 5                                            # 给 cron 延迟留的余量
 ```
 
@@ -772,19 +778,15 @@ v1.5.0 就是靠这个定位的：加上头之后一次命中（`+0800`/`+0800`�
 ```bash
 ruff check scripts --select E9,F63,F7,F82,F821,F401   # All checks passed
 # ⚠️ 必须带上 DIARY_EXCLUDE，否则私人路径守卫会跳过，等于没验
-DIARY_EXCLUDE='<Secret 里的值>' python scripts/main.py selftest   # 213 项断言，失败 0 项
+DIARY_EXCLUDE='<Secret 里的值>' python scripts/main.py selftest   # 失败 0 项（断言数随版本增长，勿写死）
 python scripts/main.py finalize                      # 成功，README + SVG + docs/data 全部生成
 ```
 
-**断言条数随环境变**：带 `DIARY_EXCLUDE` 是 **213**，不带是 **212**（那条守卫打 ⏭️ 跳过后不计入）。
-**质量门禁与执行两步都注入了这个 Secret，所以线上每轮都是 213。**
+**断言条数随环境变**：带 `DIARY_EXCLUDE` 多一条私人路径守卫（不打 ⏭️ 跳过）。
+**质量门禁与执行两步都注入了这个 Secret，所以线上每轮都是全量断言。**
 本地不带变量跑绿了，不代表隐私守卫过了。
-条数演进：107 → 166 → 173 → 174 → 178 → 208 → **213**
-（174→178：+5 推送补发窗口、+2 链接守卫、+1 门禁注入黑名单、+4 README 两节加回；
-178→208：v1.5.0 的名言挑选 / 早报清单口径 / 紧急告警去重 / 二次元图选型 /
-JS 降噪闸门 / yml 凭证与残留清理；208→213：+3 锁住 backfill 与价值打分的接线、
-+2 锁住看板名言与 README 同口径）。
-**下面凡引用具体 run 的「174 条」「178 条」「208 条」都是那次运行的历史事实，不要跟着改成 213。**
+条数演进（历史）：107 → 166 → 208 → 213 → …（v2.x 后增长更快，**认「失败 0 项」不认数字**）。
+**下面凡引用具体 run 的「174 条」「178 条」「208 条」都是那次运行的历史事实，不要跟着改。**
 **改完断言必须真跑一遍**：本轮有一次新守卫用了 `re.compile`，而 `do_selftest()` 里只有
 函数内的 `import re as _re` —— **`ruff --select F821` 没报**，跑起来才 `NameError`。静态门禁不是兜底。
 
@@ -881,7 +883,7 @@ probe 15/17 目标可达**都已在真实 runner 上验证（证据见 CHANGELOG
 
 **由此修掉的一个真缺陷**：原来的补发窗口是全局 3 小时（180 分钟），**比实测最大间隔还窄**
 → 整个推送时段会落在间隔里被静默丢掉。现在按时段给：
-`PUSH_CATCHUP_HOURS = {"morning": 5, "noon": 5, "night": 2}`。
+`PUSH_CATCHUP_HOURS = {"morning": 5, "noon": 5, "dusk": 2, "night": 2}`。
 
 **别再做这两件事**：
 - **别因为一天数据难看就急着上重手段**（外部调度器 / self-hosted runner）——先让错峰跑几天；
@@ -959,7 +961,7 @@ cron 后到的自动跳过（`main.do_push` 还有一层兜底：今天发过的
 **第 4 步：验收（接入当天做）**
 - cron-job.org 面板该 job 的 History 显示绿色 + HTTP 204；
 - GitHub 仓库 Actions 列表在对应时刻出现 workflow_dispatch run 且 success；
-- 用户飞书在 07:05 / 12:05 / 22:05 收到三时段推送（时间线从「错峰观察」变成基本准点）。
+- 用户飞书在 07:05 / 12:05 / 18:05 / 22:05 收到四时段推送（时间线从「错峰观察」变成基本准点）。
 - **注意**：接好后错峰 cron（`7-59/20`）保留不动——两者并存无冲突（`pushed[kind]`
   按日期记账，谁先触发谁发，另一路自动跳过），外部定时器挂了 GitHub schedule 仍是兜底。
 
