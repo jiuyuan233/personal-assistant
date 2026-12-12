@@ -70,9 +70,9 @@ git push -u origin main
 > 这只减少**联网轮数**，不减少 job 数 —— 每轮 tick 仍要跑渲染，所以省额度主要靠旋钮 1。
 > 旋钮 2 的价值是省 AI token 和降低账号风控概率。
 >
-> **三时段推送不用单独保**：它们由 `due_pushes()` 在 tick 里判断，
-> `PUSH_CATCHUP_HOURS = {"morning": 5, "noon": 5, "night": 2}` 意味着巡检间隔只要 ≤ 对应窗口就一定能补上。
-> 间隔拉到 `*/30` 完全不影响早/中/晚消息。
+> **四时段推送不用单独保**：它们由 `due_pushes()` 在 tick 里判断，
+> `PUSH_CATCHUP_HOURS = {"morning": 5, "noon": 5, "dusk": 2, "night": 2}` 意味着巡检间隔只要 ≤ 对应窗口就一定能补上。
+> 间隔拉到 `*/30` 完全不影响早/中/傍晚/晚消息。
 > ⚠️ 但**实测 GitHub 自身就会丢槽位**：两次 schedule 触发间隔可达 4 小时 40 分，
 > 所以「间隔 ≤ 窗口」只是必要条件，不是保证。见 [docs/不足与风险.md](docs/不足与风险.md) §4.1。
 >
@@ -261,7 +261,7 @@ selftest 有两条守卫盯着这件事。
 | 改名言挑选标准 | `scripts/prompts.py` 的 `QUOTE_VALUE_INSTRUCTIONS`（AI 打分 0–10 的口径） |
 | 改早报公告条数 | `scripts/daily_push.py` 的 `MORNING_NOTICE_LIMIT` / `NOTICE_MIN_SCORE`（作业清单 v2.10 起无上限） |
 | 改二次元图风格 | `scripts/anime_image.py` 的 endpoint 列表（`neko` / `kitsune` / `waifu`） |
-| 改人格说话风格 | `scripts/prompts.py` 的 `PERSONA`（**只此一份**，名言点评与三时段共用） |
+| 改人格说话风格 | `scripts/prompts.py` 的 `PERSONA`（**只此一份**，名言点评与四时段共用） |
 | 改飞书降噪规则 | `scripts/notify_feishu.js` 的静默闸门（`status != success` 或日志含 `[urgent]` 才发状态卡） |
 
 **改完任何代码，先跑 `selftest` 模式。**
