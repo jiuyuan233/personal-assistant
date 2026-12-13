@@ -17,12 +17,8 @@
   },
   "errors": {},
   "writeback_date": "2026-12-13",
-  "last_tick": "2026-12-13T22:05:49+08:00",
+  "last_tick": "2026-12-13T22:13:05+08:00",
   "last_results": {
-    "study": true,
-    "notice": true,
-    "night": true,
-    "newtask": true,
     "finalize": true
   },
   "notified_new": {
