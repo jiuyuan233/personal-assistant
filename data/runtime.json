@@ -10,16 +10,16 @@
     "notice": "2026-12-15T04:38:29+08:00"
   },
   "pushed": {
-    "morning": "2026-12-14",
+    "morning": "2026-12-15",
     "noon": "2026-12-14",
     "night": "2026-12-14",
     "dusk": "2026-12-14"
   },
   "errors": {},
   "writeback_date": "2026-12-15",
-  "last_tick": "2026-12-15T06:52:46+08:00",
+  "last_tick": "2026-12-15T07:05:45+08:00",
   "last_results": {
-    "study": true,
+    "morning": true,
     "finalize": true
   },
   "notified_new": {
