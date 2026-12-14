@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T08:13:49+08:00",
+  "updated_at": "2026-12-14T17:20:21+08:00",
   "count": 14,
   "items": [
     {
@@ -51,6 +51,14 @@
       "pending_count": 0
     },
     {
+      "course_id": "268008349",
+      "class_id": "157042838",
+      "ismooc2": "1",
+      "name": "军事理论（同济大学版）",
+      "task_count": 1,
+      "pending_count": 0
+    },
+    {
       "course_id": "219869929",
       "class_id": "157027784",
       "ismooc2": "1",
@@ -96,7 +104,7 @@
       "ismooc2": "1",
       "name": "高等数学A",
       "task_count": 16,
-      "pending_count": 2
+      "pending_count": 3
     },
     {
       "course_id": "205372276",
@@ -104,14 +112,6 @@
       "ismooc2": "1",
       "name": "军事理论课教学",
       "task_count": 3,
-      "pending_count": 0
-    },
-    {
-      "course_id": "268008349",
-      "class_id": "157042838",
-      "ismooc2": "1",
-      "name": "军事理论（同济大学版）",
-      "task_count": 1,
       "pending_count": 0
     }
   ]
