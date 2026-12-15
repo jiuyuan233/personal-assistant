@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T11:21:44+08:00",
+  "updated_at": "2026-12-15T12:36:50+08:00",
   "stats": {
     "pending": 6,
     "overdue": 0,
@@ -9,8 +9,8 @@
     "unknown": 0,
     "upcoming": 0,
     "dropped": {
-      "not_pending": 60,
-      "overdue": 7
+      "not_pending": 62,
+      "overdue": 5
     },
     "courses": 14
   },
@@ -28,11 +28,11 @@
       "state": "pending",
       "deadline": "2026-12-15T23:59:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余12小时42分钟",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&workId=59576522",
+      "remaining_text": "剩余11小时31分钟",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&cpi=577967959&workId=59576522&answerId=56030934&enc=8bc3e79f35959ee64408edb0f85e716d",
       "start_time": "2026-12-13T20:40:00+08:00",
       "first_seen": "2026-12-13T22:05:49+08:00",
-      "last_seen": "2026-12-15T11:16:10+08:00"
+      "last_seen": "2026-12-15T12:26:49+08:00"
     },
     {
       "id": "219232606-1c08c2a57f",
@@ -47,11 +47,11 @@
       "state": "pending",
       "deadline": "2026-12-16T23:59:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余36小时42分钟",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&workId=59612438",
+      "remaining_text": "剩余35小时31分钟",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&cpi=577967959&workId=59612438&answerId=56037486&enc=641753ed87ec80b785c7aebea52f3752",
       "start_time": "2026-12-14T16:28:00+08:00",
       "first_seen": "2026-12-14T18:26:14+08:00",
-      "last_seen": "2026-12-15T11:16:10+08:00"
+      "last_seen": "2026-12-15T12:26:49+08:00"
     },
     {
       "id": "201780805-424af45dd8",
@@ -66,12 +66,12 @@
       "state": "pending",
       "deadline": "2026-12-18T08:20:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余69小时4分钟",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&cpi=577967959&workId=59479468&answerId=55477402&enc=8967c111ff7b774fff8147ce7aa99abc",
+      "remaining_text": "剩余67小时53分钟",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=59479468",
       "start_time": "2026-12-11T08:20:00+08:00",
       "first_seen": "2026-12-11T09:39:52+08:00",
       "score": "100",
-      "last_seen": "2026-12-15T11:16:10+08:00"
+      "last_seen": "2026-12-15T12:26:49+08:00"
     },
     {
       "id": "219232606-509f675137",
@@ -90,7 +90,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/eval-list?courseId=219232606&classId=153566712&workId=59505419",
       "start_time": "2026-12-14T07:32:00+08:00",
       "first_seen": "2026-12-14T08:08:07+08:00",
-      "last_seen": "2026-12-15T11:16:10+08:00"
+      "last_seen": "2026-12-15T12:26:49+08:00"
     },
     {
       "id": "246136739-7402ecb3b1",
@@ -105,12 +105,12 @@
       "state": "pending",
       "deadline": "2026-12-24T18:00:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余222小时43分钟",
+      "remaining_text": "剩余221小时32分钟",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=246136739&classId=158948930&workId=59498785",
       "start_time": "2026-12-11T17:37:00+08:00",
       "first_seen": "2026-12-11T17:42:03+08:00",
       "score": "100",
-      "last_seen": "2026-12-15T11:16:10+08:00"
+      "last_seen": "2026-12-15T12:26:49+08:00"
     },
     {
       "id": "246136739-2fe6ba0892",
@@ -125,12 +125,12 @@
       "state": "pending",
       "deadline": "2026-12-24T18:00:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余222小时43分钟",
+      "remaining_text": "剩余221小时32分钟",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=246136739&classId=158948930&workId=59498771",
       "start_time": "2026-12-11T17:36:00+08:00",
       "first_seen": "2026-12-11T18:47:10+08:00",
       "score": "100",
-      "last_seen": "2026-12-15T11:16:10+08:00"
+      "last_seen": "2026-12-15T12:26:49+08:00"
     }
   ],
   "courses": [
