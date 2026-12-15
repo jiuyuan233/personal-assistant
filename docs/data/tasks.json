@@ -1,58 +1,20 @@
 {
-  "updated_at": "2026-12-15T21:41:55+08:00",
+  "updated_at": "2026-12-15T22:32:51+08:00",
   "stats": {
-    "pending": 4,
+    "pending": 1,
     "overdue": 0,
-    "today": 1,
-    "week": 1,
-    "later": 2,
+    "today": 0,
+    "week": 0,
+    "later": 1,
     "unknown": 0,
     "upcoming": 0,
     "dropped": {
-      "not_pending": 64,
+      "not_pending": 67,
       "overdue": 5
     },
     "courses": 14
   },
   "items": [
-    {
-      "id": "219232606-4f17dd4e4e",
-      "kind": "work",
-      "course": "高等数学A",
-      "course_id": "219232606",
-      "class_id": "153566712",
-      "title": "6.2定积分应用—体积",
-      "work_id": "59576522",
-      "label": "互评",
-      "status": "未交",
-      "state": "pending",
-      "deadline": "2026-12-15T23:59:00+08:00",
-      "deadline_exact": true,
-      "remaining_text": "剩余2小时26分钟",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&cpi=577967959&workId=59576522&answerId=56030934&enc=8bc3e79f35959ee64408edb0f85e716d",
-      "start_time": "2026-12-13T20:40:00+08:00",
-      "first_seen": "2026-12-13T22:05:49+08:00",
-      "last_seen": "2026-12-15T21:31:35+08:00"
-    },
-    {
-      "id": "219232606-509f675137",
-      "kind": "eval",
-      "course": "高等数学A",
-      "course_id": "219232606",
-      "class_id": "153566712",
-      "title": "6.1元素法6.2平面面积的计算",
-      "work_id": "59505419",
-      "label": "互评",
-      "status": "待互评",
-      "state": "pending",
-      "deadline": "2026-12-20T23:32:00+08:00",
-      "deadline_exact": true,
-      "remaining_text": "",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/eval-list?courseId=219232606&classId=153566712&workId=59505419",
-      "start_time": "2026-12-14T07:32:00+08:00",
-      "first_seen": "2026-12-14T08:08:07+08:00",
-      "last_seen": "2026-12-15T21:31:35+08:00"
-    },
     {
       "id": "246136739-7402ecb3b1",
       "kind": "work",
@@ -66,32 +28,12 @@
       "state": "pending",
       "deadline": "2026-12-24T18:00:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余212小时28分钟",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=246136739&classId=158948930&workId=59498785",
+      "remaining_text": "剩余211小时33分钟",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=246136739&classId=158948930&cpi=577967959&workId=59498785&answerId=55834098&enc=7fb7a720190399d9b6377ee234ea9df3",
       "start_time": "2026-12-11T17:37:00+08:00",
       "first_seen": "2026-12-11T17:42:03+08:00",
       "score": "100",
-      "last_seen": "2026-12-15T21:31:35+08:00"
-    },
-    {
-      "id": "246136739-2fe6ba0892",
-      "kind": "work",
-      "course": "国家安全教育",
-      "course_id": "246136739",
-      "class_id": "158948930",
-      "title": "2026-2027（一）国家安全教育课（周二）龚乐乐第二次作业",
-      "work_id": "59498771",
-      "label": "",
-      "status": "未交",
-      "state": "pending",
-      "deadline": "2026-12-24T18:00:00+08:00",
-      "deadline_exact": true,
-      "remaining_text": "剩余212小时28分钟",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=246136739&classId=158948930&workId=59498771",
-      "start_time": "2026-12-11T17:36:00+08:00",
-      "first_seen": "2026-12-11T18:47:10+08:00",
-      "score": "100",
-      "last_seen": "2026-12-15T21:31:35+08:00"
+      "last_seen": "2026-12-15T22:26:36+08:00"
     }
   ],
   "courses": [
@@ -109,7 +51,7 @@
       "ismooc2": "1",
       "name": "国家安全教育",
       "task_count": 4,
-      "pending_count": 2
+      "pending_count": 1
     },
     {
       "course_id": "268371439",
@@ -197,7 +139,7 @@
       "ismooc2": "1",
       "name": "高等数学A",
       "task_count": 16,
-      "pending_count": 2
+      "pending_count": 0
     },
     {
       "course_id": "205372276",
