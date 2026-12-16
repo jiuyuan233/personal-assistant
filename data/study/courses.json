@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T08:38:18+08:00",
+  "updated_at": "2026-12-16T11:03:52+08:00",
   "count": 14,
   "items": [
     {
@@ -103,8 +103,8 @@
       "class_id": "153566712",
       "ismooc2": "1",
       "name": "高等数学A",
-      "task_count": 16,
-      "pending_count": 1
+      "task_count": 17,
+      "pending_count": 2
     },
     {
       "course_id": "205372276",
