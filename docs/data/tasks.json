@@ -1,20 +1,39 @@
 {
-  "updated_at": "2026-12-16T07:30:31+08:00",
+  "updated_at": "2026-12-16T08:38:28+08:00",
   "stats": {
-    "pending": 1,
+    "pending": 2,
     "overdue": 0,
     "today": 0,
-    "week": 0,
+    "week": 1,
     "later": 1,
     "unknown": 0,
     "upcoming": 0,
     "dropped": {
-      "not_pending": 68,
+      "not_pending": 67,
       "overdue": 4
     },
     "courses": 14
   },
   "items": [
+    {
+      "id": "219232606-5cb7c0c639",
+      "kind": "eval",
+      "course": "高等数学A",
+      "course_id": "219232606",
+      "class_id": "153566712",
+      "title": "6.2定积分应用—体积",
+      "work_id": "59576522",
+      "label": "互评",
+      "status": "待互评",
+      "state": "pending",
+      "deadline": "2026-12-22T23:40:00+08:00",
+      "deadline_exact": true,
+      "remaining_text": "",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/eval-list?courseId=219232606&classId=153566712&workId=59576522",
+      "start_time": "2026-12-16T07:40:00+08:00",
+      "first_seen": "2026-12-16T08:32:23+08:00",
+      "last_seen": "2026-12-16T08:32:23+08:00"
+    },
     {
       "id": "246136739-7402ecb3b1",
       "kind": "work",
@@ -28,12 +47,12 @@
       "state": "pending",
       "deadline": "2026-12-24T18:00:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余202小时33分钟",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=246136739&classId=158948930&cpi=577967959&workId=59498785&answerId=55834098&enc=7fb7a720190399d9b6377ee234ea9df3",
+      "remaining_text": "剩余201小时27分钟",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=246136739&classId=158948930&workId=59498785",
       "start_time": "2026-12-11T17:37:00+08:00",
       "first_seen": "2026-12-11T17:42:03+08:00",
       "score": "100",
-      "last_seen": "2026-12-16T07:26:24+08:00"
+      "last_seen": "2026-12-16T08:32:23+08:00"
     }
   ],
   "courses": [
@@ -139,7 +158,7 @@
       "ismooc2": "1",
       "name": "高等数学A",
       "task_count": 16,
-      "pending_count": 0
+      "pending_count": 1
     },
     {
       "course_id": "205372276",
