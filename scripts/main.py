@@ -1055,6 +1055,12 @@ def do_selftest() -> bool:
             return self.ret
 
     _saved_en_path = dc.ENGLISH_PATH
+    # v2.16.1（2026-12-21）：执行步骤注入 AI_API_KEY/AI_BASE_URL——client=None 时
+    # ensure_daily_english 会用环境 key 自动建 client 走 AI 出句，离线句库断言在
+    # CI 执行步骤必挂（门禁步骤不注入这些 env 才一直没发现）。临时摘掉 AI env，
+    # 让「AI 挂了」语义真正成立（同 FS_APP_ID 的隔离先例）。
+    _saved_ai_env = {k: _os.environ.pop(k, None)
+                     for k in ("AI_API_KEY", "AI_BASE_URL", "AI_MODEL")}
     try:
         import tempfile
         from pathlib import Path as _PPath
@@ -1085,6 +1091,9 @@ def do_selftest() -> bool:
                   and "用户昨天的日记" in _pr[0]["content"])
     finally:
         dc.ENGLISH_PATH = _saved_en_path
+        for _k, _v in _saved_ai_env.items():
+            if _v is not None:
+                _os.environ[_k] = _v
 
     # v1.7.0：飞书公告只推本月起的（README/看板不受此闸）
     check("notice_facts 源码含本月闸（publish_date >= 本月 1 号）",
