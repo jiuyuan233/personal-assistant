@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T07:34:41+08:00",
+  "updated_at": "2026-12-21T02:45:11+08:00",
   "count": 14,
   "items": [
     {
@@ -48,14 +48,6 @@
       "ismooc2": "1",
       "name": "2026-2027第一学期星期一下午七八体育课",
       "task_count": 0,
-      "pending_count": 0
-    },
-    {
-      "course_id": "268008349",
-      "class_id": "157042838",
-      "ismooc2": "1",
-      "name": "军事理论（同济大学版）",
-      "task_count": 1,
       "pending_count": 0
     },
     {
@@ -112,6 +104,14 @@
       "ismooc2": "1",
       "name": "军事理论课教学",
       "task_count": 3,
+      "pending_count": 0
+    },
+    {
+      "course_id": "268008349",
+      "class_id": "157042838",
+      "ismooc2": "1",
+      "name": "军事理论（同济大学版）",
+      "task_count": 1,
       "pending_count": 0
     }
   ]
