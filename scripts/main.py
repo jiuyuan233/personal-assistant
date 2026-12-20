@@ -848,14 +848,20 @@ def do_selftest() -> bool:
     # v2.13：断言改用合成数据注入——「本月起」闸随月份漂移，月初（12-01 实证）
     # 真实公告可能被滤成 0 条，旧断言在真实 blk 里搜日期必然翻车、
     # selftest 挂 → 每轮 run 报红卡轰炸。离线确定性铁律：数据敏感断言必须注入。
+    # v2.16.1（2026-12-21）：fixture 日期改相对真实今天动态生成——写死
+    # deadline=2026-12-20 次日就过期被时效闸滤掉（12-21 实证又挂一轮红卡）；
+    # publish_date 用本月 1 号，与「本月起」闸对齐，跨月跨年都不再翻车。
+    _today = datetime.now(BJ_TZ).date()
+    _nf_publish = _today.replace(day=1).isoformat()
     _nf_txt, _ = dp.notice_facts([
-        {"title": "竞赛报名", "source": "教务处", "score": 5, "publish_date": "2026-12-01",
-         "deadline": "2026-12-20", "url": "https://example.com/a", "reason": "报名"},
+        {"title": "竞赛报名", "source": "教务处", "score": 5, "publish_date": _nf_publish,
+         "deadline": (_today + timedelta(days=30)).isoformat(),
+         "url": "https://example.com/a", "reason": "报名"},
         {"title": "讲座通知", "source": "学院", "score": 4, "publish_date": "",
          "deadline": "", "url": "", "reason": ""},
     ])
     check("早报公告行带开始时间（即发布日期，缺日期明说未知）",
-          "开始 2026-12-01" in _nf_txt and "开始时间未知" in _nf_txt, _nf_txt[:200])
+          f"开始 {_nf_publish}" in _nf_txt and "开始时间未知" in _nf_txt, _nf_txt[:200])
     check("早报清单含一言", "今日一言" in blk and "测试一言" in blk)
     # v1.7.2（用户 2026-11-17）：清单里每条作业带状态标注（待互评/待做/未开始…）
     _st_tasks = [
