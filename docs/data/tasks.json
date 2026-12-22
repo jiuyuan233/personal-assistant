@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-22T17:19:39+08:00",
+  "updated_at": "2026-12-22T19:36:02+08:00",
   "stats": {
-    "pending": 4,
+    "pending": 3,
     "overdue": 0,
     "today": 1,
     "week": 2,
-    "later": 1,
+    "later": 0,
     "unknown": 0,
     "upcoming": 0,
     "dropped": {
-      "not_pending": 63,
+      "not_pending": 64,
       "overdue": 8
     },
     "courses": 14
@@ -32,7 +32,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/eval-list?courseId=219232606&classId=153566712&workId=59576522",
       "start_time": "2026-12-16T07:40:00+08:00",
       "first_seen": "2026-12-16T08:32:23+08:00",
-      "last_seen": "2026-12-22T17:14:39+08:00"
+      "last_seen": "2026-12-22T19:33:06+08:00"
     },
     {
       "id": "246136739-7402ecb3b1",
@@ -47,12 +47,12 @@
       "state": "pending",
       "deadline": "2026-12-24T18:00:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余48小时45分钟",
+      "remaining_text": "剩余46小时26分钟",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=246136739&classId=158948930&workId=59498785",
       "start_time": "2026-12-11T17:37:00+08:00",
       "first_seen": "2026-12-11T17:42:03+08:00",
       "score": "100",
-      "last_seen": "2026-12-22T17:14:39+08:00"
+      "last_seen": "2026-12-22T19:33:06+08:00"
     },
     {
       "id": "219232606-0c0a831a68",
@@ -71,25 +71,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/eval-list?courseId=219232606&classId=153566712&workId=59612438",
       "start_time": "2026-12-17T07:28:00+08:00",
       "first_seen": "2026-12-17T07:29:32+08:00",
-      "last_seen": "2026-12-22T17:14:39+08:00"
-    },
-    {
-      "id": "219232606-6c42b7350f",
-      "kind": "exam",
-      "course": "高等数学A",
-      "course_id": "219232606",
-      "class_id": "153566712",
-      "title": "20-21-1",
-      "work_id": "11478976",
-      "label": "考试",
-      "status": "待做",
-      "state": "pending",
-      "deadline": "2027-01-09T23:14:00+08:00",
-      "deadline_exact": true,
-      "remaining_text": "剩余437小时58分钟",
-      "url": "https://mooc1.huuc.edu.cn/exam-ans/exam/test/examcode/examnotes?courseId=219232606&classId=153566712&examId=11478976",
-      "first_seen": "2026-12-16T10:47:23+08:00",
-      "last_seen": "2026-12-22T17:14:39+08:00"
+      "last_seen": "2026-12-22T19:33:06+08:00"
     }
   ],
   "courses": [
@@ -187,7 +169,7 @@
       "ismooc2": "1",
       "name": "高等数学A",
       "task_count": 17,
-      "pending_count": 3
+      "pending_count": 2
     },
     {
       "course_id": "205372276",
