@@ -1,5 +1,5 @@
 {
-  "last_success": "2026-12-22T08:34:34+08:00",
+  "last_success": "2026-12-22T09:41:34+08:00",
   "ok": true,
   "status": "ok",
   "courses": 14,
@@ -11,7 +11,7 @@
   "anomalies": [],
   "urgent_sig": "219232606-5cb7c0c639",
   "urgent_count": 1,
-  "quiz_cursor": 12,
-  "stat_cursor": 12,
-  "last_attempt": "2026-12-22T08:34:34+08:00"
+  "quiz_cursor": 0,
+  "stat_cursor": 0,
+  "last_attempt": "2026-12-22T09:41:34+08:00"
 }
