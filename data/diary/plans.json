@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T00:18:51+08:00",
-  "count": 44,
+  "updated_at": "2026-12-22T19:57:28+08:00",
+  "count": 56,
   "repo": "jiuyuan233/obsidion-gitee",
   "items": [
     {
@@ -674,6 +674,198 @@
       "last_seen": "2026-12-02",
       "written_once": true,
       "last_written": "2026-12-22"
+    },
+    {
+      "id": "-5ef6a2f11c",
+      "text": "执行每周三次推/拉/腿训练",
+      "due_date": null,
+      "confidence": 0.9,
+      "state": "open",
+      "tags": [
+        "健身",
+        "训练"
+      ],
+      "source_file": "总仓库个人-Sync/个人信息/个人信息/Tasks/薄肌训练计划.md",
+      "source_date": "",
+      "origin": "ai",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "id": "-ac9017fc04",
+      "text": "记录每组次数并逐步增加",
+      "due_date": null,
+      "confidence": 0.9,
+      "state": "open",
+      "tags": [
+        "健身",
+        "记录"
+      ],
+      "source_file": "总仓库个人-Sync/个人信息/个人信息/Tasks/薄肌训练计划.md",
+      "source_date": "",
+      "origin": "ai",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "id": "-623c5379eb",
+      "text": "前两周每个动作做两组",
+      "due_date": null,
+      "confidence": 0.9,
+      "state": "open",
+      "tags": [
+        "健身",
+        "训练"
+      ],
+      "source_file": "总仓库个人-Sync/个人信息/个人信息/Tasks/薄肌训练计划.md",
+      "source_date": "",
+      "origin": "ai",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "id": "3-5-de1cdc6a51",
+      "text": "训练前热身3-5分钟",
+      "due_date": null,
+      "confidence": 0.9,
+      "state": "open",
+      "tags": [
+        "健身",
+        "安全"
+      ],
+      "source_file": "总仓库个人-Sync/个人信息/个人信息/Tasks/薄肌训练计划.md",
+      "source_date": "",
+      "origin": "ai",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "id": "-091872cb52",
+      "text": "确认家中安全单杠情况",
+      "due_date": null,
+      "confidence": 0.7,
+      "state": "open",
+      "tags": [
+        "健身",
+        "待确认"
+      ],
+      "source_file": "总仓库个人-Sync/个人信息/个人信息/Tasks/薄肌训练计划.md",
+      "source_date": "",
+      "origin": "ai",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "id": "-2985dc66e3",
+      "text": "确认训练经验和疼痛动作",
+      "due_date": null,
+      "confidence": 0.7,
+      "state": "open",
+      "tags": [
+        "健身",
+        "安全"
+      ],
+      "source_file": "总仓库个人-Sync/个人信息/个人信息/Tasks/薄肌训练计划.md",
+      "source_date": "",
+      "origin": "ai",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "id": "-f9879af96d",
+      "text": "确认每周三次时间可行",
+      "due_date": null,
+      "confidence": 0.7,
+      "state": "open",
+      "tags": [
+        "健身",
+        "待确认"
+      ],
+      "source_file": "总仓库个人-Sync/个人信息/个人信息/Tasks/薄肌训练计划.md",
+      "source_date": "",
+      "origin": "ai",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "id": "120-150g-25a46b07d0",
+      "text": "每天摄入120-150g蛋白质",
+      "due_date": null,
+      "confidence": 0.8,
+      "state": "open",
+      "tags": [
+        "饮食",
+        "健身"
+      ],
+      "source_file": "总仓库个人-Sync/个人信息/个人信息/Tasks/薄肌训练计划.md",
+      "source_date": "",
+      "origin": "ai",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "id": "3-80c9860610",
+      "text": "每周称重3次记录周平均",
+      "due_date": null,
+      "confidence": 0.9,
+      "state": "open",
+      "tags": [
+        "体重",
+        "记录"
+      ],
+      "source_file": "总仓库个人-Sync/个人信息/个人信息/Tasks/薄肌训练计划.md",
+      "source_date": "",
+      "origin": "ai",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "id": "-c57f7335f5",
+      "text": "每两周量一次腰围",
+      "due_date": null,
+      "confidence": 0.9,
+      "state": "open",
+      "tags": [
+        "腰围",
+        "记录"
+      ],
+      "source_file": "总仓库个人-Sync/个人信息/个人信息/Tasks/薄肌训练计划.md",
+      "source_date": "",
+      "origin": "ai",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "id": "8-12-f034cd9bbb",
+      "text": "稳定训练8-12周观察变化",
+      "due_date": null,
+      "confidence": 0.9,
+      "state": "open",
+      "tags": [
+        "健身",
+        "观察"
+      ],
+      "source_file": "总仓库个人-Sync/个人信息/个人信息/Tasks/薄肌训练计划.md",
+      "source_date": "",
+      "origin": "ai",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
+    },
+    {
+      "id": "-a6ce01abce",
+      "text": "出现尖锐疼痛停止动作",
+      "due_date": null,
+      "confidence": 0.9,
+      "state": "open",
+      "tags": [
+        "安全",
+        "健身"
+      ],
+      "source_file": "总仓库个人-Sync/个人信息/个人信息/Tasks/薄肌训练计划.md",
+      "source_date": "",
+      "origin": "ai",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22"
     },
     {
       "id": "jb-8667e4a694",
