@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T03:28:17+08:00",
-  "count": 142,
+  "updated_at": "2026-12-23T09:43:43+08:00",
+  "count": 143,
   "sources": [
     "校网通知公告",
     "教务处",
@@ -294,6 +294,24 @@
       ],
       "score": 2,
       "first_seen": "2026-11-13",
+      "last_seen": "2026-12-23"
+    },
+    {
+      "id": "-0026ee971d",
+      "title": "关于推荐河南省社科联第十届委员会委员的公示",
+      "url": "https://kyc.huuc.edu.cn/info/1046/3361.htm",
+      "source": "科研处通知公告",
+      "publish_date": "2026-12-22",
+      "description": "",
+      "deadline": null,
+      "category": "其他",
+      "reason": "委员推荐公示属行政事务，学生无关",
+      "tags": [
+        "行政公示",
+        "学会事务"
+      ],
+      "score": 1,
+      "first_seen": "2026-12-23",
       "last_seen": "2026-12-23"
     },
     {
