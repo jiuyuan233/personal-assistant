@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:42:09+08:00",
+  "updated_at": "2026-12-23T18:56:04+08:00",
   "stats": {
     "pending": 5,
     "overdue": 0,
@@ -28,11 +28,11 @@
       "state": "pending",
       "deadline": "2026-12-26T23:59:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余78小时19分钟",
+      "remaining_text": "剩余77小时7分钟",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&workId=59912216",
       "start_time": "2026-12-23T07:59:00+08:00",
       "first_seen": "2026-12-23T09:39:58+08:00",
-      "last_seen": "2026-12-23T17:38:49+08:00"
+      "last_seen": "2026-12-23T18:50:43+08:00"
     },
     {
       "id": "201780805-3aca54e3bc",
@@ -47,11 +47,11 @@
       "state": "pending",
       "deadline": "2026-12-27T23:53:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余102小时14分钟",
+      "remaining_text": "剩余101小时1分钟",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=59897023",
       "start_time": "2026-12-23T15:51:00+08:00",
       "first_seen": "2026-12-23T17:38:49+08:00",
-      "last_seen": "2026-12-23T17:38:49+08:00"
+      "last_seen": "2026-12-23T18:50:43+08:00"
     },
     {
       "id": "201780805-3aeb5350c6",
@@ -66,14 +66,14 @@
       "state": "pending",
       "deadline": "2026-12-27T23:55:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余102小时15分钟",
+      "remaining_text": "剩余101小时3分钟",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=59897143",
       "start_time": "2026-12-23T15:59:00+08:00",
       "first_seen": "2026-12-23T17:38:49+08:00",
-      "last_seen": "2026-12-23T17:38:49+08:00"
+      "last_seen": "2026-12-23T18:50:43+08:00"
     },
     {
-      "id": "201780805-7110b51344",
+      "id": "201780805-97c5ec8afd",
       "kind": "work",
       "course": "新世纪大学英语综合教程(一)",
       "course_id": "201780805",
@@ -85,14 +85,14 @@
       "state": "pending",
       "deadline": "2026-12-31T17:17:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余191小时37分钟",
+      "remaining_text": "剩余190小时25分钟",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=59899872",
       "start_time": "2026-12-23T17:16:00+08:00",
-      "first_seen": "2026-12-23T17:38:49+08:00",
-      "last_seen": "2026-12-23T17:38:49+08:00"
+      "first_seen": "2026-12-23T18:50:43+08:00",
+      "last_seen": "2026-12-23T18:50:43+08:00"
     },
     {
-      "id": "201780805-4b6772c279",
+      "id": "201780805-a2c6056ff1",
       "kind": "work",
       "course": "新世纪大学英语综合教程(一)",
       "course_id": "201780805",
@@ -104,11 +104,11 @@
       "state": "pending",
       "deadline": "2026-12-31T23:42:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余198小时3分钟",
+      "remaining_text": "剩余196小时51分钟",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=59898724",
       "start_time": "2026-12-23T16:42:00+08:00",
-      "first_seen": "2026-12-23T17:38:49+08:00",
-      "last_seen": "2026-12-23T17:38:49+08:00"
+      "first_seen": "2026-12-23T18:50:43+08:00",
+      "last_seen": "2026-12-23T18:50:43+08:00"
     }
   ],
   "courses": [
