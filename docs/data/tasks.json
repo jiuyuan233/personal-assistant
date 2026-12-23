@@ -1,39 +1,20 @@
 {
-  "updated_at": "2026-12-23T21:11:31+08:00",
+  "updated_at": "2026-12-23T22:10:26+08:00",
   "stats": {
-    "pending": 5,
+    "pending": 4,
     "overdue": 0,
     "today": 0,
-    "week": 3,
+    "week": 2,
     "later": 2,
     "unknown": 0,
     "upcoming": 0,
     "dropped": {
-      "not_pending": 66,
+      "not_pending": 67,
       "overdue": 8
     },
     "courses": 14
   },
   "items": [
-    {
-      "id": "219232606-3fb6d17150",
-      "kind": "work",
-      "course": "高等数学A",
-      "course_id": "219232606",
-      "class_id": "153566712",
-      "title": "7.3.齐次方程7.4一阶线性微分方程",
-      "work_id": "59912216",
-      "label": "互评",
-      "status": "未交",
-      "state": "pending",
-      "deadline": "2026-12-26T23:59:00+08:00",
-      "deadline_exact": true,
-      "remaining_text": "剩余74小时52分钟",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&cpi=577967959&workId=59912216&answerId=56097417&enc=b9063f3e640cce4c6b6ec903eaca228a",
-      "start_time": "2026-12-23T07:59:00+08:00",
-      "first_seen": "2026-12-23T09:39:58+08:00",
-      "last_seen": "2026-12-23T21:06:13+08:00"
-    },
     {
       "id": "201780805-3aca54e3bc",
       "kind": "work",
@@ -47,11 +28,11 @@
       "state": "pending",
       "deadline": "2026-12-27T23:53:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余98小时46分钟",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&cpi=577967959&workId=59897023&answerId=55551700&enc=022399916282c5f0a751205f67640a7a",
+      "remaining_text": "剩余97小时46分钟",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=59897023",
       "start_time": "2026-12-23T15:51:00+08:00",
       "first_seen": "2026-12-23T17:38:49+08:00",
-      "last_seen": "2026-12-23T21:06:13+08:00"
+      "last_seen": "2026-12-23T22:05:58+08:00"
     },
     {
       "id": "201780805-3aeb5350c6",
@@ -66,11 +47,11 @@
       "state": "pending",
       "deadline": "2026-12-27T23:55:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余98小时48分钟",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&cpi=577967959&workId=59897143&answerId=55551701&enc=4fafce8dca35c6396280aee629ea741f",
+      "remaining_text": "剩余97小时48分钟",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=59897143",
       "start_time": "2026-12-23T15:59:00+08:00",
       "first_seen": "2026-12-23T17:38:49+08:00",
-      "last_seen": "2026-12-23T21:06:13+08:00"
+      "last_seen": "2026-12-23T22:05:58+08:00"
     },
     {
       "id": "201780805-97c5ec8afd",
@@ -85,11 +66,11 @@
       "state": "pending",
       "deadline": "2026-12-31T17:17:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余188小时10分钟",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&cpi=577967959&workId=59899872&answerId=55552261&enc=443a5d122bc853f40836e6d3dfce9eda",
+      "remaining_text": "剩余187小时10分钟",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=59899872",
       "start_time": "2026-12-23T17:16:00+08:00",
       "first_seen": "2026-12-23T18:50:43+08:00",
-      "last_seen": "2026-12-23T21:06:13+08:00"
+      "last_seen": "2026-12-23T22:05:58+08:00"
     },
     {
       "id": "201780805-a2c6056ff1",
@@ -104,11 +85,11 @@
       "state": "pending",
       "deadline": "2026-12-31T23:42:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余194小时36分钟",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&cpi=577967959&workId=59898724&answerId=55552262&enc=dbe02fe3626f1aab927d788a9de3d801",
+      "remaining_text": "剩余193小时36分钟",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=59898724",
       "start_time": "2026-12-23T16:42:00+08:00",
       "first_seen": "2026-12-23T18:50:43+08:00",
-      "last_seen": "2026-12-23T21:06:13+08:00"
+      "last_seen": "2026-12-23T22:05:58+08:00"
     }
   ],
   "courses": [
@@ -206,7 +187,7 @@
       "ismooc2": "1",
       "name": "高等数学A",
       "task_count": 17,
-      "pending_count": 1
+      "pending_count": 0
     },
     {
       "course_id": "205372276",
