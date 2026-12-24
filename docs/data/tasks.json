@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T12:31:19+08:00",
+  "updated_at": "2026-12-24T13:38:53+08:00",
   "stats": {
     "pending": 4,
     "overdue": 0,
@@ -28,12 +28,12 @@
       "state": "pending",
       "deadline": "2026-12-27T23:53:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余83小时25分钟",
+      "remaining_text": "剩余82小时19分钟",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=59897023",
       "start_time": "2026-12-23T15:51:00+08:00",
       "first_seen": "2026-12-23T17:38:49+08:00",
       "score": "100",
-      "last_seen": "2026-12-24T12:27:35+08:00"
+      "last_seen": "2026-12-24T13:33:45+08:00"
     },
     {
       "id": "201780805-3aeb5350c6",
@@ -48,12 +48,12 @@
       "state": "pending",
       "deadline": "2026-12-27T23:55:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余83小时27分钟",
+      "remaining_text": "剩余82小时20分钟",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=59897143",
       "start_time": "2026-12-23T15:59:00+08:00",
       "first_seen": "2026-12-23T17:38:49+08:00",
       "score": "100",
-      "last_seen": "2026-12-24T12:27:35+08:00"
+      "last_seen": "2026-12-24T13:33:45+08:00"
     },
     {
       "id": "201780805-97c5ec8afd",
@@ -68,12 +68,12 @@
       "state": "pending",
       "deadline": "2026-12-31T17:17:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余172小时48分钟",
+      "remaining_text": "剩余171小时42分钟",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=59899872",
       "start_time": "2026-12-23T17:16:00+08:00",
       "first_seen": "2026-12-23T18:50:43+08:00",
       "score": "100",
-      "last_seen": "2026-12-24T12:27:35+08:00"
+      "last_seen": "2026-12-24T13:33:45+08:00"
     },
     {
       "id": "201780805-a2c6056ff1",
@@ -88,12 +88,12 @@
       "state": "pending",
       "deadline": "2026-12-31T23:42:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余179小时14分钟",
+      "remaining_text": "剩余178小时8分钟",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=59898724",
       "start_time": "2026-12-23T16:42:00+08:00",
       "first_seen": "2026-12-23T18:50:43+08:00",
       "score": "100",
-      "last_seen": "2026-12-24T12:27:35+08:00"
+      "last_seen": "2026-12-24T13:33:45+08:00"
     }
   ],
   "courses": [
