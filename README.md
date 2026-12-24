@@ -1,7 +1,7 @@
 # 🎓 个人助手
 
 > **本文件由 GitHub Actions 自动生成，请勿手工编辑**（改了也会被下次运行覆盖）。
-> 最后更新：`2026-12-24 11:08:32 (UTC+8)` · 第 **16** 周 / 共 18 周
+> 最后更新：`2026-12-24 11:32:00 (UTC+8)` · 第 **16** 周 / 共 18 周
 > Actions 每 20 分钟巡检一次（`tick`）：渲染每轮都做，学习通约每小时、日记约每 2 小时、公告约每 6 小时，早/中/晚推送各每天一次。
 > 实际节奏看 [data/runtime.json](data/runtime.json)，调度逻辑见 [工作原理 §0](docs/工作原理.md)。
 
@@ -35,7 +35,7 @@ README 只放每天要看的动态，**所有说明性文档都挂在下面**：
 
 | 课程 | 作业数 | 待完成 | 任务（截止近 → 远） |
 | --- | --- | --- | --- |
-| 新世纪大学英语综合教程(一) | 10 | 4 | [Unit6 作业](https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&cpi=577967959&workId=59897023&answerId=55551700&enc=022399916282c5f0a751205f67640a7a)（作业·12-27 23:53）<br>[Unit6-作文训练](https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&cpi=577967959&workId=59897143&answerId=55551701&enc=4fafce8dca35c6396280aee629ea741f)（作业·12-27 23:55）<br>[Unit2-作文训练](https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&cpi=577967959&workId=59899872&answerId=55552261&enc=443a5d122bc853f40836e6d3dfce9eda)（作业·12-31 17:17）<br>[Unit4—作文训练](https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&cpi=577967959&workId=59898724&answerId=55552262&enc=dbe02fe3626f1aab927d788a9de3d801)（作业·12-31 23:42） |
+| 新世纪大学英语综合教程(一) | 10 | 4 | [Unit6 作业](https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=59897023)（作业·12-27 23:53）<br>[Unit6-作文训练](https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=59897143)（作业·12-27 23:55）<br>[Unit2-作文训练](https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=59899872)（作业·12-31 17:17）<br>[Unit4—作文训练](https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=59898724)（作业·12-31 23:42） |
 | 高等数学A | 17 | **无** | — |
 | 国家安全教育 | 4 | **无** | — |
 | 思想道德与法治（校级网络课程） | 2 | **无** | — |
@@ -148,10 +148,10 @@ _另有 **43** 条未完成计划未显示（共 51 条），完整数据见 [pl
 
 | 数据源 | 状态 | 最近成功 | 规模 |
 | --- | --- | --- | --- |
-| 学习通作业 | ✅ 正常 | 43 分钟前 | 14/14 门课，79 条任务 |
+| 学习通作业 | ✅ 正常 | 2 分钟前 | 14/14 门课，79 条任务 |
 | 校园公告 | ✅ 有数据 | 7 小时前 | 143 条入库 |
-| Gitee 日记 | ✅ 有数据 | 20 分钟前 | 60 个 md 文件 |
-| WakeUp 课表 | ✅ 已解析 | 10 小时前 | 186 条上课记录 |
+| Gitee 日记 | ✅ 有数据 | 44 分钟前 | 60 个 md 文件 |
+| WakeUp 课表 | ✅ 已解析 | 11 小时前 | 186 条上课记录 |
 
 
 ---
