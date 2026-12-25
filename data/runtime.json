@@ -10,16 +10,16 @@
     "notice": "2026-12-26T04:27:03+08:00"
   },
   "pushed": {
-    "morning": "2026-12-25",
+    "morning": "2026-12-26",
     "noon": "2026-12-25",
     "night": "2026-12-25",
     "dusk": "2026-12-25"
   },
   "errors": {},
   "writeback_date": "2026-12-26",
-  "last_tick": "2026-12-26T06:44:39+08:00",
+  "last_tick": "2026-12-26T07:05:25+08:00",
   "last_results": {
-    "diary": true,
+    "morning": true,
     "finalize": true
   },
   "notified_new": {
