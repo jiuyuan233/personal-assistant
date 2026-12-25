@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T22:09:29+08:00",
+  "updated_at": "2026-12-25T11:55:16+08:00",
   "count": 14,
   "items": [
     {
@@ -88,7 +88,7 @@
       "ismooc2": "1",
       "name": "新世纪大学英语综合教程(一)",
       "task_count": 10,
-      "pending_count": 4
+      "pending_count": 0
     },
     {
       "course_id": "219232606",
