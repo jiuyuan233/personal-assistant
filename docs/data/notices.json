@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T04:28:50+08:00",
-  "count": 143,
+  "updated_at": "2026-12-25T10:24:49+08:00",
+  "count": 144,
   "sources": [
     "校网通知公告",
     "教务处",
@@ -294,6 +294,24 @@
       ],
       "score": 2,
       "first_seen": "2026-11-13",
+      "last_seen": "2026-12-25"
+    },
+    {
+      "id": "2026-24a4b5e0c4",
+      "title": "关于河南城建学院2026年教学成果奖培育项目推荐名单的公示",
+      "url": "https://jwc.huuc.edu.cn/info/1019/5610.htm",
+      "source": "教务处",
+      "publish_date": "2026-12-25",
+      "description": "",
+      "deadline": null,
+      "category": "其他",
+      "reason": "面向教师，学生无关",
+      "tags": [
+        "教学成果奖",
+        "行政公示"
+      ],
+      "score": 1,
+      "first_seen": "2026-12-25",
       "last_seen": "2026-12-25"
     },
     {
