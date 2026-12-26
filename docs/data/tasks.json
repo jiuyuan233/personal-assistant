@@ -1,20 +1,59 @@
 {
-  "updated_at": "2026-12-27T02:38:38+08:00",
+  "updated_at": "2026-12-27T07:57:27+08:00",
   "stats": {
-    "pending": 0,
+    "pending": 2,
     "overdue": 0,
     "today": 0,
-    "week": 0,
+    "week": 2,
     "later": 0,
     "unknown": 0,
     "upcoming": 0,
     "dropped": {
-      "not_pending": 71,
+      "not_pending": 69,
       "overdue": 8
     },
     "courses": 14
   },
-  "items": [],
+  "items": [
+    {
+      "id": "219232606-9a1a95ab6b",
+      "kind": "eval",
+      "course": "高等数学A",
+      "course_id": "219232606",
+      "class_id": "153566712",
+      "title": "7.3.齐次方程7.4一阶线性微分方程",
+      "work_id": "59912216",
+      "label": "互评",
+      "status": "待互评",
+      "state": "pending",
+      "deadline": "2026-12-31T23:59:00+08:00",
+      "deadline_exact": true,
+      "remaining_text": "",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/eval-list?courseId=219232606&classId=153566712&workId=59912216",
+      "start_time": "2026-12-27T07:49:00+08:00",
+      "first_seen": "2026-12-27T07:53:49+08:00",
+      "last_seen": "2026-12-27T07:53:49+08:00"
+    },
+    {
+      "id": "219232606-70d07f901c",
+      "kind": "eval",
+      "course": "高等数学A",
+      "course_id": "219232606",
+      "class_id": "153566712",
+      "title": "7.1微分方程概念7.2可分离变量方程",
+      "work_id": "59912159",
+      "label": "互评",
+      "status": "待互评",
+      "state": "pending",
+      "deadline": "2026-12-31T23:59:00+08:00",
+      "deadline_exact": true,
+      "remaining_text": "",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/eval-list?courseId=219232606&classId=153566712&workId=59912159",
+      "start_time": "2026-12-27T07:23:00+08:00",
+      "first_seen": "2026-12-27T07:53:49+08:00",
+      "last_seen": "2026-12-27T07:53:49+08:00"
+    }
+  ],
   "courses": [
     {
       "course_id": "269154829",
@@ -110,7 +149,7 @@
       "ismooc2": "1",
       "name": "高等数学A",
       "task_count": 17,
-      "pending_count": 0
+      "pending_count": 2
     },
     {
       "course_id": "205372276",
