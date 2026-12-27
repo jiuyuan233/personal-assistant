@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-27T12:08:53+08:00",
+  "updated_at": "2026-12-27T13:17:33+08:00",
   "stats": {
-    "pending": 3,
+    "pending": 2,
     "overdue": 0,
     "today": 0,
-    "week": 3,
+    "week": 2,
     "later": 0,
     "unknown": 0,
     "upcoming": 0,
     "dropped": {
-      "not_pending": 68,
+      "not_pending": 69,
       "overdue": 8
     },
     "courses": 14
   },
   "items": [
     {
-      "id": "219232606-55244a7b16",
+      "id": "219232606-1d7429fad9",
       "kind": "work",
       "course": "高等数学A",
       "course_id": "219232606",
@@ -28,11 +28,11 @@
       "state": "pending",
       "deadline": "2026-12-28T23:59:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余35小时52分钟",
+      "remaining_text": "剩余34小时47分钟",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&workId=60023267",
       "start_time": "2026-12-27T11:57:00+08:00",
-      "first_seen": "2026-12-27T12:05:54+08:00",
-      "last_seen": "2026-12-27T12:05:54+08:00"
+      "first_seen": "2026-12-27T13:11:18+08:00",
+      "last_seen": "2026-12-27T13:11:18+08:00"
     },
     {
       "id": "219232606-9a1a95ab6b",
@@ -51,26 +51,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/eval-list?courseId=219232606&classId=153566712&workId=59912216",
       "start_time": "2026-12-27T07:49:00+08:00",
       "first_seen": "2026-12-27T07:53:49+08:00",
-      "last_seen": "2026-12-27T12:05:54+08:00"
-    },
-    {
-      "id": "219232606-70d07f901c",
-      "kind": "eval",
-      "course": "高等数学A",
-      "course_id": "219232606",
-      "class_id": "153566712",
-      "title": "7.1微分方程概念7.2可分离变量方程",
-      "work_id": "59912159",
-      "label": "互评",
-      "status": "待互评",
-      "state": "pending",
-      "deadline": "2026-12-31T23:59:00+08:00",
-      "deadline_exact": true,
-      "remaining_text": "",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/eval-list?courseId=219232606&classId=153566712&workId=59912159",
-      "start_time": "2026-12-27T07:23:00+08:00",
-      "first_seen": "2026-12-27T07:53:49+08:00",
-      "last_seen": "2026-12-27T12:05:54+08:00"
+      "last_seen": "2026-12-27T13:11:18+08:00"
     }
   ],
   "courses": [
@@ -168,7 +149,7 @@
       "ismooc2": "1",
       "name": "高等数学A",
       "task_count": 17,
-      "pending_count": 3
+      "pending_count": 2
     },
     {
       "course_id": "205372276",
