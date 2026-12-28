@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T23:37:46+08:00",
+  "updated_at": "2026-12-29T00:46:55+08:00",
   "stats": {
     "pending": 0,
     "overdue": 0,
@@ -20,7 +20,9 @@
       "course_id": "269154829",
       "class_id": "159619174",
       "ismooc2": "1",
-      "name": "大学生职业生涯与发展规划"
+      "name": "大学生职业生涯与发展规划",
+      "task_count": 0,
+      "pending_count": 0
     },
     {
       "course_id": "246136739",
