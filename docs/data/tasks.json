@@ -1,40 +1,20 @@
 {
-  "updated_at": "2026-12-28T16:53:13+08:00",
+  "updated_at": "2026-12-28T17:59:57+08:00",
   "stats": {
-    "pending": 1,
+    "pending": 0,
     "overdue": 0,
     "today": 0,
-    "week": 1,
+    "week": 0,
     "later": 0,
     "unknown": 0,
     "upcoming": 0,
     "dropped": {
-      "not_pending": 70,
+      "not_pending": 71,
       "overdue": 8
     },
     "courses": 14
   },
-  "items": [
-    {
-      "id": "219232606-9a1a95ab6b",
-      "kind": "eval",
-      "course": "高等数学A",
-      "course_id": "219232606",
-      "class_id": "153566712",
-      "title": "7.3.齐次方程7.4一阶线性微分方程",
-      "work_id": "59912216",
-      "label": "互评",
-      "status": "待互评",
-      "state": "pending",
-      "deadline": "2026-12-31T23:59:00+08:00",
-      "deadline_exact": true,
-      "remaining_text": "",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/eval-list?courseId=219232606&classId=153566712&workId=59912216",
-      "start_time": "2026-12-27T07:49:00+08:00",
-      "first_seen": "2026-12-27T07:53:49+08:00",
-      "last_seen": "2026-12-28T16:47:57+08:00"
-    }
-  ],
+  "items": [],
   "courses": [
     {
       "course_id": "269154829",
@@ -130,7 +110,7 @@
       "ismooc2": "1",
       "name": "高等数学A",
       "task_count": 17,
-      "pending_count": 1
+      "pending_count": 0
     },
     {
       "course_id": "205372276",
