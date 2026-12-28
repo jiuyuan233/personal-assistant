@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T04:52:13+08:00",
-  "count": 144,
+  "updated_at": "2026-12-28T16:53:13+08:00",
+  "count": 145,
   "sources": [
     "校网通知公告",
     "教务处",
@@ -600,6 +600,21 @@
       "score": 1,
       "first_seen": "2026-11-13",
       "last_seen": "2026-11-26"
+    },
+    {
+      "id": "2027-e62a19f033",
+      "title": "关于2027年元旦放假安排的通知",
+      "url": "https://www.huuc.edu.cn/info/1061/27396.htm",
+      "source": "校网通知公告",
+      "publish_date": "2026-12-28",
+      "description": "",
+      "deadline": null,
+      "category": "",
+      "reason": "",
+      "tags": [],
+      "score": 0,
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28"
     },
     {
       "id": "2026-2027-762ef8a8b3",
