@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T16:53:13+08:00",
-  "count": 145,
+  "updated_at": "2026-12-28T22:53:17+08:00",
+  "count": 146,
   "sources": [
     "校网通知公告",
     "教务处",
@@ -276,6 +276,24 @@
       ],
       "score": 2,
       "first_seen": "2026-11-13",
+      "last_seen": "2026-12-28"
+    },
+    {
+      "id": "2026-4c8ae302e8",
+      "title": "关于2026年河南城建学院产学合作协同育人项目立项名单的公示",
+      "url": "https://jwc.huuc.edu.cn/info/1019/5613.htm",
+      "source": "教务处",
+      "publish_date": "2026-12-28",
+      "description": "",
+      "deadline": null,
+      "category": "科研",
+      "reason": "项目立项公示，无需学生参与",
+      "tags": [
+        "立项公示",
+        "教务"
+      ],
+      "score": 1,
+      "first_seen": "2026-12-28",
       "last_seen": "2026-12-28"
     },
     {
