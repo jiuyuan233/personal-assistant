@@ -12,14 +12,14 @@
   "pushed": {
     "morning": "2026-12-29",
     "noon": "2026-12-29",
-    "night": "2026-12-28",
+    "night": "2026-12-29",
     "dusk": "2026-12-29"
   },
   "errors": {},
   "writeback_date": "2026-12-29",
-  "last_tick": "2026-12-29T21:53:25+08:00",
+  "last_tick": "2026-12-29T22:05:56+08:00",
   "last_results": {
-    "diary": true,
+    "night": true,
     "finalize": true
   },
   "notified_new": {
