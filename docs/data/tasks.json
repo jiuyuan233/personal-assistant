@@ -1,40 +1,20 @@
 {
-  "updated_at": "2026-12-29T07:07:54+08:00",
+  "updated_at": "2026-12-29T08:13:31+08:00",
   "stats": {
-    "pending": 1,
+    "pending": 0,
     "overdue": 0,
     "today": 0,
     "week": 0,
-    "later": 1,
+    "later": 0,
     "unknown": 0,
     "upcoming": 0,
     "dropped": {
-      "not_pending": 70,
+      "not_pending": 71,
       "overdue": 8
     },
     "courses": 14
   },
-  "items": [
-    {
-      "id": "219232606-3e33f19a6d",
-      "kind": "eval",
-      "course": "高等数学A",
-      "course_id": "219232606",
-      "class_id": "153566712",
-      "title": "7.5可降阶的高阶微分方程7.6高阶线性微分方程解的结构",
-      "work_id": "60023267",
-      "label": "互评",
-      "status": "待互评",
-      "state": "pending",
-      "deadline": "2027-01-06T14:57:00+08:00",
-      "deadline_exact": true,
-      "remaining_text": "",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/eval-list?courseId=219232606&classId=153566712&workId=60023267",
-      "start_time": "2026-12-29T06:57:00+08:00",
-      "first_seen": "2026-12-29T07:03:38+08:00",
-      "last_seen": "2026-12-29T07:03:38+08:00"
-    }
-  ],
+  "items": [],
   "courses": [
     {
       "course_id": "269154829",
@@ -130,7 +110,7 @@
       "ismooc2": "1",
       "name": "高等数学A",
       "task_count": 17,
-      "pending_count": 1
+      "pending_count": 0
     },
     {
       "course_id": "205372276",
