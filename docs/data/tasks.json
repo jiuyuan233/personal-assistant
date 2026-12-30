@@ -1,59 +1,20 @@
 {
-  "updated_at": "2026-12-30T18:12:05+08:00",
+  "updated_at": "2026-12-30T19:18:32+08:00",
   "stats": {
-    "pending": 2,
+    "pending": 0,
     "overdue": 0,
-    "today": 1,
-    "week": 1,
+    "today": 0,
+    "week": 0,
     "later": 0,
     "unknown": 0,
     "upcoming": 0,
     "dropped": {
-      "not_pending": 69,
+      "not_pending": 71,
       "overdue": 8
     },
     "courses": 14
   },
-  "items": [
-    {
-      "id": "219232606-3c581b0336",
-      "kind": "work",
-      "course": "高等数学A",
-      "course_id": "219232606",
-      "class_id": "153566712",
-      "title": "7.7常系数齐次线性微分方程",
-      "work_id": "60072669",
-      "label": "互评",
-      "status": "未交",
-      "state": "pending",
-      "deadline": "2026-12-30T23:59:00+08:00",
-      "deadline_exact": true,
-      "remaining_text": "剩余5小时52分钟",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&workId=60072669",
-      "start_time": "2026-12-29T15:17:00+08:00",
-      "first_seen": "2026-12-29T17:09:28+08:00",
-      "last_seen": "2026-12-30T18:05:51+08:00"
-    },
-    {
-      "id": "219232606-3579d1349a",
-      "kind": "work",
-      "course": "高等数学A",
-      "course_id": "219232606",
-      "class_id": "153566712",
-      "title": "7.8常系数非齐次线性微分方程",
-      "work_id": "60089325",
-      "label": "互评",
-      "status": "未交",
-      "state": "pending",
-      "deadline": "2026-12-31T23:59:00+08:00",
-      "deadline_exact": true,
-      "remaining_text": "剩余29小时52分钟",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&workId=60089325",
-      "start_time": "2026-12-30T10:30:00+08:00",
-      "first_seen": "2026-12-30T11:43:08+08:00",
-      "last_seen": "2026-12-30T18:05:51+08:00"
-    }
-  ],
+  "items": [],
   "courses": [
     {
       "course_id": "269154829",
@@ -149,7 +110,7 @@
       "ismooc2": "1",
       "name": "高等数学A",
       "task_count": 17,
-      "pending_count": 2
+      "pending_count": 0
     },
     {
       "course_id": "205372276",
