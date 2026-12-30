@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-31T06:28:28+08:00",
+  "updated_at": "2026-12-31T07:31:26+08:00",
   "stats": {
-    "pending": 2,
+    "pending": 3,
     "overdue": 0,
     "today": 0,
     "week": 0,
-    "later": 1,
+    "later": 2,
     "unknown": 0,
     "upcoming": 1,
     "dropped": {
-      "not_pending": 71,
+      "not_pending": 70,
       "overdue": 8
     },
     "courses": 14
@@ -31,7 +31,26 @@
       "remaining_text": "",
       "url": "https://mooc1.huuc.edu.cn/exam-ans/exam/test/examcode/examnotes?courseId=201780805&classId=156400069&examId=11812205",
       "first_seen": "2026-12-30T22:27:01+08:00",
-      "last_seen": "2026-12-31T06:24:32+08:00"
+      "last_seen": "2026-12-31T07:26:51+08:00"
+    },
+    {
+      "id": "219232606-cf1b6646ab",
+      "kind": "eval",
+      "course": "高等数学A",
+      "course_id": "219232606",
+      "class_id": "153566712",
+      "title": "7.7常系数齐次线性微分方程",
+      "work_id": "60072669",
+      "label": "互评",
+      "status": "待互评",
+      "state": "pending",
+      "deadline": "2027-01-07T23:17:00+08:00",
+      "deadline_exact": true,
+      "remaining_text": "",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/eval-list?courseId=219232606&classId=153566712&workId=60072669",
+      "start_time": "2026-12-31T07:17:00+08:00",
+      "first_seen": "2026-12-31T07:26:51+08:00",
+      "last_seen": "2026-12-31T07:26:51+08:00"
     },
     {
       "id": "201780805-29539a9cfb",
@@ -46,12 +65,12 @@
       "state": "pending",
       "deadline": "2027-01-10T21:06:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余254小时41分钟",
+      "remaining_text": "剩余253小时39分钟",
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=60068796",
       "start_time": "2026-12-30T21:05:00+08:00",
       "first_seen": "2026-12-30T21:25:11+08:00",
       "score": "100",
-      "last_seen": "2026-12-31T06:24:32+08:00"
+      "last_seen": "2026-12-31T07:26:51+08:00"
     }
   ],
   "courses": [
@@ -149,7 +168,7 @@
       "ismooc2": "1",
       "name": "高等数学A",
       "task_count": 17,
-      "pending_count": 0
+      "pending_count": 1
     },
     {
       "course_id": "205372276",
