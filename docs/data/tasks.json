@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T03:10:55+08:00",
+  "updated_at": "2026-12-31T04:18:00+08:00",
   "stats": {
     "pending": 2,
     "overdue": 0,
@@ -31,7 +31,7 @@
       "remaining_text": "",
       "url": "https://mooc1.huuc.edu.cn/exam-ans/exam/test/examcode/examnotes?courseId=201780805&classId=156400069&examId=11812205",
       "first_seen": "2026-12-30T22:27:01+08:00",
-      "last_seen": "2026-12-31T03:05:53+08:00"
+      "last_seen": "2026-12-31T04:13:10+08:00"
     },
     {
       "id": "201780805-29539a9cfb",
@@ -46,12 +46,12 @@
       "state": "pending",
       "deadline": "2027-01-10T21:06:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余258小时0分钟",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=60068796",
+      "remaining_text": "剩余256小时52分钟",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&cpi=577967959&workId=60068796&answerId=55586651&enc=3969b976cc54c0f602e9fe6480cab1fa",
       "start_time": "2026-12-30T21:05:00+08:00",
       "first_seen": "2026-12-30T21:25:11+08:00",
       "score": "100",
-      "last_seen": "2026-12-31T03:05:53+08:00"
+      "last_seen": "2026-12-31T04:13:10+08:00"
     }
   ],
   "courses": [
