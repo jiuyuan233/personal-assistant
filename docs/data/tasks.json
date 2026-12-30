@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-30T19:18:32+08:00",
+  "updated_at": "2026-12-30T21:31:05+08:00",
   "stats": {
-    "pending": 0,
+    "pending": 1,
     "overdue": 0,
     "today": 0,
     "week": 0,
-    "later": 0,
+    "later": 1,
     "unknown": 0,
     "upcoming": 0,
     "dropped": {
@@ -14,7 +14,28 @@
     },
     "courses": 14
   },
-  "items": [],
+  "items": [
+    {
+      "id": "201780805-29539a9cfb",
+      "kind": "work",
+      "course": "新世纪大学英语综合教程(一)",
+      "course_id": "201780805",
+      "class_id": "156290484",
+      "title": "口语测试",
+      "work_id": "60068796",
+      "label": "",
+      "status": "未交",
+      "state": "pending",
+      "deadline": "2027-01-10T21:06:00+08:00",
+      "deadline_exact": true,
+      "remaining_text": "剩余263小时40分钟",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=201780805&classId=156290484&workId=60068796",
+      "start_time": "2026-12-30T21:05:00+08:00",
+      "first_seen": "2026-12-30T21:25:11+08:00",
+      "last_seen": "2026-12-30T21:25:11+08:00",
+      "score": "100"
+    }
+  ],
   "courses": [
     {
       "course_id": "269154829",
@@ -101,8 +122,8 @@
       "class_id": "156290484",
       "ismooc2": "1",
       "name": "新世纪大学英语综合教程(一)",
-      "task_count": 10,
-      "pending_count": 0
+      "task_count": 11,
+      "pending_count": 1
     },
     {
       "course_id": "219232606",
