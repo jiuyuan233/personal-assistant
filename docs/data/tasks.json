@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-30T09:55:30+08:00",
+  "updated_at": "2026-12-30T10:39:54+08:00",
   "stats": {
-    "pending": 1,
+    "pending": 2,
     "overdue": 0,
     "today": 1,
-    "week": 0,
+    "week": 1,
     "later": 0,
     "unknown": 0,
     "upcoming": 0,
     "dropped": {
-      "not_pending": 70,
+      "not_pending": 69,
       "overdue": 8
     },
     "courses": 14
@@ -28,11 +28,30 @@
       "state": "pending",
       "deadline": "2026-12-30T23:59:00+08:00",
       "deadline_exact": true,
-      "remaining_text": "剩余14小时19分钟",
-      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&cpi=577967959&workId=60072669&answerId=56132489&enc=3a5ccb9459bc4ad71cd4bcdc5cfd9abd",
+      "remaining_text": "剩余13小时21分钟",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&workId=60072669",
       "start_time": "2026-12-29T15:17:00+08:00",
       "first_seen": "2026-12-29T17:09:28+08:00",
-      "last_seen": "2026-12-30T09:39:07+08:00"
+      "last_seen": "2026-12-30T10:37:10+08:00"
+    },
+    {
+      "id": "219232606-2a3ba19917",
+      "kind": "work",
+      "course": "高等数学A",
+      "course_id": "219232606",
+      "class_id": "153566712",
+      "title": "7.8常系数非齐次线性微分方程",
+      "work_id": "60089325",
+      "label": "互评",
+      "status": "未交",
+      "state": "pending",
+      "deadline": "2026-12-31T23:59:00+08:00",
+      "deadline_exact": true,
+      "remaining_text": "剩余37小时21分钟",
+      "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/task?courseId=219232606&classId=153566712&workId=60089325",
+      "start_time": "2026-12-30T10:30:00+08:00",
+      "first_seen": "2026-12-30T10:37:10+08:00",
+      "last_seen": "2026-12-30T10:37:10+08:00"
     }
   ],
   "courses": [
@@ -130,7 +149,7 @@
       "ismooc2": "1",
       "name": "高等数学A",
       "task_count": 17,
-      "pending_count": 1
+      "pending_count": 2
     },
     {
       "course_id": "205372276",
