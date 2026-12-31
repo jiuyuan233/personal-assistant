@@ -10,18 +10,16 @@
     "notice": "2027-01-01T06:20:57+08:00"
   },
   "pushed": {
-    "morning": "2026-12-31",
+    "morning": "2027-01-01",
     "noon": "2026-12-31",
     "night": "2026-12-31",
     "dusk": "2026-12-31"
   },
   "errors": {},
   "writeback_date": "2027-01-01",
-  "last_tick": "2027-01-01T06:42:01+08:00",
+  "last_tick": "2027-01-01T07:06:08+08:00",
   "last_results": {
-    "study": true,
-    "diary": true,
-    "newtask": true,
+    "morning": true,
     "finalize": true
   },
   "notified_new": {
