@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T05:43:04+08:00",
-  "count": 146,
+  "updated_at": "2026-12-31T11:57:09+08:00",
+  "count": 148,
   "sources": [
     "校网通知公告",
     "教务处",
@@ -276,6 +276,24 @@
       ],
       "score": 2,
       "first_seen": "2026-11-13",
+      "last_seen": "2026-12-31"
+    },
+    {
+      "id": "-d79dade374",
+      "title": "我校召开三苏文化创意现代产业学院立项评审会议",
+      "url": "https://jwc.huuc.edu.cn/info/1018/5614.htm",
+      "source": "教务处",
+      "publish_date": "2026-12-30",
+      "description": "",
+      "deadline": null,
+      "category": "其他",
+      "reason": "面向教师的行政会议通知",
+      "tags": [
+        "行政",
+        "会议"
+      ],
+      "score": 1,
+      "first_seen": "2026-12-31",
       "last_seen": "2026-12-31"
     },
     {
@@ -600,6 +618,21 @@
       "score": 1,
       "first_seen": "2026-11-13",
       "last_seen": "2026-11-26"
+    },
+    {
+      "id": "2027-9bb2c79e33",
+      "title": "河南城建学院2027年新年贺词",
+      "url": "https://www.huuc.edu.cn/info/1061/27408.htm",
+      "source": "校网通知公告",
+      "publish_date": "2026-12-31",
+      "description": "",
+      "deadline": null,
+      "category": "",
+      "reason": "",
+      "tags": [],
+      "score": 0,
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31"
     },
     {
       "id": "2027-e62a19f033",
