@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T06:46:55+08:00",
+  "updated_at": "2027-01-01T07:50:06+08:00",
   "week": "第 17 周 / 共 18 周",
   "stats": {
     "pending": 2,
@@ -18,7 +18,7 @@
   },
   "sources": {
     "study": {
-      "last_success": "2027-01-01T06:42:01+08:00",
+      "last_success": "2027-01-01T07:47:24+08:00",
       "ok": true,
       "status": "ok",
       "courses": 14,
@@ -30,9 +30,9 @@
       "anomalies": [],
       "urgent_sig": "",
       "urgent_count": 0,
-      "quiz_cursor": 12,
-      "stat_cursor": 2,
-      "last_attempt": "2027-01-01T06:42:01+08:00"
+      "quiz_cursor": 0,
+      "stat_cursor": 4,
+      "last_attempt": "2027-01-01T07:47:24+08:00"
     }
   }
 }
