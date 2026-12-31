@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T11:57:09+08:00",
-  "count": 148,
+  "updated_at": "2026-12-31T17:58:54+08:00",
+  "count": 149,
   "sources": [
     "校网通知公告",
     "教务处",
@@ -1836,6 +1836,21 @@
       "id": "2027-9bb2c79e33",
       "title": "河南城建学院2027年新年贺词",
       "url": "https://www.huuc.edu.cn/info/1061/27408.htm",
+      "source": "校网通知公告",
+      "publish_date": "2026-12-31",
+      "description": "",
+      "deadline": null,
+      "category": "",
+      "reason": "",
+      "tags": [],
+      "score": 0,
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31"
+    },
+    {
+      "id": "-2d80c43d4a",
+      "title": "河南城建学院合同签署授权代表信息公告",
+      "url": "https://www.huuc.edu.cn/info/1061/27412.htm",
       "source": "校网通知公告",
       "publish_date": "2026-12-31",
       "description": "",
