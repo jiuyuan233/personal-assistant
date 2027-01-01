@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T00:02:02+08:00",
-  "count": 17,
+  "updated_at": "2027-01-02T00:01:17+08:00",
+  "count": 22,
   "repo": "jiuyuan233/obsidion-gitee",
   "items": [
     {
@@ -286,6 +286,81 @@
       "origin": "checkbox",
       "first_seen": "2026-11-13",
       "last_seen": "2026-11-13"
+    },
+    {
+      "id": "jb-8667e4a694",
+      "text": "这jb弱智高数老师高数已经是一坨了",
+      "due_date": null,
+      "confidence": 1.0,
+      "state": "done",
+      "tags": [
+        "待办"
+      ],
+      "source_file": "总仓库个人-Sync/个人信息/个人信息/Tasks/日/10月/2026-10-10.md",
+      "source_date": "2026-10-10",
+      "origin": "checkbox",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "-b1a9cb78eb",
+      "text": "办建行银行卡",
+      "due_date": null,
+      "confidence": 1.0,
+      "state": "done",
+      "tags": [
+        "待办"
+      ],
+      "source_file": "总仓库个人-Sync/个人信息/个人信息/Tasks/日/10月/2026-10-02.md",
+      "source_date": "2026-10-02",
+      "origin": "checkbox",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "-8a68b4e899",
+      "text": "买衣服",
+      "due_date": null,
+      "confidence": 1.0,
+      "state": "done",
+      "tags": [
+        "待办"
+      ],
+      "source_file": "总仓库个人-Sync/个人信息/个人信息/Tasks/日/10月/2026-10-02.md",
+      "source_date": "2026-10-02",
+      "origin": "checkbox",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "-a38c8ae355",
+      "text": "高数映射",
+      "due_date": null,
+      "confidence": 1.0,
+      "state": "done",
+      "tags": [
+        "待办"
+      ],
+      "source_file": "总仓库个人-Sync/个人信息/个人信息/Tasks/日/10月/2026-10-01.md",
+      "source_date": "2026-10-01",
+      "origin": "checkbox",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "-cb92355fb0",
+      "text": "好好陪父母",
+      "due_date": null,
+      "confidence": 1.0,
+      "state": "done",
+      "tags": [
+        "待办"
+      ],
+      "source_file": "总仓库个人-Sync/个人信息/个人信息/Tasks/日/10月/2026-10-01.md",
+      "source_date": "2026-10-01",
+      "origin": "checkbox",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02"
     }
   ]
 }
