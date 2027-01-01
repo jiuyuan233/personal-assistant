@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T15:30:06+08:00",
+  "updated_at": "2027-01-01T16:27:25+08:00",
   "stats": {
     "pending": 1,
     "overdue": 0,
@@ -9,8 +9,8 @@
     "unknown": 0,
     "upcoming": 0,
     "dropped": {
-      "not_pending": 71,
-      "overdue": 9
+      "not_pending": 72,
+      "overdue": 8
     },
     "courses": 14
   },
@@ -32,7 +32,7 @@
       "url": "https://mooc1.huuc.edu.cn/mooc-ans/mooc2/work/eval-list?courseId=219232606&classId=153566712&workId=60072669",
       "start_time": "2026-12-31T07:17:00+08:00",
       "first_seen": "2026-12-31T07:26:51+08:00",
-      "last_seen": "2027-01-01T15:24:13+08:00"
+      "last_seen": "2027-01-01T16:21:26+08:00"
     }
   ],
   "courses": [
@@ -122,7 +122,7 @@
       "ismooc2": "1",
       "name": "新世纪大学英语综合教程(一)",
       "task_count": 11,
-      "pending_count": 1
+      "pending_count": 0
     },
     {
       "course_id": "219232606",
