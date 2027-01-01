@@ -13,12 +13,13 @@
     "morning": "2027-01-01",
     "noon": "2027-01-01",
     "night": "2026-12-31",
-    "dusk": "2026-12-31"
+    "dusk": "2027-01-01"
   },
   "errors": {},
   "writeback_date": "2027-01-01",
-  "last_tick": "2027-01-01T17:54:07+08:00",
+  "last_tick": "2027-01-01T18:06:17+08:00",
   "last_results": {
+    "dusk": true,
     "finalize": true
   },
   "notified_new": {
