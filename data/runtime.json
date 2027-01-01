@@ -17,10 +17,8 @@
   },
   "errors": {},
   "writeback_date": "2027-01-01",
-  "last_tick": "2027-01-01T08:51:52+08:00",
+  "last_tick": "2027-01-01T08:58:05+08:00",
   "last_results": {
-    "study": true,
-    "diary": true,
     "finalize": true
   },
   "notified_new": {
