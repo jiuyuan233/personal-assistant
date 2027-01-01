@@ -1,7 +1,7 @@
 {
   "last_success": "2027-01-01T08:51:52+08:00",
-  "ok": true,
-  "status": "ok",
+  "ok": false,
+  "status": "failed",
   "courses": 14,
   "courses_ok": 14,
   "courses_failed": 0,
@@ -13,5 +13,6 @@
   "urgent_count": 0,
   "quiz_cursor": 4,
   "stat_cursor": 6,
-  "last_attempt": "2027-01-01T08:51:52+08:00"
+  "last_attempt": "2027-01-01T09:59:36+08:00",
+  "reason": "login_failed"
 }
