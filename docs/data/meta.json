@@ -1,20 +1,20 @@
 {
-  "updated_at": "2027-01-03T00:00:02+08:00",
+  "updated_at": "2027-01-03T00:21:06+08:00",
   "week": "第 17 周 / 共 18 周",
   "stats": {
-    "pending": 2,
+    "pending": 1,
     "overdue": 0,
-    "today": 1,
+    "today": 0,
     "week": 1,
     "later": 0,
     "unknown": 0,
     "upcoming": 0,
     "dropped": {
       "not_pending": 72,
-      "overdue": 8
+      "overdue": 9
     },
     "courses": 14,
-    "suffix": "，其中 **1 项今天截止**"
+    "suffix": ""
   },
   "sources": {
     "study": {

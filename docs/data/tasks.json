@@ -1,36 +1,20 @@
 {
-  "updated_at": "2027-01-03T00:00:02+08:00",
+  "updated_at": "2027-01-03T00:21:06+08:00",
   "stats": {
-    "pending": 2,
+    "pending": 1,
     "overdue": 0,
-    "today": 1,
+    "today": 0,
     "week": 1,
     "later": 0,
     "unknown": 0,
     "upcoming": 0,
     "dropped": {
       "not_pending": 72,
-      "overdue": 8
+      "overdue": 9
     },
     "courses": 14
   },
   "items": [
-    {
-      "id": "219232606-5853f7b21e",
-      "kind": "quiz",
-      "category": "quiz",
-      "course": "高等数学A",
-      "course_id": "219232606",
-      "title": "第七章知识点总结（学号姓名 手写）",
-      "status": "未提交（已作答）",
-      "state": "pending",
-      "deadline": "2027-01-03T00:04:07+08:00",
-      "deadline_exact": true,
-      "time_hint": "",
-      "url": "",
-      "first_seen": "2027-01-02T14:16:00+08:00",
-      "last_seen": "2027-01-02T23:54:36+08:00"
-    },
     {
       "id": "219232606-cf1b6646ab",
       "kind": "eval",
