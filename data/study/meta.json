@@ -1,7 +1,7 @@
 {
-  "last_success": "2027-01-02T20:40:49+08:00",
-  "ok": false,
-  "status": "failed",
+  "last_success": "2027-01-02T22:47:23+08:00",
+  "ok": true,
+  "status": "ok",
   "courses": 14,
   "courses_ok": 14,
   "courses_failed": 0,
@@ -11,8 +11,7 @@
   "anomalies": [],
   "urgent_sig": "219232606-5853f7b21e",
   "urgent_count": 1,
-  "quiz_cursor": 4,
-  "stat_cursor": 0,
-  "last_attempt": "2027-01-02T21:47:05+08:00",
-  "reason": "login_failed"
+  "quiz_cursor": 8,
+  "stat_cursor": 2,
+  "last_attempt": "2027-01-02T22:47:23+08:00"
 }
