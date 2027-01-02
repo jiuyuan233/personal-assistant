@@ -1,17 +1,17 @@
 {
-  "last_success": "2027-01-02T13:07:56+08:00",
+  "last_success": "2027-01-02T14:16:00+08:00",
   "ok": true,
   "status": "ok",
   "courses": 14,
   "courses_ok": 14,
   "courses_failed": 0,
-  "tasks": 81,
-  "pending": 9,
+  "tasks": 82,
+  "pending": 10,
   "unknown_deadline": 0,
   "anomalies": [],
-  "urgent_sig": "",
-  "urgent_count": 0,
-  "quiz_cursor": 8,
-  "stat_cursor": 0,
-  "last_attempt": "2027-01-02T13:07:56+08:00"
+  "urgent_sig": "219232606-5853f7b21e",
+  "urgent_count": 1,
+  "quiz_cursor": 12,
+  "stat_cursor": 2,
+  "last_attempt": "2027-01-02T14:16:00+08:00"
 }
